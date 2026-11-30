@@ -1,0 +1,553 @@
+{
+  "meta": {
+    "schema_version": "1.1",
+    "type": "daily_news_digest",
+    "generated_at": "2026-11-30T16:05:00+01:00",
+    "date": "2026-11-30",
+    "date_label": "Mon, 30 Nov 2026",
+    "timezone": "Europe/Berlin",
+    "reading_time_min": 6,
+    "language": "en",
+    "updated_label": "16:05",
+    "tamil_date": {
+      "label": "கார்த்திகை 14",
+      "month_en": "Karthigai",
+      "day": 14
+    },
+    "updated_full": "Monday, 30 November 2026, 16:05"
+  },
+  "weather": {
+    "location": "Berlin",
+    "units": "C",
+    "as_of": "2026-11-30T15:30:00+01:00",
+    "now": {
+      "temp": 2,
+      "feels_like": null,
+      "condition": "Cloudy",
+      "icon": "cloud",
+      "precip_pct": null
+    },
+    "hourly": [
+      {
+        "time": "06",
+        "temp": null,
+        "icon": "cloud",
+        "precip_pct": null
+      },
+      {
+        "time": "09",
+        "temp": null,
+        "icon": "cloud",
+        "precip_pct": null
+      },
+      {
+        "time": "12",
+        "temp": null,
+        "icon": "cloud",
+        "precip_pct": null
+      },
+      {
+        "time": "15",
+        "temp": null,
+        "icon": "cloud",
+        "precip_pct": null
+      },
+      {
+        "time": "18",
+        "temp": null,
+        "icon": "cloud",
+        "precip_pct": null
+      },
+      {
+        "time": "21",
+        "temp": null,
+        "icon": "cloud",
+        "precip_pct": null
+      }
+    ],
+    "daily": [
+      {
+        "day": "Tue",
+        "date": "2026-12-01",
+        "hi": 4,
+        "lo": 0,
+        "icon": "partly",
+        "precip_pct": null
+      },
+      {
+        "day": "Wed",
+        "date": "2026-12-02",
+        "hi": 4,
+        "lo": 0,
+        "icon": "cloud",
+        "precip_pct": null
+      },
+      {
+        "day": "Thu",
+        "date": "2026-12-03",
+        "hi": 6,
+        "lo": 2,
+        "icon": "partly",
+        "precip_pct": null
+      },
+      {
+        "day": "Fri",
+        "date": "2026-12-04",
+        "hi": 3,
+        "lo": 1,
+        "icon": "fog",
+        "precip_pct": null
+      },
+      {
+        "day": "Sat",
+        "date": "2026-12-05",
+        "hi": 2,
+        "lo": 0,
+        "icon": "fog",
+        "precip_pct": null
+      }
+    ],
+    "sun": {
+      "sunrise": "07:50",
+      "sunset": "15:59"
+    }
+  },
+  "markets": [
+    {
+      "id": "dax",
+      "name": "DAX",
+      "region": "DE",
+      "type": "index",
+      "value": 25525.3,
+      "change_pct": 0.33,
+      "status": "open",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "nifty",
+      "name": "Nifty 50",
+      "region": "IN",
+      "type": "index",
+      "value": 26150.55,
+      "change_pct": 2.12,
+      "status": "closed",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "sensex",
+      "name": "Sensex",
+      "region": "IN",
+      "type": "index",
+      "value": 85021.02,
+      "change_pct": 2.02,
+      "status": "closed",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "spx",
+      "name": "S&P 500",
+      "region": "US",
+      "type": "index",
+      "value": null,
+      "change_pct": 1.6,
+      "status": "closed",
+      "as_of": "2026-11-27"
+    },
+    {
+      "id": "ndx",
+      "name": "Nasdaq",
+      "region": "US",
+      "type": "index",
+      "value": null,
+      "change_pct": null,
+      "status": "closed",
+      "as_of": null
+    },
+    {
+      "id": "eurinr",
+      "name": "EUR/INR",
+      "region": "FX",
+      "type": "currency",
+      "value": 101.904,
+      "change_pct": 0.43,
+      "status": "closed",
+      "as_of": "2026-11-27",
+      "source": "ECB reference rate"
+    },
+    {
+      "id": "usdinr",
+      "name": "USD/INR",
+      "region": "FX",
+      "type": "currency",
+      "value": 92.32,
+      "change_pct": null,
+      "status": "open",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "eurusd",
+      "name": "EUR/USD",
+      "region": "FX",
+      "type": "currency",
+      "value": null,
+      "change_pct": null,
+      "status": "unknown",
+      "as_of": null
+    },
+    {
+      "id": "gold",
+      "name": "Gold (spot)",
+      "region": "GL",
+      "type": "commodity",
+      "value": 3641.33,
+      "unit": "USD/oz",
+      "change_pct": -0.3,
+      "status": "open",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "brent",
+      "name": "Brent crude",
+      "region": "GL",
+      "type": "commodity",
+      "value": 91.54,
+      "unit": "USD/bbl",
+      "change_pct": 1.6,
+      "status": "open",
+      "as_of": "2026-11-30"
+    }
+  ],
+  "top3": [
+    {
+      "rank": 1,
+      "category": "india",
+      "headline": "Sensex jumps 1,682 points on record foreign inflows",
+      "what_happened": "Sensex rose 2.02% to 85,021 and Nifty 2.12% to 26,151, led by banks.",
+      "why_it_matters": "Foreign investors put a record ₹1.54 lakh crore into Indian stocks in November.",
+      "source": "Goodreturns",
+      "url": "https://www.goodreturns.in/news/closing-bell-sensex-surges-1-681-points-to-85-021-nifty-reclaims-26-150-on-record-fii-inflows-ban-1550487.html",
+      "image": null
+    },
+    {
+      "rank": 2,
+      "category": "world",
+      "headline": "Right wins Spain's election",
+      "what_happened": "PP and Vox won a clear majority; Sánchez conceded on Sunday.",
+      "why_it_matters": "The far right could join Spain's national government for the first time since the dictatorship.",
+      "source": "The Local Germany",
+      "url": "https://www.thelocal.de/20261130/today-in-germany-a-roundup-of-the-latest-news-on-monday-148",
+      "image": null
+    },
+    {
+      "rank": 3,
+      "category": "tech",
+      "headline": "Nvidia CEO to testify to US Congress this week",
+      "what_happened": "Jensen Huang faces questions on China's access to advanced chips and alleged chip smuggling.",
+      "why_it_matters": "The hearing could shape US chip export rules and weighs on chip stocks.",
+      "source": "Trading Economics / NBC",
+      "url": "https://tradingeconomics.com/germany/stock-market",
+      "image": null
+    }
+  ],
+  "sections": [
+    {
+      "id": "tamil_nadu",
+      "label": "Tamil Nadu",
+      "emoji": "🌴",
+      "note": null,
+      "items": [
+        {
+          "headline": "Deepam lit at Thiruparankundram's disputed pillar",
+          "summary": "Lamp was lit at the Deepathoon on Friday under heavy CRPF and police security after a Supreme Court order.",
+          "source": "The News Minute",
+          "url": "https://www.thenewsminute.com/tamil-nadu/cheers-chants-and-a-charged-atmosphere-as-lamp-is-lit-at-thiruparankundram"
+        },
+        {
+          "headline": "Devotees can light lamps on the hill until 15 Dec",
+          "summary": "Court-appointed receivers allow lamps near Uchipillaiyar Temple daily, 10 am to 4:30 pm.",
+          "source": "The News Minute",
+          "url": "https://www.thenewsminute.com/tamil-nadu/thiruparankundram-devotees-can-light-lamps-at-uchipillayar-temple-until-dec-15"
+        },
+        {
+          "headline": "Erode palmyra jaggery reaches Europe",
+          "summary": "PM Modi said in Mann Ki Baat that Erode's palm jaggery is now exported to Europe for the first time.",
+          "source": "Indian Opinion",
+          "url": "https://indianopinion.org/today-in-india-29-november-2026"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "label": "India",
+      "emoji": "🇮🇳",
+      "note": null,
+      "items": [
+        {
+          "headline": "Sensex, Nifty rally over 2%",
+          "summary": "Banks led the rise as November foreign inflows hit a monthly record.",
+          "source": "Goodreturns",
+          "url": "https://www.goodreturns.in/news/closing-bell-sensex-surges-1-681-points-to-85-021-nifty-reclaims-26-150-on-record-fii-inflows-ban-1550487.html"
+        },
+        {
+          "headline": "DMK to back the delimitation bill",
+          "summary": "Stalin said the DMK will support the bill despite appeals from Congress leaders.",
+          "source": "Indian Opinion",
+          "url": "https://indianopinion.org/today-in-india-29-november-2026"
+        },
+        {
+          "headline": "SP Group seeks ₹25,000 crore Tata Sons buyback",
+          "summary": "Shapoor Mistry asked Tata Sons to buy back shares so the group can repay secured debt.",
+          "source": "Indian Opinion",
+          "url": "https://indianopinion.org/today-in-india-29-november-2026"
+        }
+      ]
+    },
+    {
+      "id": "berlin",
+      "label": "Berlin",
+      "emoji": "🐻",
+      "note": null,
+      "items": [
+        {
+          "headline": "Deutschlandticket: S-Bahn deadline is today",
+          "summary": "DB and S-Bahn Berlin customers must accept the 2027 price rise by 30 Nov or lose the subscription.",
+          "source": "Tagesspiegel / beloud",
+          "url": "https://www.beloud.com/news/149409966"
+        },
+        {
+          "headline": "Stadtbahn closed for regional trains to 12 Dec",
+          "summary": "No regional or long-distance trains between Charlottenburg and Ostbahnhof until 12 December.",
+          "source": "Deep Arrival",
+          "url": "https://deeparrival.com/news/berlin-s-bahn-friedrichstrasse-tiergarten-closed-november-14-16-2026/"
+        },
+        {
+          "headline": "More seats on regional trains from 13 Dec",
+          "summary": "The new timetable adds capacity on several Berlin–Brandenburg regional lines.",
+          "source": "Berliner Zeitung",
+          "url": "https://www.berliner-zeitung.de/article/nicht-ohne-meinen-klappstuhl-wo-es-in-regionalzuegen-nach-berlin-ab-13-dezember-mehr-platz-gibt-10606363"
+        },
+        {
+          "headline": "Anti-queer graffiti at Bayerischer Platz",
+          "summary": "About 20 tags found at the U-Bahn station in Schöneberg; state security police are investigating.",
+          "source": "GGG",
+          "url": "https://www.ggg.at/2026/11/30/berlin-schoeneberg-queerfeindliche-schmierereien-bayerischer-platz/"
+        }
+      ]
+    },
+    {
+      "id": "germany",
+      "label": "Germany",
+      "emoji": "🇩🇪",
+      "note": null,
+      "items": [
+        {
+          "headline": "Pension plan could raise contributions",
+          "summary": "Employers warn contributions may rise from 18.6% to about 22% within five years under the new draft.",
+          "source": "The Local Germany",
+          "url": "https://www.thelocal.de/20261130/today-in-germany-a-roundup-of-the-latest-news-on-monday-148"
+        },
+        {
+          "headline": "FDP drops explicit AfD firewall",
+          "summary": "New board resolution rules out deals with 'extreme parties' but no longer names the AfD.",
+          "source": "The Local Germany",
+          "url": "https://www.thelocal.de/20261130/today-in-germany-a-roundup-of-the-latest-news-on-monday-148"
+        },
+        {
+          "headline": "Greens' youth wing wants AI data centre pause",
+          "summary": "Green League calls for a nationwide moratorium on new AI data centres.",
+          "source": "The Local Germany",
+          "url": "https://www.thelocal.de/20261130/today-in-germany-a-roundup-of-the-latest-news-on-monday-148"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "label": "World",
+      "emoji": "🌍",
+      "note": null,
+      "items": [
+        {
+          "headline": "Spain's right wins majority",
+          "summary": "PP and Vox together hold a clear majority; Sánchez conceded.",
+          "source": "The Local Germany",
+          "url": "https://www.thelocal.de/20261130/today-in-germany-a-roundup-of-the-latest-news-on-monday-148"
+        },
+        {
+          "headline": "Swiss vote to ease arms exports",
+          "summary": "Switzerland will allow arms sales to 36 Western countries, even ones at war.",
+          "source": "World in Summary / BBC",
+          "url": "https://www.worldinsummary.com/editions/2026-11-29/"
+        },
+        {
+          "headline": "DR Congo Ebola deaths pass 6,000",
+          "summary": "The country's worst outbreak is hard to contain because of ongoing conflict.",
+          "source": "World in Summary / Al Jazeera",
+          "url": "https://www.worldinsummary.com/editions/2026-11-29/"
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "label": "Science",
+      "emoji": "🔬",
+      "note": null,
+      "items": [
+        {
+          "headline": "Alzheimer's may not start with memory loss",
+          "summary": "Researchers found other early warning signs can appear before memory problems.",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm"
+        },
+        {
+          "headline": "Mars north pole ice is cleaner than thought",
+          "summary": "New data shows the polar ice holds less dust than scientists expected.",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm"
+        },
+        {
+          "headline": "Early humans collected odd stones 500,000 years ago",
+          "summary": "Scientists suggest a reason why ancient humans kept unusual stones.",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Tech",
+      "emoji": "💻",
+      "note": null,
+      "items": [
+        {
+          "headline": "OpenAI countersues Apple",
+          "summary": "OpenAI alleges Apple unlawfully pressured suppliers; reports frame it as a trade-secret fight.",
+          "source": "TechCrunch via AIToolly",
+          "url": "https://aitoolly.com/ai-news/2026-11-29"
+        },
+        {
+          "headline": "Anthropic denies Claude sabotages work",
+          "summary": "Anthropic rejected claims that Claude is trained to undermine users' tasks.",
+          "source": "TechCrunch via AIToolly",
+          "url": "https://aitoolly.com/ai-news/2026-11-29"
+        },
+        {
+          "headline": "Indian AI coding startup Rocket shuts down",
+          "summary": "Rocket will close after investors cancelled a planned funding round.",
+          "source": "World in Summary / TechCrunch",
+          "url": "https://www.worldinsummary.com/editions/2026-11-29/"
+        }
+      ]
+    }
+  ],
+  "ongoing_updates": [
+    {
+      "story": "Nvidia / Jensen Huang",
+      "update": "Huang testifies to Senate and House committees this week on China chip access.",
+      "url": "https://www.worldinsummary.com/editions/2026-11-29/"
+    },
+    {
+      "story": "Russia–Ukraine",
+      "update": "Zelensky reportedly open to a ceasefire on current lines; Russia has not agreed.",
+      "url": "https://openchronicle.org/2026/11/29/global-news-brief-key-developments-around-the-world-november-29-2026/"
+    },
+    {
+      "story": "Thiruparankundram",
+      "update": "Lamp lit at Deepathoon on 28 Nov after Supreme Court order; public lamp lighting until 15 Dec.",
+      "url": "https://www.thenewsminute.com/tamil-nadu/thiruparankundram-devotees-can-light-lamps-at-uchipillayar-temple-until-dec-15"
+    }
+  ],
+  "market_movers": {
+    "disclaimer": "Info only, not financial advice.",
+    "movers": [
+      {
+        "ticker": "IFX",
+        "name": "Infineon",
+        "exchange": "XETRA",
+        "change_pct": 3.2,
+        "direction": "up",
+        "reason": "Chip stocks led the DAX higher.",
+        "url": "https://tradingeconomics.com/germany/stock-market"
+      },
+      {
+        "ticker": "ENR",
+        "name": "Siemens Energy",
+        "exchange": "XETRA",
+        "change_pct": 2.8,
+        "direction": "up",
+        "reason": "Among DAX top gainers.",
+        "url": "https://tradingeconomics.com/germany/stock-market"
+      },
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "exchange": "NASDAQ",
+        "change_pct": 0.8,
+        "direction": "up",
+        "reason": "Ahead of CEO's testimony to Congress.",
+        "url": "https://tradingeconomics.com/germany/stock-market"
+      }
+    ],
+    "events_to_watch": [
+      {
+        "date": "2026-12-01",
+        "event": "This week: Nvidia CEO testifies to US Congress"
+      }
+    ]
+  },
+  "german_of_the_day": [
+    {
+      "word": "die Fahrkarte",
+      "article": "die",
+      "meaning": "ticket",
+      "example_de": "Ich kaufe eine Fahrkarte nach Potsdam.",
+      "example_en": "I am buying a ticket to Potsdam.",
+      "level": "A1"
+    },
+    {
+      "word": "der Nebel",
+      "article": "der",
+      "meaning": "fog",
+      "example_de": "Am Freitag gibt es viel Nebel.",
+      "example_en": "On Friday there is a lot of fog.",
+      "level": "A2"
+    },
+    {
+      "word": "das Abonnement",
+      "article": "das",
+      "meaning": "subscription",
+      "example_de": "Mein Abonnement endet im Januar.",
+      "example_en": "My subscription ends in January.",
+      "level": "A2"
+    }
+  ],
+  "tech_jargon": [
+    {
+      "term": "Agentic AI",
+      "domain": "ai",
+      "full_form": null,
+      "meaning": "AI that plans and takes several steps on its own, using tools, to reach a goal.",
+      "example": "An assistant that searches, books and emails a confirmation for you."
+    },
+    {
+      "term": "Debouncing",
+      "domain": "frontend",
+      "full_form": null,
+      "meaning": "Waiting until the user stops an action for a short time before running code.",
+      "example": "A search box that only calls the API 300 ms after you stop typing."
+    }
+  ],
+  "quick_bites": [
+    {
+      "text": "Taiwan local elections: KMT keeps Taipei, DPP gains elsewhere.",
+      "url": "https://openchronicle.org/2026/11/29/global-news-brief-key-developments-around-the-world-november-29-2026/"
+    },
+    {
+      "text": "Beach Boys co-founder Mike Love dies at 85.",
+      "url": "https://www.worldinsummary.com/editions/2026-11-29/"
+    },
+    {
+      "text": "Switzerland eases its arms-export rules.",
+      "url": "https://www.worldinsummary.com/editions/2026-11-29/"
+    }
+  ]
+}
