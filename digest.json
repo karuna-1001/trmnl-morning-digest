@@ -2,123 +2,123 @@
   "meta": {
     "schema_version": "1.3",
     "type": "daily_news_digest",
-    "generated_at": "2026-12-01T06:17:00+01:00",
-    "date": "2026-12-01",
-    "date_label": "Tue, 1 Dec 2026",
-    "updated_label": "06:17",
-    "updated_full": "Tuesday, 1 December 2026, 06:17",
+    "generated_at": "2026-12-02T06:25:00+01:00",
+    "date": "2026-12-02",
+    "date_label": "Wed, 2 Dec 2026",
+    "updated_label": "06:25",
+    "updated_full": "Wednesday, 2 December 2026, 06:25",
     "timezone": "Europe/Berlin",
     "reading_time_min": 6,
     "language": "en",
     "tamil_date": {
-      "label": "கார்த்திகை 15",
+      "label": "கார்த்திகை 16",
       "month_en": "Karthigai",
-      "day": 15
+      "day": 16
     }
   },
   "weather": {
     "location": "Berlin",
     "units": "C",
-    "as_of": "2026-12-01T06:00:00+01:00",
+    "as_of": "2026-12-02T06:00:00+01:00",
     "now": {
-      "temp": 0,
-      "feels_like": -4,
-      "condition": "Partly cloudy",
-      "icon": "partly",
-      "precip_pct": 0
+      "temp": -1,
+      "feels_like": -5,
+      "condition": "Cloudy",
+      "icon": "cloud",
+      "precip_pct": 3
     },
     "sun": {
-      "sunrise": "07:54",
-      "sunset": "15:56"
+      "sunrise": "07:55",
+      "sunset": "15:55"
     },
     "hourly": [
       {
         "time": "06",
-        "temp": 0,
-        "feels": -4,
-        "icon": "partly",
-        "precip_pct": 0
+        "temp": -1,
+        "feels": -5,
+        "icon": "cloud",
+        "precip_pct": 3
       },
       {
         "time": "08",
-        "temp": 1,
-        "feels": -3,
+        "temp": -1,
+        "feels": -4,
         "icon": "cloud",
-        "precip_pct": 0
+        "precip_pct": 3
       },
       {
         "time": "10",
         "temp": 1,
-        "feels": -2,
-        "icon": "partly",
-        "precip_pct": 0
+        "feels": -3,
+        "icon": "cloud",
+        "precip_pct": 2
       },
       {
         "time": "12",
         "temp": 3,
-        "feels": 1,
-        "icon": "sun",
-        "precip_pct": 0
+        "feels": -1,
+        "icon": "cloud",
+        "precip_pct": 6
       },
       {
         "time": "14",
-        "temp": 4,
-        "feels": 1,
-        "icon": "sun",
-        "precip_pct": 0
+        "temp": 3,
+        "feels": 0,
+        "icon": "cloud",
+        "precip_pct": 5
       },
       {
         "time": "16",
-        "temp": 1,
-        "feels": -2,
-        "icon": "partly",
-        "precip_pct": 0
+        "temp": 3,
+        "feels": 1,
+        "icon": "cloud",
+        "precip_pct": 13
       },
       {
         "time": "18",
-        "temp": 0,
-        "feels": -3,
-        "icon": "fog",
-        "precip_pct": 0
+        "temp": 3,
+        "feels": 0,
+        "icon": "cloud",
+        "precip_pct": 21
       },
       {
         "time": "20",
-        "temp": -1,
-        "feels": -4,
-        "icon": "fog",
-        "precip_pct": 0
+        "temp": 3,
+        "feels": 1,
+        "icon": "cloud",
+        "precip_pct": 6
       },
       {
         "time": "22",
-        "temp": -1,
-        "feels": -4,
-        "icon": "fog",
-        "precip_pct": 0
+        "temp": 3,
+        "feels": 1,
+        "icon": "cloud",
+        "precip_pct": 7
       }
     ],
     "daily": [
       {
-        "day": "Wed",
-        "date": "2026-12-02",
-        "hi": 3,
-        "lo": 2,
-        "icon": "cloud",
-        "precip_pct": 40
-      },
-      {
         "day": "Thu",
         "date": "2026-12-03",
-        "hi": 4,
-        "lo": 1,
-        "icon": "fog",
+        "hi": 6,
+        "lo": 0,
+        "icon": "cloud",
         "precip_pct": null
       },
       {
         "day": "Fri",
         "date": "2026-12-04",
-        "hi": 2,
-        "lo": 2,
+        "hi": 1,
+        "lo": 1,
         "icon": "fog",
+        "precip_pct": null
+      },
+      {
+        "day": "Sat",
+        "date": "2026-12-05",
+        "hi": 2,
+        "lo": 0,
+        "icon": "cloud",
         "precip_pct": null
       }
     ]
@@ -129,50 +129,50 @@
       "name": "DAX",
       "region": "DE",
       "type": "index",
-      "value": 25362,
-      "change_pct": -0.3,
+      "value": 25558.8,
+      "change_pct": 0.73,
       "status": "closed",
-      "as_of": "2026-11-30"
+      "as_of": "2026-12-01"
     },
     {
       "id": "nifty",
       "name": "Nifty 50",
       "region": "IN",
       "type": "index",
-      "value": 26150.55,
-      "change_pct": 2.12,
+      "value": 25893.25,
+      "change_pct": -0.98,
       "status": "closed",
-      "as_of": "2026-11-30"
+      "as_of": "2026-12-01"
     },
     {
       "id": "sensex",
       "name": "Sensex",
       "region": "IN",
       "type": "index",
-      "value": 85021.02,
-      "change_pct": 2.02,
+      "value": 84483.08,
+      "change_pct": -0.63,
       "status": "closed",
-      "as_of": "2026-11-30"
+      "as_of": "2026-12-01"
     },
     {
       "id": "spx",
       "name": "S&P 500",
       "region": "US",
       "type": "index",
-      "value": 7344.73,
-      "change_pct": 0.65,
+      "value": 7404.2,
+      "change_pct": 0.81,
       "status": "closed",
-      "as_of": "2026-11-30"
+      "as_of": "2026-12-01"
     },
     {
       "id": "ndx",
       "name": "Nasdaq",
       "region": "US",
       "type": "index",
-      "value": 24479.21,
-      "change_pct": 1.45,
+      "value": 24800.05,
+      "change_pct": 1.31,
       "status": "closed",
-      "as_of": "2026-11-30"
+      "as_of": "2026-12-01"
     },
     {
       "id": "eurinr",
@@ -190,11 +190,11 @@
       "name": "USD/INR",
       "region": "FX",
       "type": "currency",
-      "value": 92.31,
-      "change_pct": null,
+      "value": 92.4,
+      "change_pct": 0.0,
       "status": "closed",
-      "as_of": "2026-11-30",
-      "source": "calculated"
+      "as_of": "2026-12-01",
+      "source": "market close"
     },
     {
       "id": "eurusd",
@@ -209,56 +209,56 @@
     },
     {
       "id": "gold",
-      "name": "Gold (spot)",
+      "name": "Gold (futures)",
       "region": "GL",
       "type": "commodity",
-      "value": 3625.8,
+      "value": 3630.5,
       "unit": "USD/oz",
-      "change_pct": -0.74,
+      "change_pct": -0.96,
       "status": "closed",
-      "as_of": "2026-11-30"
+      "as_of": "2026-12-01"
     },
     {
       "id": "brent",
       "name": "Brent crude",
       "region": "GL",
       "type": "commodity",
-      "value": 90.44,
+      "value": 94.55,
       "unit": "USD/bbl",
-      "change_pct": -0.4,
+      "change_pct": 4.5,
       "status": "closed",
-      "as_of": "2026-11-30"
+      "as_of": "2026-12-01"
     }
   ],
   "top3": [
     {
       "rank": 1,
       "category": "world",
-      "headline": "Spain's right wins snap election",
-      "what_happened": "Feijóo's PP came first; with Vox it has a clear majority. Sánchez conceded and quit as party leader.",
-      "why_it_matters": "Vox could enter Spain's national government, shifting the EU's political balance.",
-      "source": "GlobeTV",
-      "url": "https://globetv.app/news/world-news-24-hours-december-1-2026",
+      "headline": "Warren Buffett dies at 96",
+      "what_happened": "Berkshire Hathaway said its legendary investor died on Tuesday; Greg Abel has led the company since Buffett retired as CEO.",
+      "why_it_matters": "The end of an era for long-term value investing; tributes poured in from across business.",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/12/02/warren-buffett-dies/",
       "image": null
     },
     {
       "rank": 2,
-      "category": "tech",
-      "headline": "Anthropic delays its next AI model to January",
-      "what_happened": "Dario Amodei said pre-training of the next frontier model is pushed back at least six weeks for safety.",
-      "why_it_matters": "A rare voluntary AI slowdown; Anthropic shares still jumped about 15% on Monday.",
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/11/30/anthropic-delays-next-ai-model-safety-shares-rise-dario-amodei",
+      "category": "india",
+      "headline": "Lok Sabha passes delimitation bills",
+      "what_happened": "MPs approved the 132nd Amendment and delimitation bills 363–166 on Tuesday; Rajya Sabha debates them today.",
+      "why_it_matters": "Redrawn seats could shift political weight between states; the NDA needs 163 Rajya Sabha votes.",
+      "source": "ETV Bharat",
+      "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-session-live-updates-december-2-rajya-sabha-womens-reservation-delimitation-bill-lok-sabha-clears-bills-bjp-nda-congress-india-bloc-discussion-enn26120200655",
       "image": null
     },
     {
       "rank": 3,
-      "category": "india",
-      "headline": "Lok Sabha votes on delimitation bills today",
-      "what_happened": "After a 14-hour debate, MPs vote on three bills that would expand the Lok Sabha from 543 to 850 seats.",
-      "why_it_matters": "Seat redistribution could cut the relative weight of southern states like Tamil Nadu.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece",
+      "category": "germany",
+      "headline": "German cabinet votes on fuel price cap today",
+      "what_happened": "The draft sets daily maximum prices for E5, E10 and diesel from 4 Jan 2027, initially until 31 March.",
+      "why_it_matters": "It replaces the fuel tax cut ending 31 Dec; motorway stations are exempt.",
+      "source": "Pollar",
+      "url": "https://pollar.news/en/event/german-fuel-price-cap-plan",
       "image": null
     }
   ],
@@ -270,22 +270,28 @@
       "note": null,
       "items": [
         {
-          "headline": "CM Vijay in Trichy today for government events",
-          "summary": "He opens a new medical block at Puthur Government Hospital and hands out welfare aid; drones banned.",
-          "source": "News Minimalist",
-          "url": "https://www.newsminimalist.com/articles/tamil-nadu-cm-vijay-to-visit-trichy-on-december-1-for-government-events-4bb384d1"
+          "headline": "Heavy rain likely across TN from Dec 2 to 5",
+          "summary": "A low-pressure area brings a yellow alert; delta districts first, then south TN by Dec 4–5.",
+          "source": "DT Next",
+          "url": "https://www.dtnext.in/news/tamilnadu/low-pressure-area-forms-over-south-andaman-sea-heavy-rain-likely-in-tn-from-dec-2-to-5"
         },
         {
-          "headline": "Rain alert for Chennai and northern coast",
-          "summary": "IMD forecasts light to moderate rain with thunder in Chennai, Tiruvallur, Chengalpattu and more.",
-          "source": "Live Chennai",
-          "url": "https://www.livechennai.com/detailnews.asp?catid=42&newsid=85114"
+          "headline": "TVK slams DMK over delimitation vote",
+          "summary": "TVK accused DMK of self-interest; BJP, PMK and others welcomed the bills.",
+          "source": "DT Next",
+          "url": "https://www.dtnext.in/news/tamilnadu/delimitation-tvk-accuses-dmk-of-putting-self-interest-first-bjp-pmk-mnm-ammk-and-dmdk-welcome-bills"
         },
         {
-          "headline": "Vijay reviews key infrastructure projects",
-          "summary": "The Chief Minister chaired a review meeting on major state infrastructure work on Monday.",
-          "source": "ANI",
-          "url": "https://www.aninews.in/news/national/general-news/tn-cm-vijay-chairs-review-meeting-on-key-infrastructure-projects20261130201423/"
+          "headline": "CM Vijay to visit Tiruvannamalai on Dec 4",
+          "summary": "He will open finished projects, lay foundation stones and hand out welfare aid.",
+          "source": "Punjab Kesari",
+          "url": "https://english.punjabkesari.com/india/cm-vijay-to-visit-tiruvannamalai-on-dec-4-inaugurate-development-projects/"
+        },
+        {
+          "headline": "Over 5,000 CPI cadres detained in protests",
+          "summary": "Police detained party workers across Tamil Nadu during statewide price-rise protests.",
+          "source": "News Today",
+          "url": "https://newstodaynet.com/2026/12/02/over-5000-cpi-cadre-detained-across-tn-during-statewide-price-rise-protests/"
         }
       ]
     },
@@ -296,22 +302,28 @@
       "note": null,
       "items": [
         {
-          "headline": "Delimitation bills face Lok Sabha vote",
-          "summary": "Opposition INDIA bloc is lobbying MPs ahead of today's 4 pm vote on expanding the house to 850 seats.",
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece"
+          "headline": "Delimitation bills clear Lok Sabha 363–166",
+          "summary": "After 14+ hours of debate, the bills go to a two-day Rajya Sabha sitting from today.",
+          "source": "ETV Bharat",
+          "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-session-live-updates-december-2-rajya-sabha-womens-reservation-delimitation-bill-lok-sabha-clears-bills-bjp-nda-congress-india-bloc-discussion-enn26120200655"
         },
         {
-          "headline": "Sensex jumps 2% as banks lead rally",
-          "summary": "Sensex closed at 85,021 and Nifty at 26,151 on Monday, led by banks, IT and metals.",
+          "headline": "Sensex, Nifty fall about 1% as crude jumps",
+          "summary": "Sensex closed at 84,483 and Nifty at 25,893 on profit booking and bank selling.",
           "source": "Kotak Neo",
-          "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-in-green-as-bulls-return-to-dalal-street/"
+          "url": "https://www.kotakneo.com/news/market-news/stock-market-falls-amid-domestic-and-global-headwinds/"
         },
         {
-          "headline": "OpenAI appeals Indian copyright ruling",
-          "summary": "OpenAI asks the Delhi High Court to rule Indian law can't cover AI training done abroad; hearing 5 Dec.",
-          "source": "Reuters",
-          "url": "https://reuters.com/world/openai-asks-indian-court-rule-copyright-law-cannot-cover-overseas-ai-training-2026-11-30"
+          "headline": "RBI policy meeting starts today",
+          "summary": "The MPC meets Dec 2–4; the rate decision is due Friday.",
+          "source": "The Library",
+          "url": "https://thelibraryestate.com/india-markets-pre-market-briefing-crude-surge-and-rbi-caution-weigh-on-opening-outlook-dec-2-2026/"
+        },
+        {
+          "headline": "Rupee flat at 92.40 per dollar",
+          "summary": "The rupee settled unchanged on Tuesday amid volatility.",
+          "source": "ETV Bharat",
+          "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-1-2026-enn26120101044"
         }
       ]
     },
@@ -322,28 +334,28 @@
       "note": null,
       "items": [
         {
-          "headline": "Who pays for Christmas market bollards?",
-          "summary": "The Senate says organisers pay for barriers, costs that end up in stall rents and Glühwein prices.",
-          "source": "Berliner Kurier",
-          "url": "https://berliner-kurier.de/article/weihnachtsmarkt-poller-kosten-berlin-10650516"
-        },
-        {
-          "headline": "Hanover–Berlin trains diverted from 13 Dec",
-          "summary": "With the new DB timetable, trains go via Magdeburg until Dec 2027, adding about 80 minutes.",
-          "source": "The Local",
-          "url": "https://www.thelocal.de/20261124/everything-that-changes-in-germany-in-december-2026"
-        },
-        {
-          "headline": "Doc.Berlin film festival 7–10 Dec",
-          "summary": "Documentaries at Babylon cinema, tickets €4; free Lewandowski Festival concert on 17 Dec.",
-          "source": "The Local",
-          "url": "https://www.thelocal.de/20261126/whats-on-in-germany-nine-unmissable-events-in-december-2026"
-        },
-        {
-          "headline": "Wegner marks World AIDS Day",
-          "summary": "Berlin's mayor issued a statement for World AIDS Day on 1 December.",
+          "headline": "Ringbahn disruptions in early December",
+          "summary": "The S-Bahn ring line will be interrupted several times in the coming days.",
           "source": "berlin.de",
-          "url": "https://www.berlin.de/rbmskzl/aktuelles/pressemitteilungen/2026/pressemitteilung.1745181.php"
+          "url": "https://www.berlin.de/en/news/10790258-5559700-the-ringbahn-to-be-disrupted-several-tim.en.html"
+        },
+        {
+          "headline": "Berlin Family Pass adds new offers",
+          "summary": "The discount pass for Berlin families has new deals.",
+          "source": "berlin.de",
+          "url": "https://www.berlin.de/en/news/10793132-5559700-family-pass-for-berlin-families-with-new.en.html"
+        },
+        {
+          "headline": "New housing help for trainees",
+          "summary": "A new support scheme helps apprentices find accommodation in Berlin.",
+          "source": "berlin.de",
+          "url": "https://www.berlin.de/en/news/10789265-5559700-new-trainee-support-scheme-to-help-with-.en.html"
+        },
+        {
+          "headline": "Berlin bailiffs to need a university degree",
+          "summary": "Future court bailiffs in Berlin are to train through a study programme.",
+          "source": "berlin.de",
+          "url": "https://www.berlin.de/en/news/10793000-5559700-berlins-gerichtsvollzieher-sollen-kuenft.en.html"
         }
       ]
     },
@@ -354,28 +366,22 @@
       "note": null,
       "items": [
         {
-          "headline": "Deutschlandticket rises to €66.80 in January",
-          "summary": "Subscribers who didn't accept new terms see the ticket end 31 Dec but can reactivate it.",
-          "source": "The Local",
-          "url": "https://www.thelocal.de/20261124/everything-that-changes-in-germany-in-december-2026"
+          "headline": "Fuel price cap goes to cabinet today",
+          "summary": "Daily caps from 4 Jan; may cover only ~10% of stations; fines up to €500,000.",
+          "source": "Particle",
+          "url": "https://particle.news/story/germany-proposes-threemonth-fuel-price-cap-starting-january-1-2027"
         },
         {
-          "headline": "Fuel tax cut ends 31 Dec",
-          "summary": "Pump prices could rise up to ~17 cents/litre; cabinet decides a fuel price cap draft on 2 Dec.",
-          "source": "The Local",
-          "url": "https://www.thelocal.de/20261124/everything-that-changes-in-germany-in-december-2026"
-        },
-        {
-          "headline": "Digital driving licence from mid-December",
-          "summary": "The optional i-Kfz app can store your card licence for checks; needs NFC phone and eID.",
-          "source": "The Local",
-          "url": "https://www.thelocal.de/20261124/everything-that-changes-in-germany-in-december-2026"
-        },
-        {
-          "headline": "FDP drops firewall on AfD votes",
-          "summary": "The FDP rules out coalitions with extreme parties but will no longer avoid shared votes.",
+          "headline": "Pension reform row over 45-year rule",
+          "summary": "From 2029, jobless and sick-pay time may no longer count toward early retirement.",
           "source": "The Local",
           "url": "https://www.thelocal.de/20261130/today-in-germany-a-roundup-of-the-latest-news-on-monday-148"
+        },
+        {
+          "headline": "DAX starts December higher",
+          "summary": "DAX rose 0.73% to 25,559, led by Siemens Energy and Bayer.",
+          "source": "AktienCheck",
+          "url": "https://aktiencheck.de/artikel/dax-tagesbilanz-25558-punkte-zum-dezember-auftakt-windwerte-und-bayer-vorn"
         }
       ]
     },
@@ -386,28 +392,28 @@
       "note": null,
       "items": [
         {
-          "headline": "Kim Jong Un heads to China by train",
-          "summary": "Kim left Pyongyang on Monday for a state visit at Xi Jinping's invitation.",
-          "source": "GlobeTV",
-          "url": "https://globetv.app/news/world-news-24-hours-december-1-2026"
+          "headline": "Kim Jong Un makes state visit to China",
+          "summary": "Kim met Xi in Beijing, the first full state visit by a North Korean leader since 1982.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
         },
         {
-          "headline": "Los Angeles declares storm emergency",
-          "summary": "Up to four inches of rain forecast for Tuesday, with flash flood risk.",
-          "source": "GlobeTV",
-          "url": "https://globetv.app/news/world-news-24-hours-december-1-2026"
+          "headline": "Trump: US not seeking a deal with Iran",
+          "summary": "Oil jumped over 4% as Iran's Guards threatened to break the US naval blockade.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/markets/commodities/trump-says-us-is-not-looking-an-agreement-with-iran-2026-12-01/"
         },
         {
-          "headline": "Estonia closes Russia border crossings",
-          "summary": "Road and pedestrian crossings shut for at least six months; Russia threatens retaliation.",
-          "source": "GlobeTV",
-          "url": "https://globetv.app/news/world-news-24-hours-december-1-2026"
+          "headline": "UN cites possible Israeli war crimes in Lebanon",
+          "summary": "The UN rights office found reasonable grounds to suspect war crimes since March.",
+          "source": "AP",
+          "url": "https://apnews.com/article/israel-un-lebanon-war-crimes-humanity-d0929ea4a3ae6535abea25f3bd1d3b8c"
         },
         {
-          "headline": "M6.8 earthquake hits Chiapas, Mexico",
-          "summary": "No immediate deaths or major damage were reported after Monday's quake.",
-          "source": "GlobeTV",
-          "url": "https://globetv.app/news/world-news-24-hours-december-1-2026"
+          "headline": "Myanmar military strikes kill nearly 80",
+          "summary": "The UN says children are among those killed since Thursday.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/myanmar-military-strikes-central-heartland-crush-resistance-2026-12-01/"
         }
       ]
     },
@@ -418,22 +424,22 @@
       "note": null,
       "items": [
         {
-          "headline": "AI plans and runs a new chemistry reaction",
-          "summary": "Google's Gemini and Molecule.one's autonomous lab found a new one-pot reaction in about a month.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+          "headline": "Star that exploded in 1181 somehow survived",
+          "summary": "Astronomers imaged the remnant of the 1181 supernova in record detail.",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm"
         },
         {
-          "headline": "Pill cuts early breast cancer recurrence",
-          "summary": "In the lidERA trial, giredestrant cut recurrence or death risk by 30% vs standard therapy.",
-          "source": "BrightSurf",
-          "url": "https://www.brightsurf.com/news/LMJYD9RL/giredestrant-lowers-early-breast-cancer-recurrence-in-trial-led-by-upmc-hillman-investigator.html"
+          "headline": "'Super ice' rivals concrete in strength",
+          "summary": "Plant-based crystals and a designed protein made ice as strong as concrete.",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm"
         },
         {
-          "headline": "Supermoon shines beside the Pleiades",
-          "summary": "NASA's picture of the day shows the Beaver supermoon near the star cluster, shot from Dhaka.",
-          "source": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/"
+          "headline": "Drug keeps mice slim on junk-food diet",
+          "summary": "Limiting magnesium entry into mitochondria kept mice lean on high-fat, high-sugar food.",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm"
         }
       ]
     },
@@ -444,47 +450,52 @@
       "note": null,
       "items": [
         {
-          "headline": "Cursor is now Grok Build",
-          "summary": "SpaceX merged Cursor's coding tools under the Grok Build name; @cursor becomes @build from 7 Dec.",
-          "source": "Mac Observer",
-          "url": "https://www.macobserver.com/news/spacex-renames-cursor-to-grok-build-with-a-faster-interface-and-new-ai-coding-tools/"
+          "headline": "AWS unveils Trainium3SR inference chip",
+          "summary": "An SRAM chip handles token decoding alongside Trainium3; limited preview now.",
+          "source": "Amazon",
+          "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
         },
         {
-          "headline": "Nvidia to verify GPU locations abroad",
-          "summary": "Non-US cloud firms must run Nvidia software that checks where chips are, for export compliance.",
-          "source": "Bloomberg",
-          "url": "https://bloomberg.com/news/articles/2026-11-30/nvidia-to-expand-national-security-export-control-compliance"
+          "headline": "Amazon releases open-weight Ergo model",
+          "summary": "The coding model runs up to 2,200 tokens per second on Trainium3 + 3SR.",
+          "source": "VentureBeat",
+          "url": "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips"
         },
         {
-          "headline": "AWS launches AI office apps",
-          "summary": "Quick Docs enters preview in December; Sheets and Slides follow in January 2027.",
-          "source": "CNBC",
-          "url": "https://cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
+          "headline": "OpenAI and AWS expand partnership",
+          "summary": "GPT-6 models come to AWS security tools, plus a joint forward-deployed engineering program.",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026/"
         },
         {
-          "headline": "Apple steps up lawsuit against OpenAI",
-          "summary": "An amended complaint says an ex-Apple hardware VP copied confidential files before leaving.",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions"
+          "headline": "Meta starts selling $299 Muse Charm",
+          "summary": "Meta's new AI wearable device went on sale in the US.",
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
         }
       ]
     }
   ],
   "ongoing_updates": [
     {
+      "story": "Delimitation",
+      "update": "Rajya Sabha holds a 16-hour debate today; NDA needs 163 votes and is courting BJD and YSRCP.",
+      "url": "https://newstodaynet.com/2026/12/02/rajya-sabha-set-for-16-hour-debate-on-delimitation-bills-today/"
+    },
+    {
       "story": "Nvidia / Jensen Huang",
-      "update": "Huang testifies to Congress this week on China chip access; Nvidia also tightens GPU export checks.",
-      "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/"
+      "update": "Huang testified to Congress on chip exports; Nvidia closed up 2.7%.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
     },
     {
       "story": "Spain election",
-      "update": "Sánchez conceded and quit as party leader; EU leaders congratulated Feijóo.",
-      "url": "https://globetv.app/news/world-news-24-hours-december-1-2026"
+      "update": "PP (134) and Vox (52) hold 186 of 350 seats; Feijóo expected to become PM after talks.",
+      "url": "https://www.foreignexchanges.news/p/world-roundup-december-1-2026"
     },
     {
       "story": "Gaza",
-      "update": "Israel approved a pilot deployment of the International Stabilization Force; foreign troops possible from January.",
-      "url": "https://globetv.app/news/world-news-24-hours-december-1-2026"
+      "update": "Israeli fire killed at least five on Tuesday despite the stabilization-force deal.",
+      "url": "https://www.reuters.com/world/middle-east/israeli-fire-kills-four-gaza-despite-deal-send-foreign-peacekeepers-2026-12-01/"
     }
   ],
   "market_movers": {
@@ -494,107 +505,108 @@
         "ticker": "NVDA",
         "name": "Nvidia",
         "exchange": "NASDAQ",
-        "change_pct": 1.37,
+        "change_pct": 2.7,
         "direction": "up",
-        "reason": "Closed at $152.55 as chip stocks rallied, ahead of CEO testimony.",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html"
+        "reason": "Closed at $156.67 as CEO Huang testified to Congress on chip exports.",
+        "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-8-percent-nasdaq-1-3-percent-10-year-yield-tops-5-percent-december-1-2026"
       },
       {
-        "ticker": "ANT",
-        "name": "Anthropic",
+        "ticker": "CBRS",
+        "name": "Cerebras",
         "exchange": "NASDAQ",
-        "change_pct": 15.86,
+        "change_pct": 17.29,
         "direction": "up",
-        "reason": "Record close of $106.45 after announcing a model-training delay.",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html"
+        "reason": "Closed at $116.77 in a broad AI-chip rally.",
+        "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-8-percent-nasdaq-1-3-percent-10-year-yield-tops-5-percent-december-1-2026"
       },
       {
-        "ticker": "CRM",
-        "name": "Salesforce",
+        "ticker": "BE",
+        "name": "Bloom Energy",
         "exchange": "NYSE",
-        "change_pct": -2.35,
+        "change_pct": 18.09,
+        "direction": "up",
+        "reason": "Closed at $227.22, a top gainer.",
+        "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-8-percent-nasdaq-1-3-percent-10-year-yield-tops-5-percent-december-1-2026"
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "exchange": "NASDAQ",
+        "change_pct": -2.41,
         "direction": "down",
-        "reason": "Fell to $193.56 as software lagged.",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html"
+        "reason": "Fell to $475.46 as rising yields weighed.",
+        "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-8-percent-nasdaq-1-3-percent-10-year-yield-tops-5-percent-december-1-2026"
       },
       {
         "ticker": "ENR",
         "name": "Siemens Energy",
         "exchange": "XETRA",
-        "change_pct": 2.3,
+        "change_pct": 3.9,
         "direction": "up",
-        "reason": "Top DAX gainer on a down day.",
-        "url": "https://tradingeconomics.com/germany/stock-market/news/605623"
-      },
-      {
-        "ticker": "MTX",
-        "name": "MTU Aero Engines",
-        "exchange": "XETRA",
-        "change_pct": -4.8,
-        "direction": "down",
-        "reason": "Biggest DAX loser.",
-        "url": "https://tradingeconomics.com/germany/stock-market/news/605623"
+        "reason": "Top DAX gainer with wind stocks strong.",
+        "url": "https://aktiencheck.de/artikel/dax-tagesbilanz-25558-punkte-zum-dezember-auftakt-windwerte-und-bayer-vorn"
       }
     ],
     "events": [
-      "Jensen Huang testifies to US Congress this week",
-      "German cabinet decides fuel price cap draft on 2 Dec"
+      "German cabinet decides fuel price cap (2 Dec)",
+      "Rajya Sabha debates delimitation bills (2–3 Dec)",
+      "RBI rate decision Fri 4 Dec"
     ]
   },
   "german_of_the_day": [
     {
-      "word": "der Glühwein",
-      "article": "der",
-      "meaning": "mulled wine",
-      "example_de": "Der Glühwein ist heute teuer.",
-      "example_en": "The mulled wine is expensive today.",
-      "level": "A1"
-    },
-    {
-      "word": "das Gleis",
-      "article": "das",
-      "meaning": "platform / track",
-      "example_de": "Der Zug fährt von Gleis 5.",
-      "example_en": "The train leaves from platform 5.",
-      "level": "A1"
-    },
-    {
-      "word": "die Fahrplanänderung",
+      "word": "die Tankstelle",
       "article": "die",
-      "meaning": "timetable change",
-      "example_de": "Am 13. Dezember gibt es eine Fahrplanänderung.",
-      "example_en": "There is a timetable change on 13 December.",
+      "meaning": "petrol station",
+      "example_de": "Die Tankstelle ist an der Ecke.",
+      "example_en": "The petrol station is on the corner.",
+      "level": "A1"
+    },
+    {
+      "word": "der Regen",
+      "article": "der",
+      "meaning": "rain",
+      "example_de": "Morgen kommt der Regen.",
+      "example_en": "The rain comes tomorrow.",
+      "level": "A1"
+    },
+    {
+      "word": "die Störung",
+      "article": "die",
+      "meaning": "disruption / fault",
+      "example_de": "Auf der Ringbahn gibt es eine Störung.",
+      "example_en": "There is a disruption on the Ringbahn.",
       "level": "A2"
     }
   ],
   "tech_jargon": [
     {
-      "term": "Pre-training",
+      "term": "Prefill vs decode",
       "domain": "ai",
       "full_form": null,
-      "meaning": "The first, biggest training stage where a model learns from huge amounts of text before fine-tuning.",
-      "example": "Anthropic delayed pre-training of its next model to January."
+      "meaning": "Prefill reads the whole prompt at once; decode then generates the answer one token at a time and is limited by memory speed.",
+      "example": "AWS's Trainium3SR adds a chip just for the decode step."
     },
     {
-      "term": "Hydration",
+      "term": "Debounce",
       "domain": "frontend",
       "full_form": null,
-      "meaning": "When JavaScript attaches event handlers to HTML that the server already rendered, making it interactive.",
-      "example": "A Next.js page shows instantly, then buttons work once hydration finishes."
+      "meaning": "Waiting until the user stops an action for a short time before running a function.",
+      "example": "A search box calls the API only 300 ms after the last keystroke."
     }
   ],
   "quick_bites": [
     {
-      "text": "World chess championship: Sindarov leads Gukesh 4–2 in Geneva.",
-      "url": "https://globetv.app/news/world-news-24-hours-december-1-2026"
+      "text": "US 10-year Treasury yield tops 5% again.",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-8-percent-nasdaq-1-3-percent-10-year-yield-tops-5-percent-december-1-2026"
     },
     {
-      "text": "Ebola deaths in DR Congo pass 6,000.",
-      "url": "https://globetv.app/news/world-news-24-hours-december-1-2026"
+      "text": "Houthi strike reportedly kills 60 Yemeni soldiers in a Saudi border village.",
+      "url": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers"
     },
     {
-      "text": "Quantum firm Riverlane raises $140M at a $1.2B valuation.",
-      "url": "https://tech.eu/2026/11/30/riverlane-secures-140m-series-d-to-scale-its-quantum-error-correction-technology"
+      "text": "UPSC launches a revamped official website.",
+      "url": "https://newstodaynet.com/2026/12/02/upsc-launches-revamped-official-website-with-upgraded-user-interface/"
     }
   ]
 }
