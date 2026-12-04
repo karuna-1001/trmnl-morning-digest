@@ -1,264 +1,127 @@
 {
   "meta": {
-    "schema_version": "1.3",
+    "schema_version": "1.5",
     "type": "daily_news_digest",
-    "generated_at": "2026-12-03T06:22:00+01:00",
-    "date": "2026-12-03",
-    "date_label": "Thu, 3 Dec 2026",
-    "updated_label": "06:22",
-    "updated_full": "Thursday, 3 December 2026, 06:22",
+    "generated_at": "2026-12-04T06:20:00+01:00",
+    "date": "2026-12-04",
+    "date_label": "Fri, 4 Dec 2026",
+    "updated_label": "06:20",
+    "updated_full": "Friday, 4 December 2026, 06:20",
     "timezone": "Europe/Berlin",
     "reading_time_min": 6,
     "language": "en",
     "tamil_date": {
-      "label": "கார்த்திகை 17",
+      "label": "கார்த்திகை 18",
       "month_en": "Karthigai",
-      "day": 17
+      "day": 18
     }
-  },
-  "weather": {
-    "location": "Berlin",
-    "units": "C",
-    "as_of": "2026-12-03T06:00:00+01:00",
-    "now": {
-      "temp": 6,
-      "feels_like": 5,
-      "condition": "Overcast",
-      "icon": "cloud",
-      "precip_pct": 30
-    },
-    "sun": {
-      "sunrise": "07:57",
-      "sunset": "15:55"
-    },
-    "hourly": [
-      {
-        "time": "06",
-        "temp": 6,
-        "feels": 5,
-        "icon": "cloud",
-        "precip_pct": 30
-      },
-      {
-        "time": "08",
-        "temp": 6,
-        "feels": 5,
-        "icon": "cloud",
-        "precip_pct": 0
-      },
-      {
-        "time": "10",
-        "temp": 6,
-        "feels": 5,
-        "icon": "cloud",
-        "precip_pct": 0
-      },
-      {
-        "time": "12",
-        "temp": 7,
-        "feels": 4,
-        "icon": "cloud",
-        "precip_pct": 0
-      },
-      {
-        "time": "14",
-        "temp": 6,
-        "feels": 4,
-        "icon": "cloud",
-        "precip_pct": 0
-      },
-      {
-        "time": "16",
-        "temp": 6,
-        "feels": 4,
-        "icon": "cloud",
-        "precip_pct": 0
-      },
-      {
-        "time": "18",
-        "temp": 4,
-        "feels": 1,
-        "icon": "cloud",
-        "precip_pct": 0
-      },
-      {
-        "time": "20",
-        "temp": 2,
-        "feels": 1,
-        "icon": "fog",
-        "precip_pct": 0
-      },
-      {
-        "time": "22",
-        "temp": 1,
-        "feels": -1,
-        "icon": "fog",
-        "precip_pct": 0
-      }
-    ],
-    "daily": [
-      {
-        "day": "Fri",
-        "date": "2026-12-04",
-        "hi": 1,
-        "lo": -1,
-        "icon": "cloud",
-        "precip_pct": 0
-      },
-      {
-        "day": "Sat",
-        "date": "2026-12-05",
-        "hi": 1,
-        "lo": 0,
-        "icon": "cloud",
-        "precip_pct": 0
-      },
-      {
-        "day": "Sun",
-        "date": "2026-12-06",
-        "hi": 0,
-        "lo": -1,
-        "icon": "cloud",
-        "precip_pct": 0
-      }
-    ]
   },
   "markets": [
     {
       "id": "dax",
       "name": "DAX",
-      "region": "DE",
-      "type": "index",
-      "value": 25801.24,
-      "change_pct": 0.95,
+      "value": 25812.68,
+      "change_pct": 0.04,
       "status": "closed",
-      "as_of": "2026-12-02"
+      "as_of": "2026-12-03"
     },
     {
       "id": "nifty",
       "name": "Nifty 50",
-      "region": "IN",
-      "type": "index",
-      "value": 25670.0,
-      "change_pct": -0.86,
+      "value": 25648.5,
+      "change_pct": -0.08,
       "status": "closed",
-      "as_of": "2026-12-02"
+      "as_of": "2026-12-03"
     },
     {
       "id": "sensex",
       "name": "Sensex",
-      "region": "IN",
-      "type": "index",
-      "value": 83630.69,
-      "change_pct": -1.01,
+      "value": 83367.37,
+      "change_pct": -0.31,
       "status": "closed",
-      "as_of": "2026-12-02"
+      "as_of": "2026-12-03"
     },
     {
       "id": "spx",
       "name": "S&P 500",
-      "region": "US",
-      "type": "index",
-      "value": 7401.26,
-      "change_pct": -0.04,
+      "value": 7405.98,
+      "change_pct": 0.06,
       "status": "closed",
-      "as_of": "2026-12-02"
+      "as_of": "2026-12-03"
     },
     {
       "id": "ndx",
       "name": "Nasdaq",
-      "region": "US",
-      "type": "index",
-      "value": 24689.01,
-      "change_pct": -0.45,
+      "value": 24773.02,
+      "change_pct": 0.34,
       "status": "closed",
-      "as_of": "2026-12-02"
+      "as_of": "2026-12-03"
     },
     {
       "id": "eurinr",
       "name": "EUR/INR",
-      "region": "FX",
-      "type": "currency",
-      "value": 100.949,
-      "change_pct": 0.06,
+      "value": 100.6625,
+      "change_pct": -0.28,
       "status": "closed",
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "source": "ECB reference rate"
     },
     {
       "id": "usdinr",
       "name": "USD/INR",
-      "region": "FX",
-      "type": "currency",
-      "value": 92.99,
-      "change_pct": null,
-      "status": "closed",
-      "as_of": "2026-12-02",
-      "source": "calculated"
+      "value": 93.01,
+      "change_pct": 0.08,
+      "status": "open",
+      "as_of": "2026-12-04"
     },
     {
       "id": "eurusd",
       "name": "EUR/USD",
-      "region": "FX",
-      "type": "currency",
-      "value": 1.0856,
-      "change_pct": null,
+      "value": 1.0827,
+      "change_pct": -0.27,
       "status": "closed",
-      "as_of": "2026-12-02",
-      "source": "ECB reference rate"
+      "as_of": "2026-12-03"
     },
     {
       "id": "gold",
-      "name": "Gold (futures)",
-      "region": "GL",
-      "type": "commodity",
-      "value": 3670.8,
-      "change_pct": -0.24,
-      "status": "closed",
-      "as_of": "2026-12-02",
-      "unit": "USD/oz"
+      "name": "Gold",
+      "value": 3674.35,
+      "change_pct": -1.6,
+      "status": "open",
+      "as_of": "2026-12-04"
     },
     {
       "id": "brent",
-      "name": "Brent crude",
-      "region": "GL",
-      "type": "commodity",
-      "value": 96.31,
-      "change_pct": null,
+      "name": "Brent",
+      "value": 92.94,
+      "change_pct": -2.5,
       "status": "closed",
-      "as_of": "2026-12-02",
-      "unit": "USD/bbl"
+      "as_of": "2026-12-03"
     }
   ],
   "top3": [
     {
       "rank": 1,
       "category": "world",
-      "headline": "Tanker attacks in Gulf push oil higher",
-      "what_happened": "More tankers were hit near Hormuz; Trump said the US is 'not looking' for a deal with Iran.",
-      "why_it_matters": "Brent rose to about $96, feeding fuel prices and inflation worldwide.",
-      "source": "The New Arab",
-      "url": "https://www.newarab.com/news/tankers-attacked-gulf-us-iran-talks-uncertain",
+      "headline": "Iran threatens US AI data centres as Hormuz heats up",
+      "what_happened": "Another tanker hit a mine in the Strait of Hormuz; Iran's security chief threatened US economic targets.",
+      "why_it_matters": "Hormuz carries much of the world's oil, so the conflict keeps fuel prices and inflation risks high.",
       "image": null
     },
     {
       "rank": 2,
-      "category": "germany",
-      "headline": "Germany agrees fuel price cap",
-      "what_happened": "The government agreed a cap on petrol and diesel prices to ease the Iran-war energy shock.",
-      "why_it_matters": "It aims to keep pump prices in check as the fuel tax cut ends on 31 Dec.",
-      "source": "The Local",
-      "url": "https://www.thelocal.de/20261202/germany-agrees-fuel-price-cap-to-ease-iran-war-energy-shock",
+      "category": "india",
+      "headline": "Parliament passes women's quota and delimitation bills",
+      "what_happened": "Three bills on women's representation and redrawing constituencies passed Parliament on 3 Dec.",
+      "why_it_matters": "They reshape seat counts across states, a long-running worry for southern states like Tamil Nadu.",
       "image": null
     },
     {
       "rank": 3,
-      "category": "tech",
-      "headline": "Nvidia falls 3% amid Congress scrutiny",
-      "what_happened": "Lawmakers criticised Jensen Huang's testimony on chips reaching China; Nasdaq fell 0.45%.",
-      "why_it_matters": "Export-control pressure on the top AI chipmaker weighs on the whole chip sector.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html",
+      "category": "science",
+      "headline": "Earth passed 2°C warming in November",
+      "what_happened": "Global average surface temperature was over 2°C above pre-industrial levels for the first full month.",
+      "why_it_matters": "2°C is a key Paris Agreement line; crossing it, even for a month, signals faster climate impacts.",
       "image": null
     }
   ],
@@ -266,359 +129,188 @@
     {
       "id": "tamil_nadu",
       "label": "Tamil Nadu",
-      "emoji": "🌴",
-      "note": null,
       "items": [
         {
-          "headline": "Heavy rain likely in 11 TN districts today",
-          "summary": "A new low over the Andaman Sea brings heavy rain risk, with delta waterlogging possible.",
-          "source": "Nation Press",
-          "url": "https://www.nationpress.com/national/heavy-rain-likely-in-11-tamil-nadu-districts"
+          "headline": "Heavy rain warning for TN districts on Dec 3–4",
+          "summary": "Twin low-pressure areas bring heavy rain; schools closed in five districts including Chennai."
         },
         {
-          "headline": "Chennai wakes to cloudy skies, rain alert on",
-          "summary": "IMD forecasts isolated heavy rain in TN; Chennai may see intermittent showers.",
-          "source": "News Today",
-          "url": "https://newstodaynet.com/2026/12/03/heavy-rain-alert-continues-for-tamil-nadu-chennai-wakes-up-to-hazy-cloudy-skies/"
+          "headline": "CM Vijay calls for an inclusive Tamil Nadu",
+          "summary": "On Disability Day he met children at Chennai Trade Centre and toured an assistive-tech centre."
         },
         {
-          "headline": "Stalin slams defacing of Kanimozhi's home",
-          "summary": "DMK chief warned Congress after Youth Congress workers defaced her Delhi residence.",
-          "source": "News Today",
-          "url": "https://newstodaynet.com/2026/12/03/stalin-condemns-defacing-of-kanimozhis-delhi-residence-warns-congress-of-repercussions/"
+          "headline": "Madurai jigarthanda among 111 TN items awaiting GI tag",
+          "summary": "Products like Thanjavur thavil are waiting for Geographical Indication status."
         },
         {
-          "headline": "Two held in Chennai for power theft",
-          "summary": "Power theft at 24 sites found; a Rs 52.77 lakh penalty was recovered.",
-          "source": "News Today",
-          "url": "https://newstodaynet.com/2026/12/02/two-arrested-in-chennai-for-power-theft-across-24-sites-rs-52-77-lakh-penalty-recovered/"
+          "headline": "Over 100 DMK cadres detained in protests",
+          "summary": "Protests followed the defacement of MP Kanimozhi's residence."
         }
       ]
     },
     {
       "id": "india",
       "label": "India",
-      "emoji": "🇮🇳",
-      "note": null,
       "items": [
         {
-          "headline": "Modi seeks Rajya Sabha consensus on women's Bill",
-          "summary": "The PM urged the Opposition to 'heed your conscience' on the delimitation and quota bills.",
-          "source": "The Tribune",
-          "url": "https://www.tribuneindia.com/news/india/heed-your-conscience-modi-to-oppn-on-womens-bill-seeks-rs-consensus/"
+          "headline": "Women's quota and delimitation bills cleared",
+          "summary": "Parliament passed three bills, including the Constitution (132nd Amendment) Bill."
         },
         {
-          "headline": "DMK backs delimitation bills",
-          "summary": "DMK's support for the bills leaves Congress isolated in the INDIA bloc.",
-          "source": "The Tribune",
-          "url": "https://www.tribuneindia.com/news/india/dmk-backs-centres-fresh-delimitation-womens-quota-bills-leaves-congress-isolated-in-india-bloc/"
+          "headline": "RBI policy decision due today",
+          "summary": "Markets fell for a third day on 3 Dec as investors waited for the RBI's rate call."
         },
         {
-          "headline": "10 Opposition MPs voted for delimitation",
-          "summary": "Parties began action against members, including two Punjab MPs, who crossed over.",
-          "source": "The Tribune",
-          "url": "https://www.tribuneindia.com/news/india/2-punjab-mps-among-10-opposition-members-vote-in-favour-of-delimitation-bills-parties-initiate-action/"
+          "headline": "India–US trade talks end without interim deal",
+          "summary": "Three days of talks in New Delhi closed on 2 Dec with no pact announced."
         },
         {
-          "headline": "India, Bangladesh resume boundary talks",
-          "summary": "The sixth Joint Boundary Conference opened in New Delhi amid strained ties.",
-          "source": "The Tribune",
-          "url": "https://www.tribuneindia.com/news/india/india-bdesh-resume-boundary-dialogue-amid-strained-ties/"
+          "headline": "Crisil lifts FY27 GDP forecast to 7.3%",
+          "summary": "The rating agency raised its India growth estimate by 30 basis points."
+        },
+        {
+          "headline": "SC rejects plea against 'Ramayana' film",
+          "summary": "The court dismissed a request to revoke the film's censor certificate."
         }
       ]
     },
     {
       "id": "berlin",
       "label": "Berlin",
-      "emoji": "🐻",
-      "note": null,
       "items": [
         {
-          "headline": "Charité staff to strike Thursday and Friday",
-          "summary": "Ver.di and Charité are deadlocked over relief pay for nursing staff.",
-          "source": "rbb24",
-          "url": "https://www.rbb24.de/wirtschaft/beitrag/2026/12/berlin-charite-verdi-pflege-kraefte-entlastung-tarif-streit-streik.html"
+          "headline": "Court: Berlin must better protect cyclists",
+          "summary": "Judges told the transport department to improve safety on Schönhauser Allee and Treskowallee."
         },
         {
-          "headline": "VBB mobile tickets only partly working",
-          "summary": "Phone tickets, including the Deutschlandticket, are affected by a fault.",
-          "source": "rbb24",
-          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-brandenburg-vbb-stoerung-handytickets-deutschlandticket.html"
+          "headline": "A115 motorway works now run to end of 2028",
+          "summary": "Renovation from the city border to Spanische Allee is delayed and costs nearly doubled."
         },
         {
-          "headline": "Stadtbad Schöneberg partly closed again",
-          "summary": "The €14.5m renovated pool shut some areas over poor water readings.",
-          "source": "rbb24",
-          "url": "https://www.rbb24.de/wirtschaft/beitrag/2026/12/wiedereroeffnung-stadtbad-schoeneberg-berlin-sperrung.html"
+          "headline": "Two men steal a bus at BER airport",
+          "summary": "They broke into a scheduled bus early in the morning and drove off toward the main road."
         },
         {
-          "headline": "Brandenburg halts wolf hunting",
-          "summary": "The planned cull of up to ten wolves a year is paused after a lawsuit.",
-          "source": "rbb24",
-          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/brandenburg-wolf-jagd-management-plan-ausgesetzt-klage-potsdam.html"
+          "headline": "Berlin SPD members to vote on coalition talks",
+          "summary": "Party chief says most members know Berlin needs a stable government."
         }
       ]
     },
     {
       "id": "germany",
       "label": "Germany",
-      "emoji": "🇩🇪",
-      "note": null,
       "items": [
         {
-          "headline": "Broadcasting fee letter? What to do",
-          "summary": "A guide to the Rundfunkbeitrag letters many households get this December.",
-          "source": "The Local",
-          "url": "https://www.thelocal.de/20261202/germanys-broadcasting-fee-what-you-need-to-do-if-you-get-a-letter-this-december"
+          "headline": "Deutschlandticket app down after security incident",
+          "summary": "The app has been offline for days; riders may need another way to buy or prove a ticket."
         },
         {
-          "headline": "Deal on early pensions in sight?",
-          "summary": "The coalition is negotiating rules for early retirement.",
-          "source": "The Local",
-          "url": "https://www.thelocal.de/20261202/is-germany-about-to-reach-a-deal-on-early-pensions"
+          "headline": "Cabinet backs fuel price cap",
+          "summary": "The cap aims to soften the Iran-war energy shock at the pump."
         },
         {
-          "headline": "Security scare shuts a Christmas market",
-          "summary": "A man was arrested after a scare closed a German Christmas market.",
-          "source": "The Local",
-          "url": "https://www.thelocal.de/20261201/man-held-after-security-scare-shuts-german-christmas-market"
+          "headline": "Broadcasting fee check letters going out",
+          "summary": "Beitragsservice is writing to households to confirm they pay the licence fee."
         },
         {
-          "headline": "Will Germany ban New Year's fireworks?",
-          "summary": "Switzerland's ban revives the debate; Berlin parties also push a ban.",
-          "source": "The Local",
-          "url": "https://www.thelocal.de/20261201/will-germany-follow-switzerland-and-ban-fireworks-on-new-years-eve"
+          "headline": "Deal on early pensions said to be close",
+          "summary": "An agreement could open the way to wider pension reform."
+        },
+        {
+          "headline": "Inflation eased to 2.6% in November",
+          "summary": "Down from 2.8% in October, helped by energy prices and fuel subsidies."
         }
       ]
     },
     {
       "id": "world",
       "label": "World",
-      "emoji": "🌍",
-      "note": null,
       "items": [
         {
-          "headline": "Iran says three tankers hit mines near Hormuz",
-          "summary": "Iran claimed three oil tankers struck naval mines near the strait.",
-          "source": "Insurance Journal",
-          "url": "https://www.insurancejournal.com/news/international/2026/12/01/894064.htm"
+          "headline": "Tanker hits mine in Strait of Hormuz",
+          "summary": "Iran also threatened US economic targets, including AI data centres."
         },
         {
-          "headline": "Iran threatens Gulf energy sites",
-          "summary": "Iran's army chief warned it would hit oil terminals if its own sites are attacked.",
-          "source": "The New Arab",
-          "url": "https://www.newarab.com/news/tankers-attacked-gulf-us-iran-talks-uncertain"
+          "headline": "Russian strikes kill at least 24 in Ukraine",
+          "summary": "Attacks on Kyiv and other cities also damaged the German Embassy."
         },
         {
-          "headline": "UN urges action on Lebanon war-crimes report",
-          "summary": "The UN rights office says Israel likely committed war crimes in Lebanon.",
-          "source": "The New Arab",
-          "url": "https://www.newarab.com/news/tankers-attacked-gulf-us-iran-talks-uncertain"
+          "headline": "Storm floods 20,000 tents in Gaza",
+          "summary": "Broken drains raise the risk of meningitis among displaced families."
         },
         {
-          "headline": "Hezbollah supporters protest in Beirut",
-          "summary": "Second night of protests over a court referral of 13 explosives suspects.",
-          "source": "The New Arab",
-          "url": "https://www.newarab.com/news/tankers-attacked-gulf-us-iran-talks-uncertain"
-        }
-      ]
-    },
-    {
-      "id": "science",
-      "label": "Science",
-      "emoji": "🔬",
-      "note": null,
-      "items": [
-        {
-          "headline": "Potatoes grown in simulated Moon soil",
-          "summary": "Adding 30% vermicompost to fake lunar soil let potatoes grow well.",
-          "source": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
-        },
-        {
-          "headline": "'Super ice' as strong as concrete",
-          "summary": "Inspired by a WWII idea, researchers made ice rival concrete in strength.",
-          "source": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm"
-        },
-        {
-          "headline": "Star that exploded in 1181 survived",
-          "summary": "Astronomers got the most detailed view yet of the strange supernova remnant.",
-          "source": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm"
-        },
-        {
-          "headline": "NASA images restless Russian volcano",
-          "summary": "Landsat 9 captured Shiveluch's unstable lava domes above the clouds.",
-          "source": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261129061042.htm"
+          "headline": "224 migrants die off Mauritania",
+          "summary": "An overloaded boat heading for the Canary Islands capsized."
         }
       ]
     },
     {
       "id": "tech",
       "label": "Tech",
-      "emoji": "💻",
-      "note": null,
       "items": [
         {
-          "headline": "Nvidia and SpaceX plan AI computers in orbit",
-          "summary": "'Kyber Galaxy' packs 72 Rubin GPUs for space data centres; first launch in 2027.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"
+          "headline": "Jensen Huang grilled by US Senate panel",
+          "summary": "Senators pressed the Nvidia CEO over chips diverted to China."
         },
         {
-          "headline": "Google may turn Search into an AI agent",
-          "summary": "A reported plan has Search emailing, shopping and calling businesses from 2027.",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/"
+          "headline": "Nvidia-backed Baseten raises $3B",
+          "summary": "The AI inference start-up is valued at up to $30B."
         },
         {
-          "headline": "Apple says OpenAI took 481 trade secrets",
-          "summary": "Apple's amended suit makes the claim in a hiring fight; it is unproven.",
-          "source": "Business Insider",
-          "url": "https://www.businessinsider.com/apple-says-openai-stole-481-trade-secrets-in-recruiting-war-2026-12"
+          "headline": "Cloudflare moves post-quantum goal to 2027",
+          "summary": "It brought its full transition forward two years after an NSA warning."
         },
         {
-          "headline": "Nvidia unveils Nemotron 4 open models",
-          "summary": "New open models target long-running coding and work agents.",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/"
+          "headline": "Mistral releases physics AI 'Crashtral'",
+          "summary": "A 1.5B-parameter model trained on 40,000 car crash simulations."
+        },
+        {
+          "headline": "Anthropic: LLMs can find logic bugs",
+          "summary": "New research says agentic code review works best for catching logic errors."
         }
       ]
     }
   ],
-  "ongoing_updates": [
-    {
-      "story": "Nvidia / Jensen Huang",
-      "update": "Shares fell 3% after lawmakers criticised his testimony; Huang faces the Senate Banking Committee today.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
-    },
-    {
-      "story": "Delimitation",
-      "update": "DMK backed the bills while 10 Opposition MPs crossed over; parties are taking action.",
-      "url": "https://www.tribuneindia.com/news/india/2-punjab-mps-among-10-opposition-members-vote-in-favour-of-delimitation-bills-parties-initiate-action/"
-    },
-    {
-      "story": "Fuel price cap",
-      "update": "After the cabinet vote, the government agreed the cap on petrol and diesel.",
-      "url": "https://www.thelocal.de/20261202/germany-agrees-fuel-price-cap-to-ease-iran-war-energy-shock"
-    },
-    {
-      "story": "Warren Buffett",
-      "update": "Berkshire shares slipped slightly on the first trading day after his death.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
-    }
-  ],
-  "market_movers": {
-    "disclaimer": "Info only, not financial advice.",
-    "movers": [
-      {
-        "ticker": "NVDA",
-        "name": "Nvidia",
-        "exchange": "NASDAQ",
-        "change_pct": -3.0,
-        "direction": "down",
-        "reason": "Closed at $151.72 amid Congress scrutiny over chip exports to China.",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
-      },
-      {
-        "ticker": "AIR",
-        "name": "Airbus",
-        "exchange": "XETRA",
-        "change_pct": 6.4,
-        "direction": "up",
-        "reason": "Top DAX gainer on reports of strong November deliveries.",
-        "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-0-95-prozent-hoeher-erholung-setzt-sich-fort/70586743"
-      },
-      {
-        "ticker": "AMGN",
-        "name": "Amgen",
-        "exchange": "NASDAQ",
-        "change_pct": 3.4,
-        "direction": "up",
-        "reason": "Rose after a Wells Fargo upgrade; healthcare sector +1.7%.",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
-      },
-      {
-        "ticker": "F",
-        "name": "Ford",
-        "exchange": "NYSE",
-        "change_pct": -3.0,
-        "direction": "down",
-        "reason": "Fell over 3% after a recall of about 700,000 vehicles.",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
-      },
-      {
-        "ticker": "TCS",
-        "name": "TCS",
-        "exchange": "NSE",
-        "change_pct": null,
-        "direction": "down",
-        "reason": "Top Nifty loser as Nifty IT fell 2.24%.",
-        "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-lower-for-second-day/"
-      }
-    ],
-    "events": [
-      "Huang testifies to US Senate Banking Committee (Thu 3 Dec)",
-      "Charité strike in Berlin (3–4 Dec)",
-      "US jobs report (Fri 4 Dec)"
-    ]
-  },
   "german_of_the_day": [
     {
-      "word": "der Streik",
-      "article": "der",
-      "meaning": "strike",
-      "example_de": "Morgen ist ein Streik im Krankenhaus.",
-      "example_en": "Tomorrow there is a strike at the hospital.",
-      "level": "A2"
+      "word": "der Regenschirm",
+      "meaning": "umbrella",
+      "example_de": "Ich brauche heute einen Regenschirm.",
+      "example_en": "I need an umbrella today."
     },
     {
       "word": "die Fahrkarte",
-      "article": "die",
-      "meaning": "ticket",
-      "example_de": "Ich kaufe eine Fahrkarte am Automaten.",
-      "example_en": "I buy a ticket at the machine.",
-      "level": "A1"
+      "meaning": "ticket (transport)",
+      "example_de": "Wo kann ich eine Fahrkarte kaufen?",
+      "example_en": "Where can I buy a ticket?"
     },
     {
-      "word": "das Schwimmbad",
-      "article": "das",
-      "meaning": "swimming pool",
-      "example_de": "Das Schwimmbad ist heute geschlossen.",
-      "example_en": "The swimming pool is closed today.",
-      "level": "A1"
+      "word": "das Geschenk",
+      "meaning": "gift, present",
+      "example_de": "Das Geschenk ist für meine Freundin.",
+      "example_en": "The present is for my friend."
     }
   ],
   "tech_jargon": [
     {
-      "term": "Open-weight model",
-      "domain": "ai",
-      "full_form": null,
-      "meaning": "An AI model whose trained weights are published, so anyone can download and run it.",
-      "example": "Nvidia's Nemotron models can run on your own servers."
+      "term": "Inference",
+      "full_form": "AI inference",
+      "meaning": "Running a trained model to get answers, e.g. ChatGPT replying to your prompt."
     },
     {
-      "term": "Hydration",
-      "domain": "frontend",
-      "full_form": null,
-      "meaning": "The browser attaches JavaScript to server-rendered HTML so the page becomes interactive.",
-      "example": "A Next.js page shows instantly, then buttons work after hydration."
+      "term": "SSR",
+      "full_form": "Server-Side Rendering",
+      "meaning": "The server builds the HTML before sending it, e.g. Next.js pages load with content ready."
     }
   ],
-  "quick_bites": [
-    {
-      "text": "Dow rose 0.63% for a seventh straight gain.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
-    },
-    {
-      "text": "Credo fell ~9% and Astera Labs over 13% on chip worries.",
-      "url": "https://goldesel.de/artikel/abendupdate-02-12-dax-schliesst-ueber-50-tage-linie-nvidia-kritik-in-washington-bremst-us-tech"
-    },
-    {
-      "text": "OpenAI claims a new theoretical result on matrix multiplication.",
-      "url": "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/"
-    }
-  ]
+  "kids_corner": {
+    "type": "Riddle",
+    "text": "I have keys but open no doors. I have space but no room. What am I?",
+    "answer": "A keyboard!"
+  },
+  "ongoing_updates": [],
+  "market_movers": {
+    "movers": []
+  },
+  "quick_bites": []
 }
