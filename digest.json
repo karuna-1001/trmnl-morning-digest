@@ -2,126 +2,126 @@
   "meta": {
     "schema_version": "1.5",
     "type": "daily_news_digest",
-    "generated_at": "2026-12-04T06:20:00+01:00",
-    "date": "2026-12-04",
-    "date_label": "Fri, 4 Dec 2026",
-    "updated_label": "06:20",
-    "updated_full": "Friday, 4 December 2026, 06:20",
+    "generated_at": "2026-12-06T06:22:00+01:00",
+    "date": "2026-12-06",
+    "date_label": "Sun, 6 Dec 2026",
+    "updated_label": "06:22",
+    "updated_full": "Sunday, 6 December 2026, 06:22",
     "timezone": "Europe/Berlin",
     "reading_time_min": 6,
     "language": "en",
     "tamil_date": {
-      "label": "கார்த்திகை 18",
+      "label": "கார்த்திகை 20",
       "month_en": "Karthigai",
-      "day": 18
+      "day": 20
     }
   },
   "markets": [
     {
       "id": "dax",
       "name": "DAX",
-      "value": 25812.68,
-      "change_pct": 0.04,
+      "value": 25917.05,
+      "change_pct": 0.4,
       "status": "closed",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     {
       "id": "nifty",
       "name": "Nifty 50",
-      "value": 25648.5,
-      "change_pct": -0.08,
+      "value": 25698.9,
+      "change_pct": 0.2,
       "status": "closed",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     {
       "id": "sensex",
       "name": "Sensex",
-      "value": 83367.37,
-      "change_pct": -0.31,
+      "value": 83796.94,
+      "change_pct": 0.52,
       "status": "closed",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     {
       "id": "spx",
       "name": "S&P 500",
-      "value": 7405.98,
-      "change_pct": 0.06,
+      "value": 7297.07,
+      "change_pct": -1.47,
       "status": "closed",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     {
       "id": "ndx",
       "name": "Nasdaq",
-      "value": 24773.02,
-      "change_pct": 0.34,
+      "value": 24186.78,
+      "change_pct": -2.37,
       "status": "closed",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     {
       "id": "eurinr",
       "name": "EUR/INR",
-      "value": 100.6625,
-      "change_pct": -0.28,
+      "value": 100.427,
+      "change_pct": -0.23,
       "status": "closed",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "source": "ECB reference rate"
     },
     {
       "id": "usdinr",
       "name": "USD/INR",
-      "value": 93.01,
-      "change_pct": 0.08,
-      "status": "open",
+      "value": 93.0,
+      "change_pct": 0.03,
+      "status": "closed",
       "as_of": "2026-12-04"
     },
     {
       "id": "eurusd",
       "name": "EUR/USD",
-      "value": 1.0827,
-      "change_pct": -0.27,
+      "value": 1.0834,
+      "change_pct": 0.16,
       "status": "closed",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     {
       "id": "gold",
       "name": "Gold",
-      "value": 3674.35,
-      "change_pct": -1.6,
-      "status": "open",
+      "value": 3793.4,
+      "change_pct": 1.63,
+      "status": "closed",
       "as_of": "2026-12-04"
     },
     {
       "id": "brent",
       "name": "Brent",
-      "value": 92.94,
-      "change_pct": -2.5,
+      "value": 91.63,
+      "change_pct": -1.41,
       "status": "closed",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     }
   ],
   "top3": [
     {
       "rank": 1,
-      "category": "world",
-      "headline": "Iran threatens US AI data centres as Hormuz heats up",
-      "what_happened": "Another tanker hit a mine in the Strait of Hormuz; Iran's security chief threatened US economic targets.",
-      "why_it_matters": "Hormuz carries much of the world's oil, so the conflict keeps fuel prices and inflation risks high.",
+      "category": "india",
+      "headline": "RBI hikes repo rate by 50 bps to 6%",
+      "what_happened": "The RBI raised its key rate by half a point on 4 Dec, more than markets expected; stance unchanged.",
+      "why_it_matters": "Loans get costlier in India; the rupee held near 93 per dollar and Sensex rose 0.5%.",
       "image": null
     },
     {
       "rank": 2,
-      "category": "india",
-      "headline": "Parliament passes women's quota and delimitation bills",
-      "what_happened": "Three bills on women's representation and redrawing constituencies passed Parliament on 3 Dec.",
-      "why_it_matters": "They reshape seat counts across states, a long-running worry for southern states like Tamil Nadu.",
+      "category": "tech",
+      "headline": "Nvidia delays quarterly filing; shares fall ~7.5%",
+      "what_happened": "Nvidia told the SEC it will miss its 10-Q deadline and cited weaknesses in financial controls.",
+      "why_it_matters": "About $270B in value was wiped out; the AI chip sell-off dragged the Nasdaq down 2.4%.",
       "image": null
     },
     {
       "rank": 3,
-      "category": "science",
-      "headline": "Earth passed 2°C warming in November",
-      "what_happened": "Global average surface temperature was over 2°C above pre-industrial levels for the first full month.",
-      "why_it_matters": "2°C is a key Paris Agreement line; crossing it, even for a month, signals faster climate impacts.",
+      "category": "world",
+      "headline": "US F-16 downed near Strait of Hormuz; pilot rescued",
+      "what_happened": "A US jet went down on 4 Dec; reports say the Pentagon believes an Iranian missile hit it.",
+      "why_it_matters": "A direct hit on a US jet raises the risk of wider war and higher oil prices.",
       "image": null
     }
   ],
@@ -131,20 +131,20 @@
       "label": "Tamil Nadu",
       "items": [
         {
-          "headline": "Heavy rain warning for TN districts on Dec 3–4",
-          "summary": "Twin low-pressure areas bring heavy rain; schools closed in five districts including Chennai."
+          "headline": "Tiger escapes Vandalur zoo rescue centre",
+          "summary": "Drones and commandos are searching near Chennai; the zoo is closed to visitors."
         },
         {
-          "headline": "CM Vijay calls for an inclusive Tamil Nadu",
-          "summary": "On Disability Day he met children at Chennai Trade Centre and toured an assistive-tech centre."
+          "headline": "Ration shops to become mini supermarkets",
+          "summary": "Three shops per district will sell groceries, vegetables and Aavin milk products in phase one."
         },
         {
-          "headline": "Madurai jigarthanda among 111 TN items awaiting GI tag",
-          "summary": "Products like Thanjavur thavil are waiting for Geographical Indication status."
+          "headline": "Up to Rs 75,000 subsidy for new e-autos",
+          "summary": "Eligible members of the unorganised drivers' welfare board can claim it."
         },
         {
-          "headline": "Over 100 DMK cadres detained in protests",
-          "summary": "Protests followed the defacement of MP Kanimozhi's residence."
+          "headline": "DMK MLA arrested at Chennai airport",
+          "summary": "Vasantham Karthikeyan was held in a case of threatening a woman official; Stalin condemned it."
         }
       ]
     },
@@ -153,24 +153,20 @@
       "label": "India",
       "items": [
         {
-          "headline": "Women's quota and delimitation bills cleared",
-          "summary": "Parliament passed three bills, including the Constitution (132nd Amendment) Bill."
+          "headline": "RBI raises repo rate to 6%",
+          "summary": "A surprise 50 bps hike; Sensex and Nifty ended a three-day losing run."
         },
         {
-          "headline": "RBI policy decision due today",
-          "summary": "Markets fell for a third day on 3 Dec as investors waited for the RBI's rate call."
+          "headline": "Odisha spurious liquor deaths rise to 37",
+          "summary": "95 people are being treated in Balasore and Cuttack hospitals."
         },
         {
-          "headline": "India–US trade talks end without interim deal",
-          "summary": "Three days of talks in New Delhi closed on 2 Dec with no pact announced."
+          "headline": "SC bench to hear election commission law on Dec 8",
+          "summary": "Five judges will hear pleas against the law that removed the CJI from the selection panel."
         },
         {
-          "headline": "Crisil lifts FY27 GDP forecast to 7.3%",
-          "summary": "The rating agency raised its India growth estimate by 30 basis points."
-        },
-        {
-          "headline": "SC rejects plea against 'Ramayana' film",
-          "summary": "The court dismissed a request to revoke the film's censor certificate."
+          "headline": "RJD to expel 3 MPs who backed delimitation bill",
+          "summary": "Rebels include Misa Bharti; AAP also seeks disqualification of an MP."
         }
       ]
     },
@@ -179,20 +175,16 @@
       "label": "Berlin",
       "items": [
         {
-          "headline": "Court: Berlin must better protect cyclists",
-          "summary": "Judges told the transport department to improve safety on Schönhauser Allee and Treskowallee."
+          "headline": "Senate wants order officers on duty at New Year",
+          "summary": "It asks districts to check firework sales on 31 Dec; six districts have no patrols planned."
         },
         {
-          "headline": "A115 motorway works now run to end of 2028",
-          "summary": "Renovation from the city border to Spanische Allee is delayed and costs nearly doubled."
+          "headline": "Hanover–Berlin trains detour from 13 Dec",
+          "summary": "With DB's new timetable, trips via Magdeburg take about 80 minutes longer for a year."
         },
         {
-          "headline": "Two men steal a bus at BER airport",
-          "summary": "They broke into a scheduled bus early in the morning and drove off toward the main road."
-        },
-        {
-          "headline": "Berlin SPD members to vote on coalition talks",
-          "summary": "Party chief says most members know Berlin needs a stable government."
+          "headline": "Advent markets open across the city today",
+          "summary": "Domäne Dahlem and Alt-Rixdorf at Richardplatz are among Sunday's Christmas markets."
         }
       ]
     },
@@ -201,24 +193,20 @@
       "label": "Germany",
       "items": [
         {
-          "headline": "Deutschlandticket app down after security incident",
-          "summary": "The app has been offline for days; riders may need another way to buy or prove a ticket."
+          "headline": "Deutschlandticket rises to €66.80 in January",
+          "summary": "Lapsed subscriptions can still be reactivated until 31 Dec."
         },
         {
-          "headline": "Cabinet backs fuel price cap",
-          "summary": "The cap aims to soften the Iran-war energy shock at the pump."
+          "headline": "Fuel tax cut ends 31 Dec",
+          "summary": "Pump prices could rise by up to 17 cents per litre on 1 Jan."
         },
         {
-          "headline": "Broadcasting fee check letters going out",
-          "summary": "Beitragsservice is writing to households to confirm they pay the licence fee."
+          "headline": "Digital driving licence arrives mid-December",
+          "summary": "The optional i-Kfz app shows your licence on an NFC phone; the card stays valid."
         },
         {
-          "headline": "Deal on early pensions said to be close",
-          "summary": "An agreement could open the way to wider pension reform."
-        },
-        {
-          "headline": "Inflation eased to 2.6% in November",
-          "summary": "Down from 2.8% in October, helped by energy prices and fuel subsidies."
+          "headline": "Court: schools may demand measles proof",
+          "summary": "Federal court says parents can refuse vaccination only on medical grounds."
         }
       ]
     },
@@ -227,20 +215,20 @@
       "label": "World",
       "items": [
         {
-          "headline": "Tanker hits mine in Strait of Hormuz",
-          "summary": "Iran also threatened US economic targets, including AI data centres."
+          "headline": "US F-16 goes down near Hormuz",
+          "summary": "The pilot was rescued; officials suspect an Iranian surface-to-air missile."
         },
         {
-          "headline": "Russian strikes kill at least 24 in Ukraine",
-          "summary": "Attacks on Kyiv and other cities also damaged the German Embassy."
+          "headline": "Pakistan ends mine siege; 8 hostages killed",
+          "summary": "All seven attackers died at the Reko Diq copper-gold site in Balochistan."
         },
         {
-          "headline": "Storm floods 20,000 tents in Gaza",
-          "summary": "Broken drains raise the risk of meningitis among displaced families."
+          "headline": "Tunnel truck fire in China kills 26",
+          "summary": "The blaze hit the Jikeng tunnel in Fujian province."
         },
         {
-          "headline": "224 migrants die off Mauritania",
-          "summary": "An overloaded boat heading for the Canary Islands capsized."
+          "headline": "Ukraine and allies ask Russia for talks date",
+          "summary": "Five European states, the EU and NATO issued a joint call for peace talks."
         }
       ]
     },
@@ -249,64 +237,60 @@
       "label": "Tech",
       "items": [
         {
-          "headline": "Jensen Huang grilled by US Senate panel",
-          "summary": "Senators pressed the Nvidia CEO over chips diverted to China."
+          "headline": "Nvidia misses 10-Q deadline",
+          "summary": "It admitted financial-control weaknesses; shares fell about 7.5%."
         },
         {
-          "headline": "Nvidia-backed Baseten raises $3B",
-          "summary": "The AI inference start-up is valued at up to $30B."
+          "headline": "OpenAI and Anthropic speed up post-quantum move",
+          "summary": "Both aim to finish by mid-2027 after AI testing found crypto weaknesses."
         },
         {
-          "headline": "Cloudflare moves post-quantum goal to 2027",
-          "summary": "It brought its full transition forward two years after an NSA warning."
+          "headline": "Chrome to drop P-256 certificate trust in 2027",
+          "summary": "Google and Mozilla act after an NSA warning; change starts 15 March 2027."
         },
         {
-          "headline": "Mistral releases physics AI 'Crashtral'",
-          "summary": "A 1.5B-parameter model trained on 40,000 car crash simulations."
-        },
-        {
-          "headline": "Anthropic: LLMs can find logic bugs",
-          "summary": "New research says agentic code review works best for catching logic errors."
+          "headline": "TSMC pledges another $100B in Arizona",
+          "summary": "Announced at the groundbreaking of its fifth US chip plant."
         }
       ]
     }
   ],
   "german_of_the_day": [
     {
-      "word": "der Regenschirm",
-      "meaning": "umbrella",
-      "example_de": "Ich brauche heute einen Regenschirm.",
-      "example_en": "I need an umbrella today."
+      "word": "der Weihnachtsmarkt",
+      "meaning": "Christmas market",
+      "example_de": "Wir gehen heute auf den Weihnachtsmarkt.",
+      "example_en": "We are going to the Christmas market today."
     },
     {
-      "word": "die Fahrkarte",
-      "meaning": "ticket (transport)",
-      "example_de": "Wo kann ich eine Fahrkarte kaufen?",
-      "example_en": "Where can I buy a ticket?"
+      "word": "die Kerze",
+      "meaning": "candle",
+      "example_de": "Die Kerze ist sehr hell.",
+      "example_en": "The candle is very bright."
     },
     {
-      "word": "das Geschenk",
-      "meaning": "gift, present",
-      "example_de": "Das Geschenk ist für meine Freundin.",
-      "example_en": "The present is for my friend."
+      "word": "das Brot",
+      "meaning": "bread",
+      "example_de": "Ich kaufe frisches Brot.",
+      "example_en": "I buy fresh bread."
     }
   ],
   "tech_jargon": [
     {
-      "term": "Inference",
-      "full_form": "AI inference",
-      "meaning": "Running a trained model to get answers, e.g. ChatGPT replying to your prompt."
+      "term": "Hallucination",
+      "full_form": "AI hallucination",
+      "meaning": "When an AI states something false as fact, e.g. citing a book that does not exist."
     },
     {
-      "term": "SSR",
-      "full_form": "Server-Side Rendering",
-      "meaning": "The server builds the HTML before sending it, e.g. Next.js pages load with content ready."
+      "term": "Hydration",
+      "full_form": "Client-side hydration",
+      "meaning": "JS attaches event handlers to server-rendered HTML so it becomes interactive, e.g. React hydrateRoot."
     }
   ],
   "kids_corner": {
-    "type": "Riddle",
-    "text": "I have keys but open no doors. I have space but no room. What am I?",
-    "answer": "A keyboard!"
+    "type": "Joke",
+    "text": "Why did the cookie go to the doctor?",
+    "answer": "Because it felt crummy!"
   },
   "ongoing_updates": [],
   "market_movers": {
