@@ -2,18 +2,18 @@
   "meta": {
     "schema_version": "1.5",
     "type": "daily_news_digest",
-    "generated_at": "2026-12-06T06:22:00+01:00",
-    "date": "2026-12-06",
-    "date_label": "Sun, 6 Dec 2026",
-    "updated_label": "06:22",
-    "updated_full": "Sunday, 6 December 2026, 06:22",
+    "generated_at": "2026-12-07T06:20:36+01:00",
+    "date": "2026-12-07",
+    "date_label": "Mon, 7 Dec 2026",
+    "updated_label": "06:20",
+    "updated_full": "Monday, 7 December 2026, 06:20",
     "timezone": "Europe/Berlin",
     "reading_time_min": 6,
     "language": "en",
     "tamil_date": {
-      "label": "கார்த்திகை 20",
+      "label": "கார்த்திகை 21",
       "month_en": "Karthigai",
-      "day": 20
+      "day": 21
     }
   },
   "markets": [
@@ -102,26 +102,26 @@
   "top3": [
     {
       "rank": 1,
-      "category": "india",
-      "headline": "RBI hikes repo rate by 50 bps to 6%",
-      "what_happened": "The RBI raised its key rate by half a point on 4 Dec, more than markets expected; stance unchanged.",
-      "why_it_matters": "Loans get costlier in India; the rupee held near 93 per dollar and Sensex rose 0.5%.",
+      "category": "tech",
+      "headline": "US AG: no evidence Nvidia or Huang committed a crime",
+      "what_happened": "Todd Blanche said so on 6 Dec, but the probe continues; Nvidia also reviews some Taiwan chip shipments.",
+      "why_it_matters": "Nvidia fell 7.8% on Friday; watch for its overdue 10-Q status today and further legal news.",
       "image": null
     },
     {
       "rank": 2,
-      "category": "tech",
-      "headline": "Nvidia delays quarterly filing; shares fall ~7.5%",
-      "what_happened": "Nvidia told the SEC it will miss its 10-Q deadline and cited weaknesses in financial controls.",
-      "why_it_matters": "About $270B in value was wiped out; the AI chip sell-off dragged the Nasdaq down 2.4%.",
+      "category": "germany",
+      "headline": "Sachsen-Anhalt votes for premier on Tuesday",
+      "what_happened": "AfD's Ulrich Siegmund faces Linke and SPD/Green candidates in the Landtag; 42 votes are needed.",
+      "why_it_matters": "An AfD win would make him Germany's first AfD state premier; a runoff must happen by 15 Dec.",
       "image": null
     },
     {
       "rank": 3,
       "category": "world",
-      "headline": "US F-16 downed near Strait of Hormuz; pilot rescued",
-      "what_happened": "A US jet went down on 4 Dec; reports say the Pentagon believes an Iranian missile hit it.",
-      "why_it_matters": "A direct hit on a US jet raises the risk of wider war and higher oil prices.",
+      "headline": "Israel says strike killed Hamas military chief",
+      "what_happened": "Israel said a Gaza strike on 6 Dec killed Nafiz Sabih, named as head of Hamas's armed wing.",
+      "why_it_matters": "The unconfirmed claim comes as Israel's unity-government talks stall, adding regional tension.",
       "image": null
     }
   ],
@@ -131,20 +131,20 @@
       "label": "Tamil Nadu",
       "items": [
         {
-          "headline": "Tiger escapes Vandalur zoo rescue centre",
-          "summary": "Drones and commandos are searching near Chennai; the zoo is closed to visitors."
+          "headline": "DMK expels ex-minister Mano Thangaraj",
+          "summary": "He had criticised the party's support for the Centre's revised delimitation proposal."
         },
         {
-          "headline": "Ration shops to become mini supermarkets",
-          "summary": "Three shops per district will sell groceries, vegetables and Aavin milk products in phase one."
+          "headline": "Modi showers flowers on Thirupparankundram pillar",
+          "summary": "He flew over the hill where Karthigai Deepam was lit after a Supreme Court order."
         },
         {
-          "headline": "Up to Rs 75,000 subsidy for new e-autos",
-          "summary": "Eligible members of the unorganised drivers' welfare board can claim it."
+          "headline": "TN minister slams CBFC over muted Ambedkar name",
+          "summary": "Ambedkar's name was reportedly muted in the film Makkal Kavalan; the state may act."
         },
         {
-          "headline": "DMK MLA arrested at Chennai airport",
-          "summary": "Vasantham Karthikeyan was held in a case of threatening a woman official; Stalin condemned it."
+          "headline": "Chennai boy 2nd at FIA Karting Shootout",
+          "summary": "Rivaan Dev Preetham placed second in the junior category in Athens."
         }
       ]
     },
@@ -153,20 +153,20 @@
       "label": "India",
       "items": [
         {
-          "headline": "RBI raises repo rate to 6%",
-          "summary": "A surprise 50 bps hike; Sensex and Nifty ended a three-day losing run."
+          "headline": "Congress wins Leh hill council, ends BJP rule",
+          "summary": "The party took 19 seats in the Ladakh council polls."
         },
         {
-          "headline": "Odisha spurious liquor deaths rise to 37",
-          "summary": "95 people are being treated in Balasore and Cuttack hospitals."
+          "headline": "Vande Bharat: catering fee charged by default",
+          "summary": "A two-year trial on 39 trains adds Rs 15–260 whether or not you eat."
         },
         {
-          "headline": "SC bench to hear election commission law on Dec 8",
-          "summary": "Five judges will hear pleas against the law that removed the CJI from the selection panel."
+          "headline": "INDIA bloc leaves RJD, NCP(SP) out of talks",
+          "summary": "Both had MPs who voted for the delimitation amendment bill on 1 Dec."
         },
         {
-          "headline": "RJD to expel 3 MPs who backed delimitation bill",
-          "summary": "Rebels include Misa Bharti; AAP also seeks disqualification of an MP."
+          "headline": "Ex-Bank of America India chief Kaku Nakhate dies",
+          "summary": "She led the bank's India business for about 15 years."
         }
       ]
     },
@@ -175,16 +175,16 @@
       "label": "Berlin",
       "items": [
         {
-          "headline": "Senate wants order officers on duty at New Year",
-          "summary": "It asks districts to check firework sales on 31 Dec; six districts have no patrols planned."
+          "headline": "Ringbahn evening breaks Westend–Beusselstraße",
+          "summary": "Evening interruptions run 7–11 Dec; check S-Bahn info before travel."
         },
         {
-          "headline": "Hanover–Berlin trains detour from 13 Dec",
-          "summary": "With DB's new timetable, trips via Magdeburg take about 80 minutes longer for a year."
+          "headline": "RE1 cut Fürstenwalde–Ostbahnhof until 11 Dec",
+          "summary": "The S8 also has a gap Mühlenbeck–Birkenwerder until 11 Dec."
         },
         {
-          "headline": "Advent markets open across the city today",
-          "summary": "Domäne Dahlem and Alt-Rixdorf at Richardplatz are among Sunday's Christmas markets."
+          "headline": "Hanukkah festival in Berlin with Chancellor Merz",
+          "summary": "Merz joined the Jewish festival of lights celebration in the capital."
         }
       ]
     },
@@ -193,20 +193,20 @@
       "label": "Germany",
       "items": [
         {
-          "headline": "Deutschlandticket rises to €66.80 in January",
-          "summary": "Lapsed subscriptions can still be reactivated until 31 Dec."
+          "headline": "Sachsen-Anhalt elects premier on 8 Dec",
+          "summary": "AfD's Siegmund, Linke's von Angern and SPD's Grimm-Benne are candidates."
         },
         {
-          "headline": "Fuel tax cut ends 31 Dec",
-          "summary": "Pump prices could rise by up to 17 cents per litre on 1 Jan."
+          "headline": "Mercedes deal avoids German plant closures",
+          "summary": "Staff work 2.5 extra unpaid hours a week; Mercedes invests over €7bn."
         },
         {
-          "headline": "Digital driving licence arrives mid-December",
-          "summary": "The optional i-Kfz app shows your licence on an NFC phone; the card stays valid."
+          "headline": "Flixtrain tickets now on DB platforms",
+          "summary": "Sales start 7 Dec for travel from the 13 Dec timetable change."
         },
         {
-          "headline": "Court: schools may demand measles proof",
-          "summary": "Federal court says parents can refuse vaccination only on medical grounds."
+          "headline": "Bank loss certificate deadline is 15 Dec",
+          "summary": "Request it from your bank to offset share losses in your tax return."
         }
       ]
     },
@@ -215,20 +215,20 @@
       "label": "World",
       "items": [
         {
-          "headline": "US F-16 goes down near Hormuz",
-          "summary": "The pilot was rescued; officials suspect an Iranian surface-to-air missile."
+          "headline": "Israel claims Hamas military chief killed",
+          "summary": "Israel named Nafiz Sabih as the target of a Gaza strike; not yet confirmed."
         },
         {
-          "headline": "Pakistan ends mine siege; 8 hostages killed",
-          "summary": "All seven attackers died at the Reko Diq copper-gold site in Balochistan."
+          "headline": "Hezbollah vows indefinite protests in Lebanon",
+          "summary": "Clashes with security forces led President Aoun to warn against escalation."
         },
         {
-          "headline": "Tunnel truck fire in China kills 26",
-          "summary": "The blaze hit the Jikeng tunnel in Fujian province."
+          "headline": "Violence derails Ebola response in DR Congo",
+          "summary": "The WHO chief warned fighting is hampering work at the outbreak's epicentre."
         },
         {
-          "headline": "Ukraine and allies ask Russia for talks date",
-          "summary": "Five European states, the EU and NATO issued a joint call for peace talks."
+          "headline": "Gambia's Barrow seeks third term",
+          "summary": "Polls suggest the president is on course to win the election."
         }
       ]
     },
@@ -237,60 +237,60 @@
       "label": "Tech",
       "items": [
         {
-          "headline": "Nvidia misses 10-Q deadline",
-          "summary": "It admitted financial-control weaknesses; shares fell about 7.5%."
+          "headline": "Apple weighs an App Store for AI agents",
+          "summary": "Bloomberg reports Apple is discussing a store for agents built by other developers."
         },
         {
-          "headline": "OpenAI and Anthropic speed up post-quantum move",
-          "summary": "Both aim to finish by mid-2027 after AI testing found crypto weaknesses."
+          "headline": "Meta removed 1.5M under-16 accounts in Australia",
+          "summary": "Figures cover the first year of Australia's teen social media ban."
         },
         {
-          "headline": "Chrome to drop P-256 certificate trust in 2027",
-          "summary": "Google and Mozilla act after an NSA warning; change starts 15 March 2027."
+          "headline": "Nvidia reviews Taiwan chip shipments",
+          "summary": "A filing says it is checking compliance with US export law."
         },
         {
-          "headline": "TSMC pledges another $100B in Arizona",
-          "summary": "Announced at the groundbreaking of its fifth US chip plant."
+          "headline": "Alibaba releases open Qwen4-35B-A3B model",
+          "summary": "The multimodal model uses 3B active parameters, a third of a rival's size."
         }
       ]
     }
   ],
   "german_of_the_day": [
     {
-      "word": "der Weihnachtsmarkt",
-      "meaning": "Christmas market",
-      "example_de": "Wir gehen heute auf den Weihnachtsmarkt.",
-      "example_en": "We are going to the Christmas market today."
+      "word": "der Schnee",
+      "meaning": "snow",
+      "example_de": "Der Schnee ist weiß.",
+      "example_en": "The snow is white."
     },
     {
-      "word": "die Kerze",
-      "meaning": "candle",
-      "example_de": "Die Kerze ist sehr hell.",
-      "example_en": "The candle is very bright."
+      "word": "die Mütze",
+      "meaning": "woolly hat / cap",
+      "example_de": "Ich trage eine warme Mütze.",
+      "example_en": "I am wearing a warm hat."
     },
     {
-      "word": "das Brot",
-      "meaning": "bread",
-      "example_de": "Ich kaufe frisches Brot.",
-      "example_en": "I buy fresh bread."
+      "word": "das Fenster",
+      "meaning": "window",
+      "example_de": "Bitte mach das Fenster zu.",
+      "example_en": "Please close the window."
     }
   ],
   "tech_jargon": [
     {
-      "term": "Hallucination",
-      "full_form": "AI hallucination",
-      "meaning": "When an AI states something false as fact, e.g. citing a book that does not exist."
+      "term": "AI agent",
+      "full_form": "Autonomous AI agent",
+      "meaning": "An AI that plans and takes actions with tools, e.g. booking a train by searching, filling forms and paying."
     },
     {
-      "term": "Hydration",
-      "full_form": "Client-side hydration",
-      "meaning": "JS attaches event handlers to server-rendered HTML so it becomes interactive, e.g. React hydrateRoot."
+      "term": "Debounce",
+      "full_form": "Debouncing",
+      "meaning": "Waiting until input pauses before running code, e.g. searching only 300 ms after the user stops typing."
     }
   ],
   "kids_corner": {
-    "type": "Joke",
-    "text": "Why did the cookie go to the doctor?",
-    "answer": "Because it felt crummy!"
+    "type": "Riddle",
+    "text": "What has hands and a face, but can't clap or smile?",
+    "answer": "A clock!"
   },
   "ongoing_updates": [],
   "market_movers": {
