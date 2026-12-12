@@ -2,126 +2,126 @@
   "meta": {
     "schema_version": "1.5",
     "type": "daily_news_digest",
-    "generated_at": "2026-12-11T06:21:00+01:00",
-    "date": "2026-12-11",
-    "date_label": "Fri, 11 Dec 2026",
-    "updated_label": "06:21",
-    "updated_full": "Friday, 11 December 2026, 06:21",
+    "generated_at": "2026-12-12T06:23:20+01:00",
+    "date": "2026-12-12",
+    "date_label": "Sat, 12 Dec 2026",
+    "updated_label": "06:23",
+    "updated_full": "Saturday, 12 December 2026, 06:23",
     "timezone": "Europe/Berlin",
     "reading_time_min": 6,
     "language": "en",
     "tamil_date": {
-      "label": "கார்த்திகை 25",
+      "label": "கார்த்திகை 26",
       "month_en": "Karthigai",
-      "day": 25
+      "day": 26
     }
   },
   "markets": [
     {
       "id": "dax",
       "name": "DAX",
-      "value": 25605.05,
-      "change_pct": -1.43,
+      "value": 25315.6,
+      "change_pct": -1.13,
       "status": "closed",
-      "as_of": "2026-12-10"
+      "as_of": "2026-12-11"
     },
     {
       "id": "nifty",
       "name": "Nifty 50",
-      "value": 25719.45,
-      "change_pct": -0.94,
+      "value": 25921.8,
+      "change_pct": 0.79,
       "status": "closed",
-      "as_of": "2026-12-10"
+      "as_of": "2026-12-11"
     },
     {
       "id": "sensex",
       "name": "Sensex",
-      "value": 83839.77,
-      "change_pct": -0.8,
+      "value": 84605.19,
+      "change_pct": 0.9,
       "status": "closed",
-      "as_of": "2026-12-10"
+      "as_of": "2026-12-11"
     },
     {
       "id": "spx",
       "name": "S&P 500",
-      "value": 7046.57,
-      "change_pct": -2.91,
+      "value": 7066.17,
+      "change_pct": 0.28,
       "status": "closed",
-      "as_of": "2026-12-10"
+      "as_of": "2026-12-11"
     },
     {
       "id": "ndx",
       "name": "Nasdaq",
-      "value": 23334.34,
-      "change_pct": -3.03,
+      "value": 23587.96,
+      "change_pct": 1.09,
       "status": "closed",
-      "as_of": "2026-12-10"
+      "as_of": "2026-12-11"
     },
     {
       "id": "eurinr",
       "name": "EUR/INR",
-      "value": 100.7088,
-      "change_pct": null,
+      "value": 100.004,
+      "change_pct": -0.7,
       "status": "closed",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "source": "ECB reference rate"
     },
     {
       "id": "usdinr",
       "name": "USD/INR",
-      "value": 92.75,
-      "change_pct": 0.18,
+      "value": 92.42,
+      "change_pct": -0.36,
       "status": "closed",
-      "as_of": "2026-12-10"
+      "as_of": "2026-12-11"
     },
     {
       "id": "eurusd",
       "name": "EUR/USD",
-      "value": 1.0855,
-      "change_pct": null,
+      "value": 1.082,
+      "change_pct": -0.32,
       "status": "closed",
-      "as_of": "2026-12-10"
+      "as_of": "2026-12-11"
     },
     {
       "id": "gold",
       "name": "Gold",
-      "value": 3713.1,
-      "change_pct": -2.33,
+      "value": 3753.4,
+      "change_pct": 0.2,
       "status": "closed",
-      "as_of": "2026-12-10"
+      "as_of": "2026-12-11"
     },
     {
       "id": "brent",
       "name": "Brent",
-      "value": 89.7,
-      "change_pct": -1.16,
+      "value": 85.86,
+      "change_pct": null,
       "status": "closed",
-      "as_of": "2026-12-09"
+      "as_of": "2026-12-11"
     }
   ],
   "top3": [
     {
       "rank": 1,
       "category": "markets",
-      "headline": "Wall Street's worst day in weeks: Dow −1,587",
-      "what_happened": "S&P 500 fell 2.9% and Nasdaq 3.0% as a hawkish Fed, sticky inflation and AI-funding fears hit stocks.",
-      "why_it_matters": "Chip and AI stocks led the fall; European and Indian markets also closed lower.",
+      "headline": "Chips rebound, oil slumps ~6% as stocks end rough week",
+      "what_happened": "Nasdaq rose 1.1% on Friday as chip stocks jumped 4.2%; oil fell about 6%, but S&P 500 still lost 3.2% on the week.",
+      "why_it_matters": "Cheaper oil eases inflation fears; the DAX fell 1.1% and ended the week about 2.3% lower.",
       "image": null
     },
     {
       "rank": 2,
       "category": "world",
-      "headline": "Eisenkot sworn in as Israel's PM, Netanyahu out",
-      "what_happened": "The Knesset backed Gadi Eisenkot's government 58–50, ending Netanyahu's long time in power.",
-      "why_it_matters": "His minority government could fall easily; he backs the US Gaza ceasefire plan.",
+      "headline": "Trump: Putin agrees to two holiday ceasefires",
+      "what_happened": "Trump says Russia agreed to pause fighting 31 Dec–2 Jan and 6–8 Jan, and a 3,404-prisoner swap is finalised.",
+      "why_it_matters": "It is the first agreed pause in months; a Christmas truce is still only being considered.",
       "image": null
     },
     {
       "rank": 3,
-      "category": "tech",
-      "headline": "Nvidia warns of AI financing risks, sinks 5.5%",
-      "what_happened": "Delayed filings flagged partners struggling to fund data centres and possible material fines.",
-      "why_it_matters": "Nvidia sets the tone for AI stocks; doubts about AI spending hit the whole sector.",
+      "category": "germany",
+      "headline": "Bundestag passes fuel price cap from January",
+      "what_happened": "A daily maximum fuel price replaces the noon rule; the first cap is expected from about 6 January.",
+      "why_it_matters": "It aims to stop sudden price jumps when the fuel discount ends; the Bundesrat must still agree.",
       "image": null
     }
   ],
@@ -131,20 +131,20 @@
       "label": "Tamil Nadu",
       "items": [
         {
-          "headline": "Chennai gets piped water only every 2 days",
-          "summary": "CMWSSB started alternate-day supply in all 15 zones as reservoirs fell to about 35%."
+          "headline": "Ex-minister Anbil Mahesh released on bail",
+          "summary": "He left Puzhal prison after the Madras HC gave conditional bail in a school-recognition bribery case."
         },
         {
-          "headline": "Dengue vaccine expected in TN in January",
-          "summary": "Health Minister K.G. Arunraj said a dengue vaccine should reach Tamil Nadu in January 2027."
+          "headline": "TN to subsidise 20,000 EV charging stations",
+          "summary": "Rs 50 crore over five years for public chargers, plus separate support for apartment complexes."
         },
         {
-          "headline": "Vandalur Zoo's escaped tiger tranquilised",
-          "summary": "Forest staff sedated the tiger after a search that used kumki elephants."
+          "headline": "EB temporary-to-permanent switch goes online-only",
+          "summary": "From 14 Dec, converting a temporary power connection must be applied for online."
         },
         {
-          "headline": "CMRL invites private firms for Metro Phase 2",
-          "summary": "Chennai Metro asked companies to join Phase 2 work, which adds three new stations."
+          "headline": "SC bars dargah flag at disputed Thiruparankundram tree",
+          "summary": "The Supreme Court stopped the flag hoisting at the contested tree during the Urs festival."
         }
       ]
     },
@@ -153,20 +153,20 @@
       "label": "India",
       "items": [
         {
-          "headline": "Modi starts four-nation tour in Prague",
-          "summary": "It is the first visit by an Indian PM to the Czech Republic."
+          "headline": "Modi in Canada; trade deal announcement expected",
+          "summary": "Modi and PM Carney are set to announce concluded free-trade talks; a Toronto rally is planned."
         },
         {
-          "headline": "Tata Sons tells RBI it will list its shares",
-          "summary": "Tata Sons plans a stock market listing within 180 days of shareholder approval."
+          "headline": "SC moves Twisha Sharma trial to Delhi",
+          "summary": "The trial shifts from Bhopal to Rouse Avenue court; the mother-in-law was granted bail."
         },
         {
-          "headline": "Karnataka repeals its anti-conversion law",
-          "summary": "The Assembly passed the repeal bill without debate as BJP MLAs protested."
+          "headline": "India slams Pakistan at UNSC over Afghan ports",
+          "summary": "Envoy P. Harish said Pakistan is weaponising Afghanistan's landlocked status."
         },
         {
-          "headline": "Lakshya Sen beats world No. 3 Antonsen",
-          "summary": "He won in three games at the BWF World Tour Finals in Hangzhou."
+          "headline": "Manipur's displaced voters to get postal ballots",
+          "summary": "The CEC said all 3,078 polling stations will also have webcasting."
         }
       ]
     },
@@ -175,20 +175,16 @@
       "label": "Berlin",
       "items": [
         {
-          "headline": "Berlin backs states' push to probe AfD ban",
-          "summary": "Ten states, including Berlin, now support gathering evidence for a possible AfD ban case."
+          "headline": "Stability council flags Berlin's budget",
+          "summary": "Irregular budget figures were found; a possible budget emergency is now being examined."
         },
         {
-          "headline": "Protests planned Sat at AfD's planned Berlin HQ",
-          "summary": "Several demos are set for 12 Dec, incl. 2pm at Am Köllnischen Park and Brandenburger Tor."
+          "headline": "Senate approves 150-ha Buchholz Nord business park",
+          "summary": "The framework plan passed; Berlin also wants to push its EXPO 2035 bid."
         },
         {
-          "headline": "Free 'Worlds in Repair' show opens in Kreuzberg",
-          "summary": "The exhibition opens Fri at Kunstquartier Bethanien and runs until 21 Dec."
-        },
-        {
-          "headline": "Köpenick market setup slows traffic until Mon",
-          "summary": "Christmas market building on Schlossplatz may cause restrictions until about noon on 14 Dec."
+          "headline": "Germany returns Nazi-looted art to Berlin dealer's heirs",
+          "summary": "A drawing once sold under Nazi pressure, later in Hitler's collection, goes back to the family."
         }
       ]
     },
@@ -197,20 +193,16 @@
       "label": "Germany",
       "items": [
         {
-          "headline": "Fuel '12 o'clock rule' to end this year",
-          "summary": "Petrol stations will be able to raise prices at any time of day again from 2027."
+          "headline": "Fuel price cap replaces noon rule in 2027",
+          "summary": "A daily maximum price is set from early January for four months, extendable to year-end."
         },
         {
-          "headline": "Company bankruptcies hit highest since 2012",
-          "summary": "Creditreform counts 26,200 insolvencies in 2026, up 9% on last year."
+          "headline": "Care reform passed: childless pay more from Jan",
+          "summary": "Childless surcharge rises from 0.6 to 0.9 points; new Grade 1 cases lose the €131 monthly allowance."
         },
         {
-          "headline": "Vodafone customers can join refund claim",
-          "summary": "After a court voided a €5/month price rise, users can register free for the class action."
-        },
-        {
-          "headline": "AfD premier Siegmund joins first MPK in Berlin",
-          "summary": "Saxony-Anhalt's new AfD leader met Merz and other state premiers at the year's last meeting."
+          "headline": "Electronic receipts to replace paper from 2028",
+          "summary": "Shops will have to issue e-receipts instead of paper ones, under the same new law."
         }
       ]
     },
@@ -219,20 +211,20 @@
       "label": "World",
       "items": [
         {
-          "headline": "Eisenkot wins Knesset vote 58–50",
-          "summary": "Israel's new PM leads a minority government with outside support from Arab and Haredi MPs."
+          "headline": "Russia–Ukraine: 3,404 prisoners to be swapped",
+          "summary": "Trump says the swap is final, with half returning from each side, plus two short ceasefires."
         },
         {
-          "headline": "Houthi projectile damages Riyadh tower",
-          "summary": "A strike hit Riyadh's Kingdom Tower and injured 13 people."
+          "headline": "US Congress races to avoid government shutdown",
+          "summary": "Lawmakers are still without a funding deal about two days before money runs out."
         },
         {
-          "headline": "North Korea fires short-range missiles",
-          "summary": "Pyongyang launched several ballistic missiles toward the sea."
+          "headline": "Nigeria confirms big migration database breach",
+          "summary": "Passports of high-profile travellers from six countries, incl. India's PM, were exposed."
         },
         {
-          "headline": "Australia fines TikTok over under-16 ban",
-          "summary": "Regulators fined TikTok A$364,000 under the new teen social media ban."
+          "headline": "GTA 6 wins Game of the Year at Game Awards",
+          "summary": "Rockstar's game was the big winner at Thursday's ceremony in Los Angeles."
         }
       ]
     },
@@ -241,60 +233,60 @@
       "label": "Tech",
       "items": [
         {
-          "headline": "Nscale pauses Anthropic data centre build",
-          "summary": "The West Virginia campus is on hold while financing is sorted out."
+          "headline": "Getty loses UK appeal against Stability AI",
+          "summary": "Judges ruled unanimously that AI model weights are not copies of the training images."
         },
         {
-          "headline": "DeepSeek eyes ~$250B IPO valuation",
-          "summary": "China's AI lab may file for a Shanghai listing by early February, Reuters reports."
+          "headline": "Anthropic delays next flagship model training",
+          "summary": "An internal model crossed its AI-research risk threshold, so it raised that rating to 'uncertain'."
         },
         {
-          "headline": "Time names Dario Amodei Person of the Year",
-          "summary": "The Anthropic CEO is Time's 2026 Person of the Year."
+          "headline": "Claude Duet launches in 150+ countries",
+          "summary": "The app left research preview with no waitlist, but not yet in the EEA, UK or Switzerland."
         },
         {
-          "headline": "Broadcom lifts AI chip forecast, stock rises",
-          "summary": "It raised its fiscal 2027 AI semiconductor revenue outlook; shares gained 2%."
+          "headline": "Nvidia to keep ownership of regional cloud systems",
+          "summary": "Huang told US lawmakers this lets Nvidia track where its systems are located."
         }
       ]
     }
   ],
   "german_of_the_day": [
     {
-      "word": "der Markt",
-      "meaning": "market",
-      "example_de": "Der Weihnachtsmarkt ist sehr schön.",
-      "example_en": "The Christmas market is very nice."
+      "word": "die Tankstelle",
+      "meaning": "petrol station",
+      "example_de": "Die Tankstelle ist an der Ecke.",
+      "example_en": "The petrol station is on the corner."
     },
     {
-      "word": "die Kerze",
-      "meaning": "candle",
-      "example_de": "Die Kerze brennt auf dem Tisch.",
-      "example_en": "The candle is burning on the table."
+      "word": "der Schnee",
+      "meaning": "snow",
+      "example_de": "Der Schnee ist weiß und kalt.",
+      "example_en": "The snow is white and cold."
     },
     {
-      "word": "das Geschenk",
-      "meaning": "gift, present",
-      "example_de": "Das Geschenk ist für meine Mutter.",
-      "example_en": "The present is for my mother."
+      "word": "das Brot",
+      "meaning": "bread",
+      "example_de": "Das Brot ist noch warm.",
+      "example_en": "The bread is still warm."
     }
   ],
   "tech_jargon": [
     {
-      "term": "RAG",
-      "full_form": "Retrieval-Augmented Generation",
-      "meaning": "The AI first looks up relevant documents, then answers using them, e.g. a chatbot reading your help docs."
+      "term": "Model weights",
+      "full_form": "Neural network parameters",
+      "meaning": "The learned numbers inside an AI model, e.g. billions of values that decide how it answers."
     },
     {
-      "term": "Debounce",
-      "full_form": "Input debouncing",
-      "meaning": "Wait until the user stops typing before running code, e.g. search fires 300 ms after the last key."
+      "term": "Hydration",
+      "full_form": "Client-side hydration",
+      "meaning": "JS attaches events to server-rendered HTML so it becomes interactive, e.g. a button starts working."
     }
   ],
   "kids_corner": {
-    "type": "Riddle",
-    "text": "What has hands and a face, but can't clap or smile?",
-    "answer": "A clock!"
+    "type": "Fun fact",
+    "text": "Mercury is the smallest planet, has no moons, and a year there lasts only 88 Earth days!",
+    "answer": null
   },
   "ongoing_updates": [],
   "market_movers": {
