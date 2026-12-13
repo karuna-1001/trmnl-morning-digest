@@ -1,0 +1,40 @@
+# Hourly backup of Berlin weather for the TRMNL screen.
+# GitHub's servers fetch Open-Meteo (not TRMNL's shared servers) and save it as weather.json.
+name: Weather backup
+
+on:
+  schedule:
+    - cron: "7 3-21 * * *"   # every hour, about 04:07–22:07 Berlin time (UTC times)
+  workflow_dispatch:          # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weather-backup
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch Open-Meteo
+        run: |
+          URL="https://api.open-meteo.com/v1/forecast?latitude=52.52&longitude=13.41&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,relative_humidity_2m&hourly=temperature_2m,apparent_temperature,weather_code,precipitation_probability&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,uv_index_max,sunrise,sunset&timezone=Europe%2FBerlin&forecast_days=4"
+          curl -fsS --retry 3 --retry-delay 20 "$URL" -o weather.new
+          # keep the old file unless the new one is real weather data
+          python3 -c "import json,sys; d=json.load(open('weather.new')); sys.exit(0 if d.get('current') and d.get('hourly') else 1)"
+          mv weather.new weather.json
+
+      - name: Save to repo
+        run: |
+          git config user.name "weather-bot"
+          git config user.email "weather-bot@users.noreply.github.com"
+          git add weather.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Weather $(TZ=Europe/Berlin date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin main && exit 0; sleep 10; done
+          exit 1
