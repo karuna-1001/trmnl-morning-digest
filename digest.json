@@ -2,126 +2,126 @@
   "meta": {
     "schema_version": "1.5",
     "type": "daily_news_digest",
-    "generated_at": "2026-12-14T06:21:22+01:00",
-    "date": "2026-12-14",
-    "date_label": "Mon, 14 Dec 2026",
+    "generated_at": "2026-12-15T06:21:15+01:00",
+    "date": "2026-12-15",
+    "date_label": "Tue, 15 Dec 2026",
     "updated_label": "06:21",
-    "updated_full": "Monday, 14 December 2026, 06:21",
+    "updated_full": "Tuesday, 15 December 2026, 06:21",
     "timezone": "Europe/Berlin",
     "reading_time_min": 6,
     "language": "en",
     "tamil_date": {
-      "label": "கார்த்திகை 28",
+      "label": "கார்த்திகை 29",
       "month_en": "Karthigai",
-      "day": 28
+      "day": 29
     }
   },
   "markets": [
     {
       "id": "dax",
       "name": "DAX",
-      "value": 25315.6,
-      "change_pct": -1.13,
+      "value": 25358.32,
+      "change_pct": 0.17,
       "status": "closed",
-      "as_of": "2026-12-11"
+      "as_of": "2026-12-14"
     },
     {
       "id": "nifty",
       "name": "Nifty 50",
-      "value": 25921.8,
-      "change_pct": 0.79,
+      "value": 25931.5,
+      "change_pct": 0.04,
       "status": "closed",
-      "as_of": "2026-12-11"
+      "as_of": "2026-12-14"
     },
     {
       "id": "sensex",
       "name": "Sensex",
-      "value": 84605.19,
-      "change_pct": 0.9,
+      "value": 84602.55,
+      "change_pct": 0.0,
       "status": "closed",
-      "as_of": "2026-12-11"
+      "as_of": "2026-12-14"
     },
     {
       "id": "spx",
       "name": "S&P 500",
-      "value": 7066.17,
-      "change_pct": 0.28,
+      "value": 6984.58,
+      "change_pct": -1.15,
       "status": "closed",
-      "as_of": "2026-12-11"
+      "as_of": "2026-12-14"
     },
     {
       "id": "ndx",
       "name": "Nasdaq",
-      "value": 23587.96,
-      "change_pct": 1.09,
+      "value": 23308.75,
+      "change_pct": -1.18,
       "status": "closed",
-      "as_of": "2026-12-11"
+      "as_of": "2026-12-14"
     },
     {
       "id": "eurinr",
       "name": "EUR/INR",
-      "value": 100.004,
-      "change_pct": -0.7,
+      "value": 99.145,
+      "change_pct": -0.86,
       "status": "closed",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "source": "ECB reference rate"
     },
     {
       "id": "usdinr",
       "name": "USD/INR",
-      "value": 92.42,
-      "change_pct": -0.36,
+      "value": 92.19,
+      "change_pct": -0.35,
       "status": "closed",
-      "as_of": "2026-12-11"
+      "as_of": "2026-12-14"
     },
     {
       "id": "eurusd",
       "name": "EUR/USD",
-      "value": 1.082,
-      "change_pct": -0.32,
+      "value": 1.0754,
+      "change_pct": -0.61,
       "status": "closed",
-      "as_of": "2026-12-11"
+      "as_of": "2026-12-14"
     },
     {
       "id": "gold",
       "name": "Gold",
-      "value": 3753.4,
-      "change_pct": 0.2,
+      "value": 3680.0,
+      "change_pct": null,
       "status": "closed",
-      "as_of": "2026-12-11"
+      "as_of": "2026-12-14"
     },
     {
       "id": "brent",
       "name": "Brent",
-      "value": 85.86,
-      "change_pct": null,
+      "value": 84.78,
+      "change_pct": 0.01,
       "status": "closed",
-      "as_of": "2026-12-11"
+      "as_of": "2026-12-14"
     }
   ],
   "top3": [
     {
       "rank": 1,
-      "category": "india",
-      "headline": "India and Canada conclude free trade deal",
-      "what_happened": "After Modi's visit, both sides finished talks to cut or remove tariffs on over 95% of trade and agreed annual summits.",
-      "why_it_matters": "It reopens ties after years of tension and could lift trade toward a $50–70bn target by 2030.",
+      "category": "markets",
+      "headline": "Chip selloff drags Wall Street; Nvidia down 3%",
+      "what_happened": "S&P 500 fell 1.15% and Nasdaq 1.18% on Monday as chip stocks slid; Nvidia hit a 52-week low amid export probes.",
+      "why_it_matters": "Nvidia has lost almost half its value since October, showing doubts about AI spending and chip exports.",
       "image": null
     },
     {
       "rank": 2,
-      "category": "world",
-      "headline": "Explosions at Serbian explosives factory near Belgrade",
-      "what_happened": "Blasts at the Prva Iskra plant in Barič on 12 Dec killed several people, incl. a firefighter, and injured hundreds.",
-      "why_it_matters": "It is one of Serbia's worst industrial accidents; the cause is under investigation.",
+      "category": "india",
+      "headline": "India retail inflation rises to 6.17% in November",
+      "what_happened": "CPI rose from 6.09% to 6.17%; food inflation hit 9.04%, with onions up about 118% from a year ago.",
+      "why_it_matters": "Second month above RBI's 6% limit, making interest-rate cuts less likely and squeezing household budgets.",
       "image": null
     },
     {
       "rank": 3,
-      "category": "tech",
-      "headline": "OpenAI ships GPT-6.3 Astra amid revenue miss",
-      "what_happened": "The new flagship adds video/audio understanding and long reasoning; reports say Nov enterprise revenue missed target by 42%.",
-      "why_it_matters": "Stronger models at the same price, but doubts grow about AI firms' income versus huge spending.",
+      "category": "world",
+      "headline": "G20 summit in Miami; Trump to dine with Xi tonight",
+      "what_happened": "Leaders met at Trump's Doral resort; Trump and Xi hold a small dinner on Tuesday, with a trade-truce extension likely.",
+      "why_it_matters": "US–China trade ties affect tariffs, prices and markets worldwide; no big announcements are expected.",
       "image": null
     }
   ],
@@ -131,16 +131,24 @@
       "label": "Tamil Nadu",
       "items": [
         {
-          "headline": "CM Vijay back from Norway, investments to follow",
-          "summary": "He attended the Nobel Peace Prize ceremony in Oslo and held investment talks; announcements are expected."
+          "headline": "SC orders closure of 198 TN tanneries",
+          "summary": "The Supreme Court said they pollute the Palar river and called pollution boards useless."
         },
         {
-          "headline": "Muslim groups plan mosque protests over SC flag ruling",
-          "summary": "They object to the Supreme Court order barring a dargah flag at the disputed Thiruparankundram tree."
+          "headline": "Vandalur schools and zoo reopen after tiger caught",
+          "summary": "Schools, colleges and the zoo reopened after a week-long closure; the tiger is in good health."
         },
         {
-          "headline": "Rahul Gandhi: 'I too am a Tamilian'",
-          "summary": "The Congress leader used the line while attacking the BJP and RSS."
+          "headline": "TN: no land for Navodaya schools without 2-language rule",
+          "summary": "The state told the Supreme Court JNV schools must follow its Tamil-English policy."
+        },
+        {
+          "headline": "TN inflation 7.41%, food prices up 12.89%",
+          "summary": "Tamil Nadu has India's second-highest food inflation in November, after Karnataka."
+        },
+        {
+          "headline": "Madras HC questions officials in library book scam",
+          "summary": "The court asked about IAS and IPS officers' role in alleged corruption in buying library books."
         }
       ]
     },
@@ -149,20 +157,20 @@
       "label": "India",
       "items": [
         {
-          "headline": "Reliance to pay Rs 16,371 cr to settle KG gas dispute",
-          "summary": "Paid in two parts (Dec 2026, Apr 2027) via SC-supervised mediation; Reliance admits no liability."
+          "headline": "Microsoft outage delays and cancels IndiGo flights",
+          "summary": "A global Microsoft Azure glitch delayed 74 IndiGo flights in Chennai and cancelled others."
         },
         {
-          "headline": "Ganga water treaty with Bangladesh expires",
-          "summary": "The 30-year Farakka deal ended on 12 Dec with no replacement, leaving dry-season sharing unclear."
+          "headline": "India building two nuclear attack submarines",
+          "summary": "The Navy chief confirmed the Project 77 subs, being built in Visakhapatnam; first due around 2036."
         },
         {
-          "headline": "Cross-border tunnel found in Samba, Jammu",
-          "summary": "Forces foiled an infiltration bid and found a suspected tunnel along the border."
+          "headline": "Bombay HC rejects VW's $1.4bn customs challenge",
+          "summary": "Volkswagen gets six weeks to appeal to the Supreme Court over alleged misdeclared car kits."
         },
         {
-          "headline": "Sri Lanka beat India in first ODI",
-          "summary": "Kusal Mendis and Pavan Rathnayake hit centuries in a six-wicket win in Visakhapatnam."
+          "headline": "Sensex and Nifty end flat",
+          "summary": "Nifty closed at 25,931 and Sensex at 84,603 as foreign investors sold."
         }
       ]
     },
@@ -171,20 +179,24 @@
       "label": "Berlin",
       "items": [
         {
-          "headline": "Direct Berlin–Paris train returns",
-          "summary": "With the new timetable from 13 Dec there are also more Sprinter trains from Berlin to Stuttgart."
+          "headline": "Rigaer Straße 94 eviction set for today",
+          "summary": "Police set a restricted zone with a protest ban in Friedrichshain; expect road closures."
         },
         {
-          "headline": "Berlin forest report: over half of trees damaged",
-          "summary": "The 2026 forest condition report says more than half of trees checked show clear damage."
+          "headline": "Free NYE tickets for Brandenburg Gate from today",
+          "summary": "Tickets for the free New Year's Eve party go on sale; DJ Dr. Motte will play."
         },
         {
-          "headline": "Quartier 206 on Friedrichstraße auctioned",
-          "summary": "The luxury shopping arcade sold for €93.5 million."
+          "headline": "Senate Chancellery data hit by Rhysida hack",
+          "summary": "Data going back to 2018 leaked in the cyberattack on Berlin's state network."
         },
         {
-          "headline": "Thaw ahead: up to 13 °C before Christmas",
-          "summary": "After snow warnings for Brandenburg, milder weather is expected from Monday."
+          "headline": "One dead in shooting on Kantstraße",
+          "summary": "A man was killed and another badly hurt in Charlottenburg; police seek witnesses."
+        },
+        {
+          "headline": "Stadtbad Schöneberg fully open again",
+          "summary": "After months of technical problems, the pool can be used without limits."
         }
       ]
     },
@@ -193,20 +205,24 @@
       "label": "Germany",
       "items": [
         {
-          "headline": "Flixbus crash on A24 near Schwerin",
-          "summary": "A Berlin–Hamburg bus overturned in winter conditions; at least 2 dead and 19 injured."
+          "headline": "11 health insurers to cut rates in 2027",
+          "summary": "Nearly 5 million people will pay less from 1 January; check your Krankenkasse."
         },
         {
-          "headline": "Beitragsservice letters arrive from Monday",
-          "summary": "Households must reply to the broadcasting-fee letter, even if they already pay."
+          "headline": "Planned 2027 immigration and citizenship changes",
+          "summary": "Plans include a higher Blue Card salary limit and stricter citizenship rules; not yet law."
         },
         {
-          "headline": "Deutschlandticket: reactivate by 31 Dec",
-          "summary": "Lapsed subscriptions can be restored in the DB app; the monthly price rises on 1 Jan."
+          "headline": "WhatsApp, Instagram and Facebook outage",
+          "summary": "Meta confirmed Monday's disruption; over 8,000 WhatsApp problem reports in Germany."
         },
         {
-          "headline": "Rooftop solar support kept until 2030",
-          "summary": "The Bundestag cut renewable subsidies but kept them for small systems online before end-2030."
+          "headline": "Over 130,000 protest first AfD state leader",
+          "summary": "Marches followed Ulrich Siegmund becoming Saxony-Anhalt's minister-president."
+        },
+        {
+          "headline": "Weak Christmas trade for shops",
+          "summary": "72% of retailers in an HDE survey said business was not good before the third Advent."
         }
       ]
     },
@@ -215,16 +231,24 @@
       "label": "World",
       "items": [
         {
-          "headline": "World's oldest person dies at 117",
-          "summary": "Briton Ethel Caterham died; she had held the title of the world's oldest living person."
+          "headline": "Iran says it hit US drone centre in Kuwait",
+          "summary": "Kuwait called it a dangerous escalation and said air defences intercepted the drones."
         },
         {
-          "headline": "Trump signs bill averting US shutdown",
-          "summary": "The funding law keeps the US government open after last-minute talks in Congress."
+          "headline": "Tanker hit by projectile near Strait of Hormuz",
+          "summary": "A fire broke out on a tanker off Oman; no casualties were reported."
         },
         {
-          "headline": "Vance: 'the era of globalism is over'",
-          "summary": "The US Vice President spoke to business leaders in Florida ahead of the G20 summit."
+          "headline": "Trump: US agrees to sell F-35s to Turkey",
+          "summary": "He said this after meeting Erdogan at the G20; talks on the deal's size continue."
+        },
+        {
+          "headline": "Israel approves state inquiry into 7 October",
+          "summary": "The cabinet voted unanimously for a commission reaching back to 2014."
+        },
+        {
+          "headline": "Australia marks one year since Bondi attack",
+          "summary": "Leaders vowed to fight antisemitism; a royal commission reports on Friday."
         }
       ]
     },
@@ -233,60 +257,60 @@
       "label": "Tech",
       "items": [
         {
-          "headline": "Meta blocks AI assistants on WhatsApp Business",
-          "summary": "From today, general AI bots are barred outside Europe, Brazil and Turkey; Meta's own agent stays."
+          "headline": "Oracle revenue up 38% to $22.1bn",
+          "summary": "Cloud grew strongly on Google and Meta deals; shares rose about 5% after hours."
         },
         {
-          "headline": "AI-driven attacks hit 17 US state job portals",
-          "summary": "Several states took unemployment sites offline; Maryland declared a state of emergency."
+          "headline": "Vite flaw used to steal AI coding agent keys",
+          "summary": "Attackers abused a Vite bug to grab credentials of Claude Code, Codex and Gemini CLI."
         },
         {
-          "headline": "Cloudflare to share page data with AI services",
-          "summary": "From 15 Jan, all sites share page metadata (not content) with AI/search by default; opt-out exists."
+          "headline": "DeepSeek releases V4.1 Flash model",
+          "summary": "The 763B-parameter model was trained on both Nvidia and Huawei Ascend chips."
         },
         {
-          "headline": "DeepMind releases AlphaFold Kinome",
-          "summary": "An AlphaFold 3-based model with 154.7 million predictions of which enzymes tag proteins."
+          "headline": "OpenAI launches Skydive",
+          "summary": "A voice-driven tool that lets ChatGPT operate a computer for the user."
         }
       ]
     }
   ],
   "german_of_the_day": [
     {
-      "word": "der Zug",
-      "meaning": "train",
-      "example_de": "Der Zug fährt nach Paris.",
-      "example_en": "The train goes to Paris."
+      "word": "die Krankenkasse",
+      "meaning": "health insurance fund",
+      "example_de": "Meine Krankenkasse ist günstig.",
+      "example_en": "My health insurance is cheap."
     },
     {
-      "word": "die Fahrkarte",
-      "meaning": "ticket",
-      "example_de": "Ich kaufe eine Fahrkarte.",
-      "example_en": "I buy a ticket."
+      "word": "das Geschenk",
+      "meaning": "gift, present",
+      "example_de": "Das Geschenk ist für dich.",
+      "example_en": "The gift is for you."
     },
     {
-      "word": "das Fenster",
-      "meaning": "window",
-      "example_de": "Das Fenster ist offen.",
-      "example_en": "The window is open."
+      "word": "der Schlüssel",
+      "meaning": "key",
+      "example_de": "Wo ist der Schlüssel?",
+      "example_en": "Where is the key?"
     }
   ],
   "tech_jargon": [
     {
-      "term": "Context window",
-      "full_form": "Model context length",
-      "meaning": "How much text an AI can read at once, e.g. a whole book versus one chapter."
+      "term": "Fine-tuning",
+      "full_form": "Model fine-tuning",
+      "meaning": "Extra training of a ready AI model on your own data, e.g. teaching it your support tickets."
     },
     {
-      "term": "Debounce",
-      "full_form": "Debounced event handler",
-      "meaning": "Wait until the user stops typing before running code, e.g. search after 300 ms."
+      "term": "Hydration",
+      "full_form": "Client-side hydration",
+      "meaning": "JS makes server-rendered HTML interactive, e.g. a static button starts working on click."
     }
   ],
   "kids_corner": {
-    "type": "Riddle",
-    "text": "What has hands and a face, but can't clap or smile?",
-    "answer": "A clock!"
+    "type": "Fun fact",
+    "text": "An octopus has three hearts and blue blood!",
+    "answer": null
   },
   "ongoing_updates": [],
   "market_movers": {
