@@ -2,126 +2,126 @@
   "meta": {
     "schema_version": "1.5",
     "type": "daily_news_digest",
-    "generated_at": "2026-12-18T06:16:38+01:00",
-    "date": "2026-12-18",
-    "date_label": "Fri, 18 Dec 2026",
-    "updated_label": "06:16",
-    "updated_full": "Friday, 18 December 2026, 06:16",
+    "generated_at": "2026-12-19T06:17:00+01:00",
+    "date": "2026-12-19",
+    "date_label": "Sat, 19 Dec 2026",
+    "updated_label": "06:17",
+    "updated_full": "Saturday, 19 December 2026, 06:17",
     "timezone": "Europe/Berlin",
     "reading_time_min": 6,
     "language": "en",
     "tamil_date": {
-      "label": "மார்கழி 3",
+      "label": "மார்கழி 4",
       "month_en": "Margazhi",
-      "day": 3
+      "day": 4
     }
   },
   "markets": [
     {
       "id": "dax",
       "name": "DAX",
-      "value": 25175.51,
-      "change_pct": 1.42,
+      "value": 25464.88,
+      "change_pct": 1.15,
       "status": "closed",
-      "as_of": "2026-12-17"
+      "as_of": "2026-12-18"
     },
     {
       "id": "nifty",
       "name": "Nifty 50",
-      "value": 25585.4,
-      "change_pct": -0.29,
-      "status": "open",
-      "as_of": "2026-12-18 09:17 IST"
+      "value": 25728.55,
+      "change_pct": 0.27,
+      "status": "closed",
+      "as_of": "2026-12-18"
     },
     {
       "id": "sensex",
       "name": "Sensex",
-      "value": 83279.25,
-      "change_pct": -0.37,
-      "status": "open",
-      "as_of": "2026-12-18 09:17 IST"
+      "value": 83654.4,
+      "change_pct": 0.08,
+      "status": "closed",
+      "as_of": "2026-12-18"
     },
     {
       "id": "spx",
       "name": "S&P 500",
-      "value": 7196.6,
-      "change_pct": 3.2,
+      "value": 7301.33,
+      "change_pct": 1.46,
       "status": "closed",
-      "as_of": "2026-12-17"
+      "as_of": "2026-12-18"
     },
     {
       "id": "ndx",
       "name": "Nasdaq Composite",
-      "value": 24420.18,
-      "change_pct": 4.1,
+      "value": 24888.18,
+      "change_pct": 1.92,
       "status": "closed",
-      "as_of": "2026-12-17"
+      "as_of": "2026-12-18"
     },
     {
       "id": "eurinr",
       "name": "EUR/INR",
-      "value": 98.864,
-      "change_pct": 0.29,
+      "value": 98.813,
+      "change_pct": -0.05,
       "status": "closed",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "source": "ECB reference rate"
     },
     {
       "id": "usdinr",
       "name": "USD/INR",
-      "value": 92.41,
-      "change_pct": 0.33,
+      "value": 92.31,
+      "change_pct": 0.01,
       "status": "closed",
-      "as_of": "2026-12-17"
+      "as_of": "2026-12-18"
     },
     {
       "id": "eurusd",
       "name": "EUR/USD",
-      "value": 1.0711,
-      "change_pct": 0.07,
+      "value": 1.0704,
+      "change_pct": -0.07,
       "status": "closed",
-      "as_of": "2026-12-17"
+      "as_of": "2026-12-18"
     },
     {
       "id": "gold",
       "name": "Gold",
-      "value": 3730.5,
-      "change_pct": 2.52,
+      "value": 3675.1,
+      "change_pct": -1.59,
       "status": "closed",
-      "as_of": "2026-12-17"
+      "as_of": "2026-12-18"
     },
     {
       "id": "brent",
       "name": "Brent",
-      "value": 89.66,
-      "change_pct": 4.0,
+      "value": 89.08,
+      "change_pct": -0.65,
       "status": "closed",
-      "as_of": "2026-12-17"
+      "as_of": "2026-12-18 intraday"
     }
   ],
   "top3": [
     {
       "rank": 1,
-      "category": "world",
-      "headline": "Iran hits eight oil tankers in one day",
-      "what_happened": "Iran attacked at least eight tankers near Iraq and the Gulf of Oman, the most in a day since the conflict escalated.",
-      "why_it_matters": "Brent oil jumped 4% to $89.66; higher fuel prices can push up petrol, heating and travel costs.",
+      "category": "germany",
+      "headline": "Fuel price cap to start in January",
+      "what_happened": "The Bundesrat approved a fuel price cap on Friday after government concessions, so it will not be delayed.",
+      "why_it_matters": "It aims to stop sudden petrol and diesel price spikes while oil stays near $89 a barrel.",
       "image": null
     },
     {
       "rank": 2,
-      "category": "germany",
-      "headline": "ECB raises deposit rate to 2.75%",
-      "what_happened": "The ECB made its third hike this year and lifted its 2027 inflation forecast to 3.1%.",
-      "why_it_matters": "Loans and mortgages get dearer while savings pay more; the DAX still rose 1.4%.",
+      "category": "markets",
+      "headline": "Wall Street extends rally on record options expiry",
+      "what_happened": "The S&P 500 rose 1.5% and the Nasdaq 1.9% on Friday; the S&P gained 3.3% over the week.",
+      "why_it_matters": "Investors are returning to tech after an AI sell-off, though Nvidia slipped about 2% on Friday.",
       "image": null
     },
     {
       "rank": 3,
-      "category": "markets",
-      "headline": "Nasdaq jumps 4% as Nvidia surges about 12%",
-      "what_happened": "US stocks had their second-best day of 2026; Nvidia led after a Senate hearing on chip exports.",
-      "why_it_matters": "Fears about the AI trade eased after Nvidia hit its lowest level since May 2025.",
+      "category": "india",
+      "headline": "Bengal coal mine blast toll rises to 42",
+      "what_happened": "Deaths from the underground blast at the Chinakuri mine near Asansol rose to 42; more than a dozen are still trapped.",
+      "why_it_matters": "It is one of India's worst mining accidents in years and raises questions on mine safety.",
       "image": null
     }
   ],
@@ -131,20 +131,24 @@
       "label": "Tamil Nadu",
       "items": [
         {
-          "headline": "Madras HC raises President's Rule question",
-          "summary": "A judge asked if Article 356 applies, citing the state's failure to obey court orders."
+          "headline": "Ministers to survey delta crop loss",
+          "summary": "A two-day survey of Cauvery delta crop damage starts Saturday; CM Vijay will then decide on relief."
         },
         {
-          "headline": "SC hears plea on AIADMK MLAs who backed TVK",
-          "summary": "The Supreme Court said the High Court was broadly correct on the six MLAs' resignations."
+          "headline": "Chennai airport adds 11 new taxiways",
+          "summary": "AAI began a Rs 480-crore project for rapid exit taxiways to cut flight delays."
         },
         {
-          "headline": "CM Vijay hands car keys to 75 MLAs",
-          "summary": "The government gave official vehicles to MLAs; DMK members opted out, citing finances."
+          "headline": "Bird flu alert issued in Tenkasi",
+          "summary": "The district asked people to take precautions and report unusual bird deaths."
         },
         {
-          "headline": "Nadda visits mental health institute in Chennai",
-          "summary": "The Union Health Minister urged a whole-society effort against substance use."
+          "headline": "Chennai Metro fits anti-drag doors",
+          "summary": "CMRL finished the safety system on all 52 Phase-I trains."
+        },
+        {
+          "headline": "HC ties AIADMK council outcome to court cases",
+          "summary": "Decisions at the 27 Dec General Council will depend on petitions by removed members."
         }
       ]
     },
@@ -153,20 +157,20 @@
       "label": "India",
       "items": [
         {
-          "headline": "Govt lists six new bills for Winter session",
-          "summary": "The session runs 21–30 Dec; bills cover GST changes, bank governance and anti-doping."
+          "headline": "SC: no multiple toll plazas within 60 km",
+          "summary": "The court said NHAI cannot approve several toll plazas on the same 60 km highway section."
         },
         {
-          "headline": "SC bans construction on entire Ganga floodplain",
-          "summary": "The court ordered unauthorised structures on the floodplain to be removed."
+          "headline": "Mehul Choksi declared fugitive offender",
+          "summary": "A Mumbai court made the order in the PNB loan fraud case on an ED plea."
         },
         {
-          "headline": "Odisha hooch deaths reach 43; NHRC steps in",
-          "summary": "The rights body took suo motu notice of the illicit liquor deaths."
+          "headline": "PSU banks lift Sensex and Nifty",
+          "summary": "Nifty closed up 0.27% at 25,729; PSU banks rose 3.1% and Sun Pharma about 5%."
         },
         {
-          "headline": "Rupee slips to 92.41 per dollar",
-          "summary": "The rupee fell 28 paise in early trade on Wednesday."
+          "headline": "Five acquitted in CWG lanyard tender case",
+          "summary": "A CBI court said conspiracy and corruption charges from the 2010 Games were not proved."
         }
       ]
     },
@@ -175,16 +179,20 @@
       "label": "Berlin",
       "items": [
         {
-          "headline": "Police fire shots during Reinickendorf chase",
-          "summary": "A van driver fled a check, drove at officers and crashed; he was arrested."
+          "headline": "Deutsches Theater keeps its chief until 2033",
+          "summary": "Intendant Iris Laufenberg's contract at the Deutsches Theater was extended."
         },
         {
-          "headline": "Cabinet plan would stop Berlin expropriating flats",
-          "summary": "The federal cabinet approved a plan blocking the city from socialising private homes."
+          "headline": "Louis Lewandowski choir festival runs to Sunday",
+          "summary": "The Jewish choral music festival continues until 20 December."
         },
         {
-          "headline": "Komödie theatre to reopen in May",
-          "summary": "The historic theatre, demolished in 2018, gets a new home after years in other venues."
+          "headline": "Makers Market in Moabit's Arminius hall",
+          "summary": "Art, handmade items and design gifts are on sale today in the historic market hall."
+        },
+        {
+          "headline": "Pedestrian hurt by tram in Lichtenberg",
+          "summary": "Police said a pedestrian was injured in a collision with a tram on Friday."
         }
       ]
     },
@@ -193,20 +201,24 @@
       "label": "Germany",
       "items": [
         {
-          "headline": "DAX rebounds 1.4% after ECB hike",
-          "summary": "The index closed at 25,176, led by Siemens Energy and Infineon."
+          "headline": "Flu season arrives: over 8 million sick",
+          "summary": "Reported flu cases nearly doubled in a week; a flu jab is still advised before the January peak."
         },
         {
-          "headline": "Protection status of Syrian families to be reviewed",
-          "summary": "BAMF plans to review Syrian women and families on social aid, after men's cases."
+          "headline": "Tougher penalties for rent gouging",
+          "summary": "Parliament approved stronger punishments for landlords charging excessive rents."
         },
         {
-          "headline": "Energy use lowest since early 1960s",
-          "summary": "Total energy use fell 3% this year and CO2 emissions fell about 3.5%."
+          "headline": "Bundesrat stops cut to Western Balkans work visas",
+          "summary": "A government plan to halve the quota was taken off the agenda."
         },
         {
-          "headline": "Saxony-Anhalt budget freeze hits food banks",
-          "summary": "The AfD-led state froze spending; some women's shelters warn they may close."
+          "headline": "12 states back study group on AfD ban",
+          "summary": "The Bundesrat called for a federal-state group to examine banning the far-right party."
+        },
+        {
+          "headline": "EU acts against Germany on free movement",
+          "summary": "Brussels opened legal steps over rules on free movement of people and services."
         }
       ]
     },
@@ -215,20 +227,24 @@
       "label": "World",
       "items": [
         {
-          "headline": "Iran says new phase for Strait of Hormuz",
-          "summary": "Revolutionary Guards announced tighter control after attacks on tankers."
+          "headline": "Philippines' Sara Duterte accepts her removal",
+          "summary": "The ousted vice president accepted the impeachment court verdict barring her from office."
         },
         {
-          "headline": "EU fines TikTok record €1.91bn",
-          "summary": "Regulators said its design is addictive and breaks the Digital Services Act."
+          "headline": "Japan plans record defence spending",
+          "summary": "A new security plan includes mass drone production and wartime factory conversion."
         },
         {
-          "headline": "Bank of England holds interest rates",
-          "summary": "The UK central bank kept rates unchanged on the same day the ECB hiked."
+          "headline": "Ukraine strikes Crimean Bridge",
+          "summary": "Traffic was briefly halted, days before a US-brokered holiday ceasefire."
         },
         {
-          "headline": "Israel's Knesset repeals 2025 media law",
-          "summary": "MPs voted 58–42 to undo a law that widened government control of broadcasters."
+          "headline": "EU opens membership talks with Ukraine",
+          "summary": "Brussels formally started full negotiations, stressing rule-of-law reforms."
+        },
+        {
+          "headline": "14 migrants die off Lampedusa",
+          "summary": "A dinghy hit rocks off the Italian island; six young children were among the dead."
         }
       ]
     },
@@ -237,60 +253,64 @@
       "label": "Tech",
       "items": [
         {
-          "headline": "Lutnick grilled over Nvidia chips reaching China",
-          "summary": "The US Commerce Secretary said a chip location-tracking rule is coming within weeks."
+          "headline": "Google to pay $1bn over Gemini for kids",
+          "summary": "The FTC deal also lets schools and parents choose an AI-free Search; a court must approve it."
         },
         {
-          "headline": "Senators want Nvidia board to testify",
-          "summary": "The Senate Banking panel seeks public testimony from Nvidia's chair and directors."
+          "headline": "Nvidia asks clouds to report export breaches",
+          "summary": "AI cloud providers must screen customers and flag suspected chip-control violations."
         },
         {
-          "headline": "Micron plans $25bn chip packaging site in New York",
-          "summary": "The memory maker's plant is due online by 2031 with about 3,000 direct jobs."
+          "headline": "Mistral launches 5 Nano and 5 Flash models",
+          "summary": "The French AI firm built the two new models together with Nvidia."
         },
         {
-          "headline": "Anthropic launches 'Claude Conjectures' catalog",
-          "summary": "It lists AI-generated biology ideas, with up to $100M in grants to test them."
+          "headline": "Physical Intelligence unveils π1 robot model",
+          "summary": "It handled tasks of nearly seven minutes in tests, up from 39 seconds before."
+        },
+        {
+          "headline": "Micron sees revenue nearly tripling",
+          "summary": "The memory maker's upbeat outlook did not stop its shares falling about 6%."
         }
       ]
     }
   ],
   "german_of_the_day": [
     {
-      "word": "der Handschuh",
-      "meaning": "glove",
-      "example_de": "Ich trage warme Handschuhe.",
-      "example_en": "I am wearing warm gloves."
+      "word": "der Weihnachtsmarkt",
+      "meaning": "Christmas market",
+      "example_de": "Wir gehen heute auf den Weihnachtsmarkt.",
+      "example_en": "We are going to the Christmas market today."
     },
     {
-      "word": "die Mütze",
-      "meaning": "woolly hat, cap",
-      "example_de": "Die Mütze ist rot.",
-      "example_en": "The hat is red."
+      "word": "die Kerze",
+      "meaning": "candle",
+      "example_de": "Die Kerze brennt hell.",
+      "example_en": "The candle burns brightly."
     },
     {
-      "word": "das Plätzchen",
-      "meaning": "Christmas cookie",
-      "example_de": "Wir backen heute Plätzchen.",
-      "example_en": "We are baking cookies today."
+      "word": "das Geschenk",
+      "meaning": "present, gift",
+      "example_de": "Das Geschenk ist für dich.",
+      "example_en": "The present is for you."
     }
   ],
   "tech_jargon": [
     {
-      "term": "Context window",
-      "full_form": "LLM context window",
-      "meaning": "How much text an AI model can read at once, e.g. a whole PDF fits in a 200k-token window."
+      "term": "Guardrails",
+      "full_form": "AI safety guardrails",
+      "meaning": "Rules that stop an AI from giving harmful answers, e.g. a chatbot refusing to give dangerous advice."
     },
     {
-      "term": "Hydration",
-      "full_form": "Client-side hydration",
-      "meaning": "JS attaches to server-rendered HTML to make it interactive, e.g. a Next.js page's buttons start working."
+      "term": "Debounce",
+      "full_form": "Input debouncing",
+      "meaning": "Wait until the user stops typing before running code, e.g. search fires 300 ms after the last key."
     }
   ],
   "kids_corner": {
-    "type": "Riddle",
-    "text": "What has hands and a face, but can't clap or smile?",
-    "answer": "A clock!"
+    "type": "Fun fact",
+    "text": "Tiny 'water bears' called tardigrades can dry out, sleep for years, then wake up when they get water!",
+    "answer": null
   },
   "ongoing_updates": [],
   "market_movers": {
