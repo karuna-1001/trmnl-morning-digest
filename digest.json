@@ -2,18 +2,18 @@
   "meta": {
     "schema_version": "1.5",
     "type": "daily_news_digest",
-    "generated_at": "2026-12-20T06:18:00+01:00",
-    "date": "2026-12-20",
-    "date_label": "Sun, 20 Dec 2026",
-    "updated_label": "06:18",
-    "updated_full": "Sunday, 20 December 2026, 06:18",
+    "generated_at": "2026-12-21T06:16:00+01:00",
+    "date": "2026-12-21",
+    "date_label": "Mon, 21 Dec 2026",
+    "updated_label": "06:16",
+    "updated_full": "Monday, 21 December 2026, 06:16",
     "timezone": "Europe/Berlin",
     "reading_time_min": 6,
     "language": "en",
     "tamil_date": {
-      "label": "மார்கழி 5",
+      "label": "மார்கழி 6",
       "month_en": "Margazhi",
-      "day": 5
+      "day": 6
     }
   },
   "markets": [
@@ -102,26 +102,26 @@
   "top3": [
     {
       "rank": 1,
-      "category": "berlin",
-      "headline": "Islamist held over Christmas market threat",
-      "what_happened": "A Berlin court ordered a suspected Islamist 'Gefährder' kept in custody until 26 December to prevent a market attack.",
-      "why_it_matters": "Police say the danger is contained, but Christmas markets stay under heavy security this week.",
+      "category": "world",
+      "headline": "Gulf attacks spread to a bulk carrier and Basra",
+      "what_happened": "A bulk carrier caught fire after a projectile hit it in Hormuz; a drone also struck a tanker at Iraq's Basra ports.",
+      "why_it_matters": "Attacks are now reaching ships other than tankers, and ports outside the strait, which keeps oil prices high.",
       "image": null
     },
     {
       "rank": 2,
-      "category": "world",
-      "headline": "Iran hits 14 ships around the Gulf",
-      "what_happened": "Iran widened strikes near the Strait of Hormuz, hitting tankers off the UAE and a vessel in southern Iraq since Sunday.",
-      "why_it_matters": "The US blockade has cut Iran's oil exports to near zero; Brent crude sits around $89 a barrel.",
+      "category": "germany",
+      "headline": "Fuel price cap cleared to start in January",
+      "what_happened": "The Bundesrat approved Germany's fuel price cap after the government made concessions, so it will not be delayed.",
+      "why_it_matters": "It aims to stop sudden jumps in petrol prices, not to make fuel cheaper.",
       "image": null
     },
     {
       "rank": 3,
-      "category": "world",
-      "headline": "UN approves UNIFIL pull-out from Lebanon",
-      "what_happened": "The Security Council voted 13-0 for a phased withdrawal of the ~7,500 peacekeepers, starting 31 December.",
-      "why_it_matters": "It ends a decades-long UN buffer in south Lebanon; troops can still escort aid convoys.",
+      "category": "india",
+      "headline": "India and Pakistan summon envoys over border firing",
+      "what_happened": "Both countries called in each other's diplomats after gunfire on the border, and each blames the other.",
+      "why_it_matters": "It raises tension between the two neighbours just before the new year.",
       "image": null
     }
   ],
@@ -131,20 +131,24 @@
       "label": "Tamil Nadu",
       "items": [
         {
-          "headline": "Free health cover for 38 lakh seniors over 70",
-          "summary": "Minister Arunraj said the scheme gives free treatment to all over-70s with no income limit."
+          "headline": "Minister's supporters accused of attacking reporters",
+          "summary": "Journalists say Minister Keerthana's supporters hit them and grabbed phones at the Srivilliputhur temple."
         },
         {
-          "headline": "Heavy rain possible in south TN on 24 Dec",
-          "summary": "IMD flags Ramanathapuram, Thoothukudi, Tirunelveli and Kanyakumari; Chennai stays mostly dry."
+          "headline": "Madras HC warns of President's Rule over order",
+          "summary": "A judge threatened Article 356 after the state failed to enforce an old Chennai land ruling."
         },
         {
-          "headline": "Vandalur Zoo gets two white tiger cubs",
-          "summary": "The zoo welcomed white tiger cubs for the first time in six years."
+          "headline": "Forest minister denies ₹5 crore loan default",
+          "summary": "Ranjith Kumar faces a cheque case in an Erode court; the next hearing is on 11 January."
         },
         {
-          "headline": "Toddler dies in wall collapse near Kumbakonam",
-          "summary": "A rain-soaked mud wall fell on a 2-year-old girl near Swamimalai; police have filed a case."
+          "headline": "CM Vijay gives SUVs to 75 MLAs; DMK says no",
+          "summary": "75 of 123 MLAs got Scorpios; the DMK's 59 MLAs will refuse the cars."
+        },
+        {
+          "headline": "Karur Vysya Bank gets $50m from IFC, Commerzbank",
+          "summary": "The Karur-based bank has now drawn $100m of its $125m foreign funding plan."
         }
       ]
     },
@@ -153,20 +157,24 @@
       "label": "India",
       "items": [
         {
-          "headline": "Kohli century seals ODI series over Sri Lanka",
-          "summary": "India won the third ODI by 9 wickets; Kohli hit his 57th ODI hundred."
+          "headline": "India-Pakistan diplomats summoned over firing",
+          "summary": "Each side blames the other for gunfire on the border."
         },
         {
-          "headline": "Canada pledges $250 billion investment in India",
-          "summary": "Piyush Goyal said the FDI commitment is spread over 15 years."
+          "headline": "Air India flies to London on Indian green fuel",
+          "summary": "It was India's first international flight using sustainable fuel made by IOCL at Panipat."
         },
         {
-          "headline": "PM Surya Ghar hits 1 crore, stops new applications",
-          "summary": "The rooftop solar scheme reached its target and paused fresh sign-ups."
+          "headline": "Japan lends ₹6,624 crore for Delhi Metro Phase 5A",
+          "summary": "The loan covers 16 km and 13 new stations."
         },
         {
-          "headline": "HC blocks AI cloning of Shreya Ghoshal's voice",
-          "summary": "Bombay High Court protected the singer's voice and face as personality rights."
+          "headline": "RBI lets Kotak buy up to 9.99% of IndusInd",
+          "summary": "Kotak can also buy up to 9.99% of Ujjivan Small Finance Bank."
+        },
+        {
+          "headline": "Cold wave and rain alert across north India",
+          "summary": "IMD expects rain in 8 states, dense fog, and snow in J&K and Himachal."
         }
       ]
     },
@@ -175,20 +183,20 @@
       "label": "Berlin",
       "items": [
         {
-          "headline": "Court keeps Islamist in custody till 26 Dec",
-          "summary": "The preventive detention aims to stop a planned attack on a Christmas market."
+          "headline": "S-Bahn north-south tunnel to shut for two weeks",
+          "summary": "The closure starts in January, with more long disruptions planned for 2027."
         },
         {
-          "headline": "Police expand team fighting gun crime",
-          "summary": "Berlin's 'Ferrum' unit has about 130 investigators working on firearms crime."
+          "headline": "U6 extension to Tegel may miss its 2027 reopening",
+          "summary": "BVG admits serious mistakes in the building works."
         },
         {
-          "headline": "Anti-AfD demos planned across Germany",
-          "summary": "Saturday protests against the far right were set for Berlin and other states."
+          "headline": "Senate wants firework checks on New Year's Eve",
+          "summary": "It is pushing districts' Ordnungsämter to enforce rules on Silvester fireworks."
         },
         {
-          "headline": "Breitscheidplatz attack remembered",
-          "summary": "Merz marked the market attack anniversary and vowed to protect Christmas markets."
+          "headline": "Sandmännchen World Heritage bid is dropped",
+          "summary": "The Senate stopped the bid to give the famous East German TV character UNESCO status."
         }
       ]
     },
@@ -197,16 +205,24 @@
       "label": "Germany",
       "items": [
         {
-          "headline": "Two dead as car hits high-speed train",
-          "summary": "A car and a high-speed train collided, killing two people."
+          "headline": "Fuel price cap to start in January",
+          "summary": "The Bundesrat approved it; it aims to stop price spikes, not cut prices."
         },
         {
-          "headline": "What changes in Germany in 2027",
-          "summary": "A guide to the main new rules and developments expected next year."
+          "headline": "Over 8 million people sick as flu season starts",
+          "summary": "Cases almost doubled in a week; a jab is still useful before January's peak."
         },
         {
-          "headline": "EU Blue Card: who gets the 80,000 permits",
-          "summary": "An explainer on which countries issue and receive EU skilled-work visas."
+          "headline": "12 of 16 states back a study on banning the AfD",
+          "summary": "A joint federal-state group will look at a possible ban."
+        },
+        {
+          "headline": "Old power grid struggles with new demand",
+          "summary": "Firms wait years for grid connections as AI and green energy add load."
+        },
+        {
+          "headline": "Bundesrat stops plan to halve Balkan work quota",
+          "summary": "The quota for workers from Western Balkan countries stays as it is."
         }
       ]
     },
@@ -215,20 +231,24 @@
       "label": "World",
       "items": [
         {
-          "headline": "Iran strikes tankers despite US blockade",
-          "summary": "14 vessels hit since Sunday; Iran's crude exports are near zero."
+          "headline": "Projectile sets bulk carrier on fire in Hormuz",
+          "summary": "UKMTO reported the hit; nobody has said who fired it."
         },
         {
-          "headline": "UN votes to wind down Lebanon peacekeepers",
-          "summary": "UNIFIL's phased withdrawal starts 31 December; Russia and China abstained."
+          "headline": "Drone hits oil tanker at Iraq's Basra ports",
+          "summary": "The tanker SHT2 had its funnel damaged in the loading area."
         },
         {
-          "headline": "Trump threatens to pull troops from S. Korea",
-          "summary": "He told President Lee that Seoul must cut the trade gap and pay more for defence."
+          "headline": "One killed after big Hezbollah rally in Beirut",
+          "summary": "A gunman opened fire after the group's largest protest against the government."
         },
         {
-          "headline": "Mangione sentenced in New York murder case",
-          "summary": "A state court sentenced Luigi Mangione in the killing of a health insurance CEO."
+          "headline": "73,000 march in France over cost of living",
+          "summary": "Police used tear gas and arrested hundreds."
+        },
+        {
+          "headline": "Canada gives Ukraine $3.15bn for 2027 budget",
+          "summary": "Zelenskiy thanked Canada for the support."
         }
       ]
     },
@@ -237,64 +257,64 @@
       "label": "Tech",
       "items": [
         {
-          "headline": "Google launches Gemini Helium for coding",
-          "summary": "It cuts coding costs 20-30% and is priced 25% below rival models."
+          "headline": "Anthropic to block AI pretraining research",
+          "summary": "Its next Opus model will refuse such work, a step it calls right for safety."
         },
         {
-          "headline": "Meta releases open model Muse Glimmer 1.5",
-          "summary": "A 30B open-weights model under Apache 2.0 that runs on one consumer GPU."
+          "headline": "OpenAI launches GPT-Live-1.2 voice model",
+          "summary": "It can listen, speak and see video at the same time, in ChatGPT and the API."
         },
         {
-          "headline": "ChatGPT Skydive voice control comes to Windows",
-          "summary": "Plus users get one free hour a week until 2 January."
+          "headline": "Anthropic's market value passes $2 trillion",
+          "summary": "Its shares rose about 12.8% on Friday."
         },
         {
-          "headline": "Microsoft speeds up post-quantum shift to 2027",
-          "summary": "Key products move to quantum-safe encryption two years earlier than planned."
+          "headline": "Neel Nanda leaves Google DeepMind for METR",
+          "summary": "The interpretability researcher urges a slower pace of AI development."
         },
         {
-          "headline": "CarMax cuts call-centre staff to 900 using AI",
-          "summary": "AI now takes all inbound calls; staff fell from over 3,000."
+          "headline": "Binance's $6.3bn hack linked to North Korea",
+          "summary": "A fake job interview was used to trick a staff member, Binance says."
         }
       ]
     }
   ],
   "german_of_the_day": [
     {
-      "word": "der Feiertag",
-      "meaning": "public holiday",
-      "example_de": "Der 26. Dezember ist ein Feiertag.",
-      "example_en": "26 December is a public holiday."
+      "word": "der Schnee",
+      "meaning": "snow",
+      "example_de": "Heute liegt Schnee in Berlin.",
+      "example_en": "There is snow in Berlin today."
     },
     {
-      "word": "die Familie",
-      "meaning": "family",
-      "example_de": "Meine Familie kommt zu Besuch.",
-      "example_en": "My family is coming to visit."
+      "word": "die Kerze",
+      "meaning": "candle",
+      "example_de": "Die Kerze brennt auf dem Tisch.",
+      "example_en": "The candle is burning on the table."
     },
     {
-      "word": "das Plätzchen",
-      "meaning": "Christmas cookie",
-      "example_de": "Wir backen heute Plätzchen.",
-      "example_en": "We are baking cookies today."
+      "word": "das Geschenk",
+      "meaning": "present, gift",
+      "example_de": "Das Geschenk ist für meinen Bruder.",
+      "example_en": "The present is for my brother."
     }
   ],
   "tech_jargon": [
     {
-      "term": "Open weights",
-      "full_form": "Open-weight AI model",
-      "meaning": "The trained model file is public, so anyone can run it locally, e.g. Meta's Glimmer 1.5."
+      "term": "Full-duplex",
+      "full_form": "Full-duplex voice AI",
+      "meaning": "The model listens and talks at the same time, so you can interrupt it, e.g. OpenAI's GPT-Live-1.2."
     },
     {
-      "term": "Hydration",
-      "full_form": "Client-side hydration",
-      "meaning": "JS attaches events to server-rendered HTML so it becomes interactive, e.g. Next.js pages."
+      "term": "Debounce",
+      "full_form": "Debouncing a function",
+      "meaning": "Wait until input stops (e.g. 300 ms) before running code, e.g. search only after typing ends."
     }
   ],
   "kids_corner": {
-    "type": "Riddle",
-    "text": "I have hands and a face, but I can't clap or smile. What am I?",
-    "answer": "A clock!"
+    "type": "Fun fact",
+    "text": "An octopus has three hearts and blue blood!",
+    "answer": null
   },
   "ongoing_updates": [],
   "market_movers": {
