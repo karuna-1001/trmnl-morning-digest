@@ -2,126 +2,126 @@
   "meta": {
     "schema_version": "1.5",
     "type": "daily_news_digest",
-    "generated_at": "2026-12-23T06:16:00+01:00",
-    "date": "2026-12-23",
-    "date_label": "Wed, 23 Dec 2026",
-    "updated_label": "06:16",
-    "updated_full": "Wednesday, 23 December 2026, 06:16",
+    "generated_at": "2026-12-24T06:20:00+01:00",
+    "date": "2026-12-24",
+    "date_label": "Thu, 24 Dec 2026",
+    "updated_label": "06:20",
+    "updated_full": "Thursday, 24 December 2026, 06:20",
     "timezone": "Europe/Berlin",
     "reading_time_min": 6,
     "language": "en",
     "tamil_date": {
-      "label": "மார்கழி 8",
+      "label": "மார்கழி 9",
       "month_en": "Margazhi",
-      "day": 8
+      "day": 9
     }
   },
   "markets": [
     {
       "id": "dax",
       "name": "DAX",
-      "value": 25939.93,
-      "change_pct": 0.59,
+      "value": 26305.62,
+      "change_pct": 1.41,
       "status": "closed",
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-23"
     },
     {
       "id": "nifty",
       "name": "Nifty 50",
-      "value": 25465.2,
-      "change_pct": -0.38,
+      "value": 25526.0,
+      "change_pct": 0.24,
       "status": "closed",
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-23"
     },
     {
       "id": "sensex",
       "name": "Sensex",
-      "value": 82831.56,
-      "change_pct": -0.54,
+      "value": 82965.33,
+      "change_pct": 0.16,
       "status": "closed",
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-23"
     },
     {
       "id": "spx",
       "name": "S&P 500",
-      "value": 7318.07,
-      "change_pct": -0.42,
+      "value": 7378.44,
+      "change_pct": 0.82,
       "status": "closed",
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-23"
     },
     {
       "id": "ndx",
       "name": "Nasdaq Composite",
-      "value": 24745.98,
-      "change_pct": -1.08,
+      "value": 25028.96,
+      "change_pct": 1.14,
       "status": "closed",
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-23"
     },
     {
       "id": "eurinr",
       "name": "EUR/INR",
-      "value": 99.1975,
-      "change_pct": 0.29,
+      "value": 99.145,
+      "change_pct": -0.05,
       "status": "closed",
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "source": "ECB reference rate"
     },
     {
       "id": "usdinr",
       "name": "USD/INR",
-      "value": 92.78,
-      "change_pct": 0.43,
+      "value": 92.845,
+      "change_pct": 0.07,
       "status": "closed",
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-23"
     },
     {
       "id": "eurusd",
       "name": "EUR/USD",
-      "value": 1.069,
-      "change_pct": -0.16,
+      "value": 1.0678,
+      "change_pct": -0.11,
       "status": "closed",
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-23"
     },
     {
       "id": "gold",
       "name": "Gold",
-      "value": 3615.4,
-      "change_pct": -0.56,
+      "value": 3599.52,
+      "change_pct": -0.19,
       "status": "closed",
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-23"
     },
     {
       "id": "brent",
       "name": "Brent",
-      "value": null,
-      "change_pct": null,
+      "value": 88.45,
+      "change_pct": -3.2,
       "status": "closed",
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-23"
     }
   ],
   "top3": [
     {
       "rank": 1,
-      "category": "Tech",
-      "headline": "House passes AI chip export bill 331-0",
-      "what_happened": "After the Senate, the House backed curbs on advanced AI chip sales to China; the bill now goes to Trump.",
-      "why_it_matters": "Chip stocks fell hard: Nvidia lost 4.6% and S&P cut its credit rating to AA-.",
+      "category": "World",
+      "headline": "US and China extend trade truce to 10 July",
+      "what_happened": "US Treasury chief Bessent said the two sides agreed a six-month extension; chip stocks bounced, Nvidia +4.4%.",
+      "why_it_matters": "Eases fears of a new trade war after Congress passed curbs on AI chip sales to China.",
       "image": null
     },
     {
       "rank": 2,
-      "category": "World",
-      "headline": "Drone strike in Iraq kills three Iranians",
-      "what_happened": "A strike on the Karbala–Basra road killed four people; Iran blamed the US, which has not commented.",
-      "why_it_matters": "The Gulf war is widening; Brent rose about 3% and an LNG tanker caught fire off the UAE.",
+      "category": "Tamil Nadu",
+      "headline": "24 TN districts declared drought-hit",
+      "what_happened": "After a weak northeast monsoon, the state set aside ₹1,000 crore as first relief for farmers.",
+      "why_it_matters": "Crop losses can push up food prices and strain rural incomes across the state.",
       "image": null
     },
     {
       "rank": 3,
-      "category": "India",
-      "headline": "Rupee slides to 92.78 per dollar",
-      "what_happened": "The rupee lost 40 paise as oil jumped; Sensex fell 446 points for a second day of losses.",
-      "why_it_matters": "A weaker rupee lifted the ECB euro rate to ₹99.20 from ₹98.91.",
+      "category": "World",
+      "headline": "Missile barrage on Ukraine before Christmas truce",
+      "what_happened": "Russian strikes killed two civilians and injured about 20 on the eve of a Christmas ceasefire.",
+      "why_it_matters": "Puts the planned holiday ceasefire, and wider peace hopes, in doubt.",
       "image": null
     }
   ],
@@ -131,24 +131,20 @@
       "label": "Tamil Nadu",
       "items": [
         {
-          "headline": "Schools shut 24 Dec to 3 Jan for holidays",
-          "summary": "Half-yearly break across TN; department bans special classes during the 11 days."
+          "headline": "24 districts declared drought-hit",
+          "summary": "State sets aside ₹1,000 crore as initial relief for farmers."
         },
         {
-          "headline": "Stalin: 'Courts are running Tamil Nadu'",
-          "summary": "DMK chief attacks Vijay's seven-month-old government over law and order and GST revenue."
+          "headline": "Karnataka CM to meet Vijay on Mekedatu",
+          "summary": "Shivakumar will seek TN's support for the drinking-water dam project."
         },
         {
-          "headline": "Southern Railway adds Christmas specials",
-          "summary": "Extra trains for the Christmas and New Year rush."
+          "headline": "Udhayanidhi regrets remarks on Congress MLA",
+          "summary": "Opposition leader says he did not mean to insult Tharahai Cuthbert."
         },
         {
-          "headline": "2,000 acres of samba paddy wither in Tiruvarur",
-          "summary": "Farmers say Cauvery water has not reached their fields."
-        },
-        {
-          "headline": "Coimbatore officer fined ₹25,000 over RTI",
-          "summary": "Information commission penalises refusal to accept an RTI petition."
+          "headline": "Chennai to host world chess tour opener",
+          "summary": "First round of the new Total Chess World Championship Tour comes in March."
         }
       ]
     },
@@ -157,24 +153,20 @@
       "label": "India",
       "items": [
         {
-          "headline": "Supreme Court reaches full strength of 38",
-          "summary": "Two new judges sworn in by CJI Surya Kant."
+          "headline": "Bengal mine blast: 28 of 36 victims identified",
+          "summary": "DNA tests used; Rahul Gandhi stopped by police on his way to Chinakuri mine."
         },
         {
-          "headline": "₹1.1 lakh crore extra spending sought",
-          "summary": "Sitharaman tables first supplementary demands for 2026-27."
+          "headline": "Nine die of generator smoke in Odisha",
+          "summary": "Workers suffocated in a closed house in Kandhamal; ex gratia announced."
         },
         {
-          "headline": "Pakistan blames India for mine-camp attack",
-          "summary": "India rejects the claim over the attack that killed eight hostages."
+          "headline": "New rules bar foreigners from some protests",
+          "summary": "Centre's immigration rules also cover OCI cardholders."
         },
         {
-          "headline": "Barabar caves on UNESCO tentative list",
-          "summary": "Bihar's rock-cut caves take India's tentative list to 82 sites."
-        },
-        {
-          "headline": "Andhra unveils 10-qubit quantum chip",
-          "summary": "Called India's first home-designed superconducting quantum processor."
+          "headline": "Sengar gets custody parole for AIIMS check",
+          "summary": "Delhi High Court allows medical assessment for the Unnao case convict."
         }
       ]
     },
@@ -183,16 +175,16 @@
       "label": "Berlin",
       "items": [
         {
-          "headline": "DNA solves 1987 murder in Wedding",
-          "summary": "New tests link a former tenant, who died in 2020, to the killing of an 85-year-old."
+          "headline": "Robotaxi test drives in Berlin from spring",
+          "summary": "Autonomous cars will start with a test phase on city streets."
         },
         {
-          "headline": "Unions call social protests for January",
-          "summary": "Large rallies planned in Berlin and other cities."
+          "headline": "Poll: most back deporting homeless EU citizens",
+          "summary": "Interior ministers want to make such deportations easier."
         },
         {
-          "headline": "Job guarantee at PCK Schwedt extended",
-          "summary": "Federal government extends jobs pledge at the refinery that supplies Berlin."
+          "headline": "Anti-AfD rallies held on 23 December",
+          "summary": "Protests against right-wing extremism in Berlin and other states."
         }
       ]
     },
@@ -201,20 +193,20 @@
       "label": "Germany",
       "items": [
         {
-          "headline": "Merz rejects AfD ban study group",
-          "summary": "12 of 16 states backed a federal-state working group in the Bundesrat."
+          "headline": "Phone sick notes: end date still unclear",
+          "summary": "Ministry says current rules apply until new regulation is in place."
         },
         {
-          "headline": "1 in 10 employees work on Christmas Eve afternoon",
-          "summary": "WSI study; in retail 46% work on the morning of 24 Dec."
+          "headline": "Fewer fixed border checks from January",
+          "summary": "Police will shift to more mobile checks at Germany's borders."
         },
         {
-          "headline": "Telekom plans AI 'gigafactory' in Schweinfurt",
-          "summary": "Letter of intent signed; EU application due by 30 Dec."
+          "headline": "Xetra closed 24–25 Dec, reopens 28 Dec",
+          "summary": "DAX ended its fifth straight gain at 26,306 before the break."
         },
         {
-          "headline": "Teen held after school attack in Thuringia",
-          "summary": "Two pupils and a father hurt in Mühlhausen; about 210 pupils evacuated."
+          "headline": "Two Latvians held over arson plot",
+          "summary": "Suspected terror plan targeted a drone-parts firm in Baden-Württemberg."
         }
       ]
     },
@@ -223,24 +215,24 @@
       "label": "World",
       "items": [
         {
-          "headline": "Drone strike in Iraq kills three Iranians",
-          "summary": "Iran blames the US for the attack on the Karbala–Basra road."
+          "headline": "US and China extend trade truce to 10 July",
+          "summary": "Six-month extension announced by Treasury Secretary Bessent."
         },
         {
-          "headline": "LNG tanker on fire off UAE",
-          "summary": "UKMTO reports three more ships fired on near Iran."
+          "headline": "Missile barrage on Ukraine before Christmas truce",
+          "summary": "Two civilians killed and about 20 hurt in Russian strikes."
         },
         {
-          "headline": "EU experts probe Serbia blast",
-          "summary": "Explosives factory blast killed at least 20; Russia denies a role."
+          "headline": "UN seeks $4.6 billion for Gaza in 2027",
+          "summary": "Appeal is 10% higher, citing aid limits; a baby died of cold in Gaza City."
         },
         {
-          "headline": "Israeli strikes kill at least seven in Gaza",
-          "summary": "A UN building used as a shelter was among the sites hit."
+          "headline": "Houthis say Saudi strike killed 19 near Sanaa",
+          "summary": "Saudi-backed government blames a stray Houthi missile."
         },
         {
-          "headline": "25,000 California nurses strike",
-          "summary": "Two-day strike at Kaiser Permanente over AI use and staffing."
+          "headline": "Oil falls over 3% as Brent hits $88",
+          "summary": "Lower fuel costs lifted airline shares in the US."
         }
       ]
     },
@@ -249,64 +241,64 @@
       "label": "Tech",
       "items": [
         {
-          "headline": "House passes AI chip export bill 331-0",
-          "summary": "Bill to block advanced chip sales to China now goes to Trump."
+          "headline": "China weighs rare-earth curbs over US chip bill",
+          "summary": "Possible retaliation for Congress's AI chip export controls."
         },
         {
-          "headline": "S&P cuts Nvidia's rating to AA-",
-          "summary": "Agency cites internal-control concerns; outlook negative."
+          "headline": "Nvidia rises 4.4% on SpaceX order reports",
+          "summary": "Reports say SpaceX may order $250 billion of chips."
         },
         {
-          "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
-          "summary": "New models keep the same prices as before."
+          "headline": "Nvidia invested $70bn+ in startups in 2026",
+          "summary": "148 funding rounds this year, up from 97 in 2025."
         },
         {
-          "headline": "9,100 fake AI agent skills spread malware",
-          "summary": "JFrog finds a skills.sh campaign delivering a Windows infostealer."
+          "headline": "Micro1 buys OpenHands for $100M+",
+          "summary": "Deal for the open-source coding-agent company includes staff retention."
         },
         {
-          "headline": "Git 2.98 released",
-          "summary": "GitHub reports large CPU savings on big monorepos."
+          "headline": "Japan funds 'physical AI' models",
+          "summary": "¥857.7 billion set aside in the 2027 budget for the FRONTia programme."
         }
       ]
     }
   ],
   "german_of_the_day": [
     {
-      "word": "die Kerze",
-      "meaning": "candle",
-      "example_de": "Die Kerze brennt hell.",
-      "example_en": "The candle burns brightly."
+      "word": "der Heiligabend",
+      "meaning": "Christmas Eve",
+      "example_de": "Heute ist Heiligabend.",
+      "example_en": "Today is Christmas Eve."
     },
     {
-      "word": "das Geschenk",
-      "meaning": "present, gift",
-      "example_de": "Das Geschenk ist für dich.",
-      "example_en": "The present is for you."
+      "word": "der Tannenbaum",
+      "meaning": "fir tree, Christmas tree",
+      "example_de": "Der Tannenbaum steht im Wohnzimmer.",
+      "example_en": "The Christmas tree stands in the living room."
     },
     {
-      "word": "der Schnee",
-      "meaning": "snow",
-      "example_de": "Der Schnee ist weiß und kalt.",
-      "example_en": "The snow is white and cold."
+      "word": "die Glocke",
+      "meaning": "bell",
+      "example_de": "Die Glocke klingt laut.",
+      "example_en": "The bell rings loudly."
     }
   ],
   "tech_jargon": [
     {
-      "term": "Quantization",
-      "full_form": "Model quantization",
-      "meaning": "Storing a model's numbers with fewer bits so it runs faster and smaller, e.g. 16-bit to 4-bit."
+      "term": "Hallucination",
+      "full_form": "AI hallucination",
+      "meaning": "When an AI states something false with confidence, e.g. inventing a source that does not exist."
     },
     {
-      "term": "Debounce",
-      "full_form": "Debouncing a function",
-      "meaning": "Wait until the user stops typing before running code, e.g. search 300 ms after the last key."
+      "term": "Hydration",
+      "full_form": "Client-side hydration",
+      "meaning": "JS attaches event handlers to server-rendered HTML so it becomes interactive, e.g. in Next.js."
     }
   ],
   "kids_corner": {
-    "type": "Fun fact",
-    "text": "An octopus has three hearts and blue blood!",
-    "answer": null
+    "type": "Riddle",
+    "text": "What has hands and a face, but can't clap or smile?",
+    "answer": "A clock!"
   },
   "ongoing_updates": [],
   "market_movers": {
