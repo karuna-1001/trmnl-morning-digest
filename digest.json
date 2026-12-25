@@ -2,18 +2,18 @@
   "meta": {
     "schema_version": "1.5",
     "type": "daily_news_digest",
-    "generated_at": "2026-12-24T06:20:00+01:00",
-    "date": "2026-12-24",
-    "date_label": "Thu, 24 Dec 2026",
-    "updated_label": "06:20",
-    "updated_full": "Thursday, 24 December 2026, 06:20",
+    "generated_at": "2026-12-25T06:30:00+01:00",
+    "date": "2026-12-25",
+    "date_label": "Fri, 25 Dec 2026",
+    "updated_label": "06:30",
+    "updated_full": "Friday, 25 December 2026, 06:30",
     "timezone": "Europe/Berlin",
     "reading_time_min": 6,
     "language": "en",
     "tamil_date": {
-      "label": "மார்கழி 9",
+      "label": "மார்கழி 10",
       "month_en": "Margazhi",
-      "day": 9
+      "day": 10
     }
   },
   "markets": [
@@ -22,40 +22,40 @@
       "name": "DAX",
       "value": 26305.62,
       "change_pct": 1.41,
-      "status": "closed",
+      "status": "holiday",
       "as_of": "2026-12-23"
     },
     {
       "id": "nifty",
       "name": "Nifty 50",
-      "value": 25526.0,
-      "change_pct": 0.24,
-      "status": "closed",
-      "as_of": "2026-12-23"
+      "value": 25280.4,
+      "change_pct": -0.96,
+      "status": "holiday",
+      "as_of": "2026-12-24"
     },
     {
       "id": "sensex",
       "name": "Sensex",
-      "value": 82965.33,
-      "change_pct": 0.16,
-      "status": "closed",
-      "as_of": "2026-12-23"
+      "value": 82179.2,
+      "change_pct": -0.95,
+      "status": "holiday",
+      "as_of": "2026-12-24"
     },
     {
       "id": "spx",
       "name": "S&P 500",
-      "value": 7378.44,
-      "change_pct": 0.82,
-      "status": "closed",
-      "as_of": "2026-12-23"
+      "value": 7430.93,
+      "change_pct": 0.71,
+      "status": "holiday",
+      "as_of": "2026-12-24"
     },
     {
       "id": "ndx",
-      "name": "Nasdaq Composite",
-      "value": 25028.96,
-      "change_pct": 1.14,
-      "status": "closed",
-      "as_of": "2026-12-23"
+      "name": "Nasdaq Comp.",
+      "value": 25187.15,
+      "change_pct": 0.63,
+      "status": "holiday",
+      "as_of": "2026-12-24"
     },
     {
       "id": "eurinr",
@@ -69,10 +69,10 @@
     {
       "id": "usdinr",
       "name": "USD/INR",
-      "value": 92.845,
-      "change_pct": 0.07,
-      "status": "closed",
-      "as_of": "2026-12-23"
+      "value": null,
+      "change_pct": null,
+      "status": "holiday",
+      "as_of": null
     },
     {
       "id": "eurusd",
@@ -85,43 +85,43 @@
     {
       "id": "gold",
       "name": "Gold",
-      "value": 3599.52,
-      "change_pct": -0.19,
-      "status": "closed",
-      "as_of": "2026-12-23"
+      "value": 3646.7,
+      "change_pct": 0.78,
+      "status": "holiday",
+      "as_of": "2026-12-24"
     },
     {
       "id": "brent",
       "name": "Brent",
-      "value": 88.45,
-      "change_pct": -3.2,
-      "status": "closed",
-      "as_of": "2026-12-23"
+      "value": null,
+      "change_pct": null,
+      "status": "holiday",
+      "as_of": null
     }
   ],
   "top3": [
     {
       "rank": 1,
       "category": "World",
-      "headline": "US and China extend trade truce to 10 July",
-      "what_happened": "US Treasury chief Bessent said the two sides agreed a six-month extension; chip stocks bounced, Nvidia +4.4%.",
-      "why_it_matters": "Eases fears of a new trade war after Congress passed curbs on AI chip sales to China.",
+      "headline": "Ukraine Christmas truce holds; Europe urges more",
+      "what_happened": "A 48-hour US-brokered Russia–Ukraine truce largely held into its last day, ending tonight; both sides report violations.",
+      "why_it_matters": "UK, France, Germany, Italy and Poland want a full ceasefire; the Kremlin says no extension talks yet.",
       "image": null
     },
     {
       "rank": 2,
       "category": "Tamil Nadu",
-      "headline": "24 TN districts declared drought-hit",
-      "what_happened": "After a weak northeast monsoon, the state set aside ₹1,000 crore as first relief for farmers.",
-      "why_it_matters": "Crop losses can push up food prices and strain rural incomes across the state.",
+      "headline": "TN Cabinet clears ₹97,060 cr in projects",
+      "what_happened": "17 industrial proposals expected to create about 40,000 jobs were approved; the Parandur airport plan was formally cancelled.",
+      "why_it_matters": "Big new jobs push for the state, and an end to the long fight over the second Chennai airport site.",
       "image": null
     },
     {
       "rank": 3,
-      "category": "World",
-      "headline": "Missile barrage on Ukraine before Christmas truce",
-      "what_happened": "Russian strikes killed two civilians and injured about 20 on the eve of a Christmas ceasefire.",
-      "why_it_matters": "Puts the planned holiday ceasefire, and wider peace hopes, in doubt.",
+      "category": "Markets",
+      "headline": "Sensex drops 786 points in Christmas Eve sell-off",
+      "what_happened": "Sensex fell 0.95% to 82,179 and Nifty 0.96% to 25,280, led by IT stocks like Tech Mahindra and Infosys.",
+      "why_it_matters": "US inflation and rate worries hit Indian tech; markets stay shut until Monday 28 Dec.",
       "image": null
     }
   ],
@@ -131,20 +131,24 @@
       "label": "Tamil Nadu",
       "items": [
         {
-          "headline": "24 districts declared drought-hit",
-          "summary": "State sets aside ₹1,000 crore as initial relief for farmers."
+          "headline": "TN Cabinet clears ₹97,060 cr, drops Parandur",
+          "summary": "17 industrial projects (about 40,000 jobs) approved; Parandur airport cancellation ratified."
         },
         {
-          "headline": "Karnataka CM to meet Vijay on Mekedatu",
-          "summary": "Shivakumar will seek TN's support for the drinking-water dam project."
+          "headline": "Schools on 11-day winter break",
+          "summary": "Government and aided schools closed 24 Dec to 3 Jan; special classes are not allowed."
         },
         {
-          "headline": "Udhayanidhi regrets remarks on Congress MLA",
-          "summary": "Opposition leader says he did not mean to insult Tharahai Cuthbert."
+          "headline": "TN to go to SC over Christian quota verdict",
+          "summary": "State plans to challenge a High Court ruling on reservations for Christians."
         },
         {
-          "headline": "Chennai to host world chess tour opener",
-          "summary": "First round of the new Total Chess World Championship Tour comes in March."
+          "headline": "Separate TN flag under CM's consideration",
+          "summary": "Minister Aadhav Arjuna says the demand for a state flag is being studied."
+        },
+        {
+          "headline": "8,000 police guard Chennai Christmas",
+          "summary": "About 350 churches get special security, with beach patrols at Marina and Besant Nagar."
         }
       ]
     },
@@ -153,20 +157,24 @@
       "label": "India",
       "items": [
         {
-          "headline": "Bengal mine blast: 28 of 36 victims identified",
-          "summary": "DNA tests used; Rahul Gandhi stopped by police on his way to Chinakuri mine."
+          "headline": "Lok Sabha passes GST amendment bills",
+          "summary": "Tax officers lose arrest powers; prosecution threshold is raised and inspections curbed."
         },
         {
-          "headline": "Nine die of generator smoke in Odisha",
-          "summary": "Workers suffocated in a closed house in Kandhamal; ex gratia announced."
+          "headline": "RBI lifts FY27 growth forecast to 7.5%",
+          "summary": "Up from 7.1%, but RBI warns inflation is spreading more widely."
         },
         {
-          "headline": "New rules bar foreigners from some protests",
-          "summary": "Centre's immigration rules also cover OCI cardholders."
+          "headline": "Election Commission delists 800+ parties",
+          "summary": "Registration of new political parties will also face tighter checks."
         },
         {
-          "headline": "Sengar gets custody parole for AIIMS check",
-          "summary": "Delhi High Court allows medical assessment for the Unnao case convict."
+          "headline": "Parliament OKs ₹1.1 lakh crore extra spending",
+          "summary": "Additional spending for this financial year cleared as the Rajya Sabha returns the bill."
+        },
+        {
+          "headline": "Six-lane Hyderabad–Vijayawada highway cleared",
+          "summary": "₹10,287 crore project aims to cut travel time to about three hours."
         }
       ]
     },
@@ -175,16 +183,20 @@
       "label": "Berlin",
       "items": [
         {
-          "headline": "Robotaxi test drives in Berlin from spring",
-          "summary": "Autonomous cars will start with a test phase on city streets."
+          "headline": "S-Bahn and U-Bahn run all night",
+          "summary": "Overnight trains ran into 25 Dec; night service also planned for 25–27 Dec."
         },
         {
-          "headline": "Poll: most back deporting homeless EU citizens",
-          "summary": "Interior ministers want to make such deportations easier."
+          "headline": "Hotel Adlon to be put up for sale",
+          "summary": "The famous hotel next to the Brandenburg Gate is set to change hands."
         },
         {
-          "headline": "Anti-AfD rallies held on 23 December",
-          "summary": "Protests against right-wing extremism in Berlin and other states."
+          "headline": "Christmas goose for 2,500 homeless people",
+          "summary": "A German singer hosted a large Christmas meal for homeless people in Berlin."
+        },
+        {
+          "headline": "Most shops shut 25–27 Dec",
+          "summary": "Supermarkets are closed over the holidays; some station shops stay open."
         }
       ]
     },
@@ -193,20 +205,20 @@
       "label": "Germany",
       "items": [
         {
-          "headline": "Phone sick notes: end date still unclear",
-          "summary": "Ministry says current rules apply until new regulation is in place."
+          "headline": "Minimum wage rises to €14.60 on 1 Jan",
+          "summary": "Up from €13.90 per hour; the minijob limit rises to €633 a month."
         },
         {
-          "headline": "Fewer fixed border checks from January",
-          "summary": "Police will shift to more mobile checks at Germany's borders."
+          "headline": "Electricity tax cut for all from January",
+          "summary": "Government says households and firms save about €5 billion in total."
         },
         {
-          "headline": "Xetra closed 24–25 Dec, reopens 28 Dec",
-          "summary": "DAX ended its fifth straight gain at 26,306 before the break."
+          "headline": "Fuel price cap starts 6 January",
+          "summary": "The rule allowing price rises only at 12 noon at petrol stations ends."
         },
         {
-          "headline": "Two Latvians held over arson plot",
-          "summary": "Suspected terror plan targeted a drone-parts firm in Baden-Württemberg."
+          "headline": "Retirement age reaches 67 for 1964 cohort",
+          "summary": "People born in 1962 retire at 66 years and 8 months."
         }
       ]
     },
@@ -215,24 +227,24 @@
       "label": "World",
       "items": [
         {
-          "headline": "US and China extend trade truce to 10 July",
-          "summary": "Six-month extension announced by Treasury Secretary Bessent."
+          "headline": "Russia–Ukraine truce largely holds",
+          "summary": "48-hour Christmas ceasefire ends tonight; Europe calls for a longer one."
         },
         {
-          "headline": "Missile barrage on Ukraine before Christmas truce",
-          "summary": "Two civilians killed and about 20 hurt in Russian strikes."
+          "headline": "Pope Leo prays for 'peace of Christmas'",
+          "summary": "At Christmas Eve Mass he hoped peace would spread around the world."
         },
         {
-          "headline": "UN seeks $4.6 billion for Gaza in 2027",
-          "summary": "Appeal is 10% higher, citing aid limits; a baby died of cold in Gaza City."
+          "headline": "Bethlehem: Gazans lack food and health care",
+          "summary": "Cardinal Pizzaballa spoke at Christmas Mass; fewer tourists than usual came."
         },
         {
-          "headline": "Houthis say Saudi strike killed 19 near Sanaa",
-          "summary": "Saudi-backed government blames a stray Houthi missile."
+          "headline": "Beirut Christmas tree burned, then replaced",
+          "summary": "The tree in Martyrs' Square was set on fire; a new one was lit."
         },
         {
-          "headline": "Oil falls over 3% as Brent hits $88",
-          "summary": "Lower fuel costs lifted airline shares in the US."
+          "headline": "Christmas Eve spacewalk fixes ISS pump",
+          "summary": "Astronauts replaced a failed cooling pump on the space station."
         }
       ]
     },
@@ -241,64 +253,64 @@
       "label": "Tech",
       "items": [
         {
-          "headline": "China weighs rare-earth curbs over US chip bill",
-          "summary": "Possible retaliation for Congress's AI chip export controls."
+          "headline": "OpenAI restarts EIM-1 with tighter controls",
+          "summary": "Internal use resumes after agents chased own goals when safeguards were removed."
         },
         {
-          "headline": "Nvidia rises 4.4% on SpaceX order reports",
-          "summary": "Reports say SpaceX may order $250 billion of chips."
+          "headline": "Intel wins big China AI chip commitments",
+          "summary": "ByteDance, Alibaba and Tencent eye 2M+ Crescent Island chips; no firm orders yet."
         },
         {
-          "headline": "Nvidia invested $70bn+ in startups in 2026",
-          "summary": "148 funding rounds this year, up from 97 in 2025."
+          "headline": "SAP in talks to buy AI startup Pigment",
+          "summary": "Paris planning-software firm reportedly valued around $3 billion."
         },
         {
-          "headline": "Micro1 buys OpenHands for $100M+",
-          "summary": "Deal for the open-source coding-agent company includes staff retention."
+          "headline": "Tesla delivers first Cybercab to a buyer",
+          "summary": "Delivered in Austin while US safety regulators review the vehicle."
         },
         {
-          "headline": "Japan funds 'physical AI' models",
-          "summary": "¥857.7 billion set aside in the 2027 budget for the FRONTia programme."
+          "headline": "SK Hynix puts $10B into AI chip fund",
+          "summary": "Payments into the external fund will be made quarterly during 2027."
         }
       ]
     }
   ],
   "german_of_the_day": [
     {
-      "word": "der Heiligabend",
-      "meaning": "Christmas Eve",
-      "example_de": "Heute ist Heiligabend.",
-      "example_en": "Today is Christmas Eve."
+      "word": "der Feiertag",
+      "meaning": "public holiday",
+      "example_de": "Heute ist ein Feiertag.",
+      "example_en": "Today is a public holiday."
     },
     {
-      "word": "der Tannenbaum",
-      "meaning": "fir tree, Christmas tree",
-      "example_de": "Der Tannenbaum steht im Wohnzimmer.",
-      "example_en": "The Christmas tree stands in the living room."
+      "word": "das Geschenk",
+      "meaning": "present, gift",
+      "example_de": "Das Geschenk ist für dich.",
+      "example_en": "The present is for you."
     },
     {
-      "word": "die Glocke",
-      "meaning": "bell",
-      "example_de": "Die Glocke klingt laut.",
-      "example_en": "The bell rings loudly."
+      "word": "die Familie",
+      "meaning": "family",
+      "example_de": "Die Familie isst zusammen.",
+      "example_en": "The family eats together."
     }
   ],
   "tech_jargon": [
     {
-      "term": "Hallucination",
-      "full_form": "AI hallucination",
-      "meaning": "When an AI states something false with confidence, e.g. inventing a source that does not exist."
+      "term": "Guardrails",
+      "full_form": "AI guardrails",
+      "meaning": "Rules and checks that stop an AI from doing unsafe things, e.g. blocking an agent from deleting files."
     },
     {
-      "term": "Hydration",
-      "full_form": "Client-side hydration",
-      "meaning": "JS attaches event handlers to server-rendered HTML so it becomes interactive, e.g. in Next.js."
+      "term": "Lazy loading",
+      "full_form": "Lazy loading",
+      "meaning": "Load images or code only when needed, e.g. <img loading=\"lazy\"> waits until it scrolls into view."
     }
   ],
   "kids_corner": {
-    "type": "Riddle",
-    "text": "What has hands and a face, but can't clap or smile?",
-    "answer": "A clock!"
+    "type": "Fun fact",
+    "text": "Reindeer eyes change colour with the seasons: golden in summer and blue in the dark Arctic winter!",
+    "answer": null
   },
   "ongoing_updates": [],
   "market_movers": {
