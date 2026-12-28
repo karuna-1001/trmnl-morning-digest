@@ -2,18 +2,18 @@
   "meta": {
     "schema_version": "1.5",
     "type": "daily_news_digest",
-    "generated_at": "2026-12-27T06:16:00+01:00",
-    "date": "2026-12-27",
-    "date_label": "Sun, 27 Dec 2026",
+    "generated_at": "2026-12-28T06:16:00+01:00",
+    "date": "2026-12-28",
+    "date_label": "Mon, 28 Dec 2026",
     "updated_label": "06:16",
-    "updated_full": "Sunday, 27 December 2026, 06:16",
+    "updated_full": "Monday, 28 December 2026, 06:16",
     "timezone": "Europe/Berlin",
     "reading_time_min": 6,
     "language": "en",
     "tamil_date": {
-      "label": "மார்கழி 12",
+      "label": "மார்கழி 13",
       "month_en": "Margazhi",
-      "day": 12
+      "day": 13
     }
   },
   "markets": [
@@ -103,22 +103,22 @@
     {
       "rank": 1,
       "category": "World",
-      "headline": "Russian strikes on Kyiv kill at least 6",
-      "what_happened": "Overnight missiles and drones hit Kyiv after the Christmas truce ended; about 27 people were wounded.",
+      "headline": "Hasina plans Bangladesh return today; arrest vowed",
+      "what_happened": "Ex-PM Sheikh Hasina reached Kolkata and plans to cross at Benapole on 28 Dec; Dhaka says she will be arrested.",
       "image": null
     },
     {
       "rank": 2,
-      "category": "India",
-      "headline": "Kashmir snow deaths rise to 7; avalanche alert",
-      "what_happened": "Four tourists died when a boulder hit their car; high-danger avalanche warning for seven districts.",
+      "category": "World",
+      "headline": "Russian attacks kill at least 13 across Ukraine",
+      "what_happened": "Drone and bomb strikes on 27 Dec hit Donetsk, Kharkiv and more; Kyiv says Russia fired 1,750+ drones in a week.",
       "image": null
     },
     {
       "rank": 3,
       "category": "Tech",
-      "headline": "Hackers take ~$85.6M from Coinbase via bug",
-      "what_happened": "A deposit-processing bug was exploited on Christmas Day; Coinbase says customer funds are safe and it is patched.",
+      "headline": "AI-assisted hack hits 50+ Chinese payment firms",
+      "what_happened": "Attackers reached settlement accounts on Christmas Eve; at least one firm lost several million yuan, Caixin says.",
       "image": null
     }
   ],
@@ -128,24 +128,20 @@
       "label": "Tamil Nadu",
       "items": [
         {
-          "headline": "All-party meet on Mekedatu dam on Monday",
-          "summary": "CM Vijay's meeting on 28 Dec will oppose Karnataka's dam plan; DMK says it will attend."
+          "headline": "Anbumani urges Pongal gift package",
+          "summary": "PMK leader asks TN govt to announce the gift and buy sugarcane at ₹50 per stick."
         },
         {
-          "headline": "Chennai EMU trains cancelled on Sunday",
-          "summary": "Southern Railway cancelled some Beach–Tambaram–Chengalpattu services on 27 Dec."
+          "headline": "Chennai petrol ₹107.77, diesel ₹99.55",
+          "summary": "Fuel prices unchanged since 22 Dec, DT Next reports."
         },
         {
-          "headline": "AC EMU on Central–Arakkonam route suspended",
-          "summary": "The new AC suburban service was paused after its trial run."
+          "headline": "Motorists want Basin Elephant Gate Road relaid",
+          "summary": "Chennai road users say the damaged stretch needs urgent repair."
         },
         {
-          "headline": "12,000 visit Vandalur Zoo on Christmas Day",
-          "summary": "The zoo near Chennai saw big holiday crowds on 25 Dec."
-        },
-        {
-          "headline": "Chennai gold steady at ₹11,665 per gram",
-          "summary": "22-carat gold was unchanged on 26 Dec; silver rose ₹5 to ₹165 per gram."
+          "headline": "New flavours at Margazhi sabha canteens",
+          "summary": "Chennai's music-season canteens add new dishes this year."
         }
       ]
     },
@@ -154,24 +150,24 @@
       "label": "India",
       "items": [
         {
-          "headline": "Kashmir snow deaths rise to seven",
-          "summary": "Boulder hit a tourist car, killing 4; a girl is missing; avalanche alert in 7 districts."
+          "headline": "Chinakuri mine rescue enters day 14",
+          "summary": "About 20 workers still feared trapped after the 13 Dec blast; 42 deaths confirmed."
         },
         {
-          "headline": "BJP–SAD win Chandigarh civic polls",
-          "summary": "Alliance took 18 of 35 wards; Congress won 12, AAP 2, independents 2."
+          "headline": "9 pilgrims killed on Bengaluru–Mysuru highway",
+          "summary": "SUV hit a divider near Bidadi early on 27 Dec; two children among the dead."
         },
         {
-          "headline": "NIA seizes 100 kg explosive material",
-          "summary": "Potassium nitrate and sulphur found in Jharkhand in a 2021 IED blast case."
+          "headline": "Mohammed Shami joins RLD",
+          "summary": "Cricketer joined Jayant Chaudhary's party ahead of 2027 UP polls."
         },
         {
-          "headline": "Shafali Verma hits 1,000 T20I runs in a year",
-          "summary": "Her unbeaten 61 helped India beat South Africa by five wickets in Benoni."
+          "headline": "Rahul alleges 'vote chori' in UP rolls",
+          "summary": "Congress says Bihar voters are being added to UP rolls; BJP and EC accused."
         },
         {
-          "headline": "CBSE Class 9 and 11 registration opens 28 Dec",
-          "summary": "Schools can submit data until 1 Feb 2027 without a late fee."
+          "headline": "India sweep Sri Lanka 3-0 in T20Is",
+          "summary": "Sooryavanshi hit 66 off 25 as India won the last game by 17 runs."
         }
       ]
     },
@@ -180,20 +176,20 @@
       "label": "Berlin",
       "items": [
         {
-          "headline": "Berlinale 2027 keeps ticket prices stable",
-          "summary": "Festival starts a day earlier; Gus Van Sant gets the honorary Golden Bear."
+          "headline": "Three no-firework zones for Silvester",
+          "summary": "Alexanderplatz, Sonnenallee and Märkisches Viertel; 31 Dec 18:00 to 1 Jan 06:00."
         },
         {
-          "headline": "Power cut to 24 flats at Rigaer Straße 94",
-          "summary": "The owner had electricity switched off over Christmas; a pastor criticised it."
+          "headline": "Two explosions in Neukölln under police probe",
+          "summary": "Blasts damaged an office (26 Dec) and a block of flats (27 Dec)."
         },
         {
-          "headline": "Young Berliner shot at Bad Saarow spa",
-          "summary": "Man seriously injured at a wellness resort; police are searching for several men."
+          "headline": "Hotel Adlon to be sold",
+          "summary": "About 92% of fund investors voted for the sale, above the 75% threshold."
         },
         {
-          "headline": "Released Islamist monitored by ankle tag",
-          "summary": "Police track a 23-year-old considered dangerous after his release."
+          "headline": "Robotaxis planned for Berlin by end-2027",
+          "summary": "Verne to test in central Berlin from spring 2027, then expand."
         }
       ]
     },
@@ -202,24 +198,24 @@
       "label": "Germany",
       "items": [
         {
-          "headline": "Mild 13°C, then snow for New Year's Eve",
-          "summary": "DWD expects a cold front with snow and ice around Silvester."
+          "headline": "Deutschlandticket rises to €66.80 on 1 Jan",
+          "summary": "Berlin ABC single ticket goes from €5 to €5.20."
         },
         {
-          "headline": "Tenants: call for heating-cost info duty",
-          "summary": "Consumer groups want landlords to inform tenants earlier about rising heating costs."
+          "headline": "Minimum wage rises to €14.60 in January",
+          "summary": "Mini-job limit goes up from €603 to €633 a month."
         },
         {
-          "headline": "More help for violence victims from 2027",
-          "summary": "States must expand shelters and counselling under the new Gewalthilfegesetz."
+          "headline": "Fuel discount ends 31 Dec; price cap later",
+          "summary": "16.7-cent cut ends; first official price cap not before 6 Jan."
         },
         {
-          "headline": "Syrian mother and girl sent back to Syria",
-          "summary": "Interior Ministry confirmed the return after weeks in Munich airport transit."
+          "headline": "Electricity tax cut from 1 Jan",
+          "summary": "About €58 a year saved for 2,500 kWh; planned for one year only."
         },
         {
-          "headline": "Man shot dead at Dresden kebab stand",
-          "summary": "A 38-year-old died on 26 Dec; a 35-year-old suspect was arrested at the scene."
+          "headline": "Fewer fixed border checks from 1 Jan",
+          "summary": "Mobile patrols in a 30 km zone replace many stationary checkpoints."
         }
       ]
     },
@@ -228,24 +224,24 @@
       "label": "World",
       "items": [
         {
-          "headline": "Russian strikes on Kyiv kill at least 6",
-          "summary": "About 27 wounded in overnight missile and drone attacks after the truce ended."
+          "headline": "Russian attacks kill at least 13 in Ukraine",
+          "summary": "Strikes on 27 Dec hit several regions; 26+ injured in Kremenchuk."
         },
         {
-          "headline": "UN Council backs caretaker Secretary-General",
-          "summary": "Guyana's Catherine Pollard recommended until 28 Feb 2027; Assembly to vote."
+          "headline": "Ukraine hits Russian missile parts plant",
+          "summary": "Zelensky says only Ukrainian-made missiles were used in the strike."
         },
         {
-          "headline": "Gunmen kill 72 in Nigeria's Plateau State",
-          "summary": "Simultaneous attacks also destroyed over 1,000 homes."
+          "headline": "Stadium crush kills 9 women in Cameroon",
+          "summary": "Crowd surge at Yaoundé stadium before a French rapper's concert."
         },
         {
-          "headline": "Iran says 3 tankers hit mines in Hormuz",
-          "summary": "IRGC reported the mine strikes amid wider regional attacks."
+          "headline": "Israel PM Eisenkot vows action on violent protests",
+          "summary": "Netanyahu supporters clashed again in Tel Aviv."
         },
         {
-          "headline": "Sudan finishes second polio vaccine round",
-          "summary": "About 6.6 million children in 12 states reached, backed by WHO and UNICEF."
+          "headline": "Serbia votes for a new president",
+          "summary": "Student-protest figure Radomir Saičić seen as frontrunner."
         }
       ]
     },
@@ -254,64 +250,64 @@
       "label": "Tech",
       "items": [
         {
-          "headline": "Coinbase loses ~$85.6M to bug exploit",
-          "summary": "Hackers took corporate cash on Christmas Day; customer funds safe, bug patched."
+          "headline": "AI-assisted hack hits 50+ Chinese payment firms",
+          "summary": "Settlement accounts breached on Christmas Eve, Caixin reports."
         },
         {
-          "headline": "SoftBank pauses SB Energy IPO",
-          "summary": "Unit is building a $500 billion Ohio data-centre campus for OpenAI."
+          "headline": "DeepSeek, Moonshot turn to Huawei chips",
+          "summary": "Chinese AI labs cut reliance on Nvidia, Nikkei Asia reports."
         },
         {
-          "headline": "Nexi: 42,000 card transactions hit in breach",
-          "summary": "Italian payments group detected it on 10 Dec and disclosed it on 21 Dec."
+          "headline": "SK hynix starts HBM4E mass production early",
+          "summary": "First 8-high 32GB stacks for AI systems, amid Samsung rivalry."
         },
         {
-          "headline": "Study: 128,000 fake AI citations in 2025",
-          "summary": "Nature study found AI-hallucinated references in four big research databases."
+          "headline": "DeepMind adds code-breaking guardrails to Gemini",
+          "summary": "New safeguards block help with breaking widely used cryptography."
         },
         {
-          "headline": "Kimi K3.2 Flash lands on Vercel AI Gateway",
-          "summary": "Moonshot AI's model offers a 1M-token context window."
+          "headline": "Meta news licensing tops $100M a year",
+          "summary": "Court filing shows the annual run rate of its publisher deals."
         }
       ]
     }
   ],
   "german_of_the_day": [
     {
-      "word": "der Schnee",
-      "meaning": "snow",
-      "example_de": "An Silvester kommt der Schnee.",
-      "example_en": "The snow comes on New Year's Eve."
+      "word": "das Feuerwerk",
+      "meaning": "fireworks",
+      "example_de": "Das Feuerwerk ist sehr laut.",
+      "example_en": "The fireworks are very loud."
     },
     {
-      "word": "die Wohnung",
-      "meaning": "flat / apartment",
-      "example_de": "Meine Wohnung ist warm.",
-      "example_en": "My flat is warm."
+      "word": "die Fahrkarte",
+      "meaning": "ticket (travel)",
+      "example_de": "Die Fahrkarte kostet fünf Euro.",
+      "example_en": "The ticket costs five euros."
     },
     {
-      "word": "das Jahr",
-      "meaning": "year",
-      "example_de": "Das neue Jahr beginnt bald.",
-      "example_en": "The new year starts soon."
+      "word": "der Zug",
+      "meaning": "train",
+      "example_de": "Der Zug kommt um acht Uhr.",
+      "example_en": "The train comes at eight o'clock."
     }
   ],
   "tech_jargon": [
     {
-      "term": "Hallucination",
-      "full_form": "AI hallucination",
-      "meaning": "When an AI confidently makes up facts, e.g. citing a research paper that does not exist."
+      "term": "Guardrails",
+      "full_form": "AI safety guardrails",
+      "meaning": "Rules that stop an AI from helping with harmful tasks, e.g. Gemini refusing to break encryption."
     },
     {
-      "term": "Hydration",
-      "full_form": "Client-side hydration",
-      "meaning": "The browser attaches JS to server-rendered HTML so it becomes interactive, e.g. a Next.js button starts working."
+      "term": "Lazy loading",
+      "full_form": "Lazy loading",
+      "meaning": "Load images or code only when needed, e.g. <img loading=\"lazy\"> loads when scrolled into view."
     }
   ],
   "kids_corner": {
-    "type": "Trivia",
-    "text": "Which planet is called the Red Planet because of its rusty red dust?",
-    "answer": "Mars!"
+    "type": "Joke",
+    "text": "Why don't eggs tell jokes?",
+    "answer": "They would crack each other up!"
   },
   "ongoing_updates": [],
   "market_movers": {
