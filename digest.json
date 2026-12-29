@@ -2,123 +2,123 @@
   "meta": {
     "schema_version": "1.5",
     "type": "daily_news_digest",
-    "generated_at": "2026-12-28T06:16:00+01:00",
-    "date": "2026-12-28",
-    "date_label": "Mon, 28 Dec 2026",
+    "generated_at": "2026-12-29T06:16:00+01:00",
+    "date": "2026-12-29",
+    "date_label": "Tue, 29 Dec 2026",
     "updated_label": "06:16",
-    "updated_full": "Monday, 28 December 2026, 06:16",
+    "updated_full": "Tuesday, 29 December 2026, 06:16",
     "timezone": "Europe/Berlin",
     "reading_time_min": 6,
     "language": "en",
     "tamil_date": {
-      "label": "மார்கழி 13",
+      "label": "மார்கழி 14",
       "month_en": "Margazhi",
-      "day": 13
+      "day": 14
     }
   },
   "markets": [
     {
       "id": "dax",
       "name": "DAX",
-      "value": 26305.62,
-      "change_pct": 1.41,
+      "value": 26454.58,
+      "change_pct": 0.57,
       "status": "closed",
-      "as_of": "2026-12-23"
+      "as_of": "2026-12-28"
     },
     {
       "id": "nifty",
       "name": "Nifty 50",
-      "value": 25280.4,
-      "change_pct": -0.96,
+      "value": 25390.65,
+      "change_pct": 0.44,
       "status": "closed",
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-28"
     },
     {
       "id": "sensex",
       "name": "Sensex",
-      "value": 82179.2,
-      "change_pct": -0.95,
+      "value": 82519.08,
+      "change_pct": 0.41,
       "status": "closed",
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-28"
     },
     {
       "id": "spx",
       "name": "S&P 500",
-      "value": 7430.93,
-      "change_pct": 0.71,
+      "value": 7418.97,
+      "change_pct": -0.16,
       "status": "closed",
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-28"
     },
     {
       "id": "ndx",
       "name": "Nasdaq Comp.",
-      "value": 25187.15,
-      "change_pct": 0.63,
+      "value": 25090.63,
+      "change_pct": -0.38,
       "status": "closed",
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-28"
     },
     {
       "id": "eurinr",
       "name": "EUR/INR",
-      "value": 99.3505,
-      "change_pct": 0.21,
+      "value": 99.8255,
+      "change_pct": 0.48,
       "status": "closed",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-28",
       "source": "ECB reference rate"
     },
     {
       "id": "usdinr",
       "name": "USD/INR",
-      "value": 92.89,
-      "change_pct": 0.05,
+      "value": 93.49,
+      "change_pct": 0.64,
       "status": "closed",
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-28"
     },
     {
       "id": "eurusd",
       "name": "EUR/USD",
-      "value": 1.0695,
-      "change_pct": 0.16,
+      "value": 1.0677,
+      "change_pct": -0.17,
       "status": "closed",
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-28"
     },
     {
       "id": "gold",
       "name": "Gold",
-      "value": 3638.0,
-      "change_pct": 0.36,
+      "value": 3606.6,
+      "change_pct": -1.1,
       "status": "closed",
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-28"
     },
     {
       "id": "brent",
       "name": "Brent",
-      "value": 90.59,
-      "change_pct": -0.07,
+      "value": 91.1,
+      "change_pct": 0.3,
       "status": "closed",
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-28"
     }
   ],
   "top3": [
     {
       "rank": 1,
       "category": "World",
-      "headline": "Hasina plans Bangladesh return today; arrest vowed",
-      "what_happened": "Ex-PM Sheikh Hasina reached Kolkata and plans to cross at Benapole on 28 Dec; Dhaka says she will be arrested.",
+      "headline": "US strikes Cuba's drone and missile sites",
+      "what_happened": "Trump said US forces hit a naval shipyard in Havana; Cuba denies such weapons. India and others urged restraint.",
       "image": null
     },
     {
       "rank": 2,
       "category": "World",
-      "headline": "Russian attacks kill at least 13 across Ukraine",
-      "what_happened": "Drone and bomb strikes on 27 Dec hit Donetsk, Kharkiv and more; Kyiv says Russia fired 1,750+ drones in a week.",
+      "headline": "Hasina blocked at border; at least 7 killed",
+      "what_happened": "Bangladesh refused the ex-PM entry at Benapole on 28 Dec; clashes left 7+ dead and about 50 in hospital.",
       "image": null
     },
     {
       "rank": 3,
       "category": "Tech",
-      "headline": "AI-assisted hack hits 50+ Chinese payment firms",
-      "what_happened": "Attackers reached settlement accounts on Christmas Eve; at least one firm lost several million yuan, Caixin says.",
+      "headline": "US chip export law to take effect 1 Jan",
+      "what_happened": "Trump lets the export-control bill become law unsigned; chip stocks incl. Nvidia slipped on 28 Dec.",
       "image": null
     }
   ],
@@ -128,20 +128,20 @@
       "label": "Tamil Nadu",
       "items": [
         {
-          "headline": "Anbumani urges Pongal gift package",
-          "summary": "PMK leader asks TN govt to announce the gift and buy sugarcane at ₹50 per stick."
+          "headline": "Rain likely in 15 TN districts today",
+          "summary": "South and delta districts expect rain; Chennai stays partly cloudy, RMC says."
         },
         {
-          "headline": "Chennai petrol ₹107.77, diesel ₹99.55",
-          "summary": "Fuel prices unchanged since 22 Dec, DT Next reports."
+          "headline": "Ennore SEZ power plant eyes Sept 2027 start",
+          "summary": "1,320 MW project is 74% built; revised cost ₹18,085 crore."
         },
         {
-          "headline": "Motorists want Basin Elephant Gate Road relaid",
-          "summary": "Chennai road users say the damaged stretch needs urgent repair."
+          "headline": "Chennai gold falls ₹960 per sovereign",
+          "summary": "Gold rates in Chennai dropped sharply on 28 Dec."
         },
         {
-          "headline": "New flavours at Margazhi sabha canteens",
-          "summary": "Chennai's music-season canteens add new dishes this year."
+          "headline": "Adyar flyover closed today; diversions set",
+          "summary": "Chennai traffic police announced diversions for the 29 Dec closure."
         }
       ]
     },
@@ -150,24 +150,24 @@
       "label": "India",
       "items": [
         {
-          "headline": "Chinakuri mine rescue enters day 14",
-          "summary": "About 20 workers still feared trapped after the 13 Dec blast; 42 deaths confirmed."
+          "headline": "Avalanches, snow hit Kashmir; soldiers killed",
+          "summary": "Four soldiers died in Machil; Srinagar flights resumed after 3 days."
         },
         {
-          "headline": "9 pilgrims killed on Bengaluru–Mysuru highway",
-          "summary": "SUV hit a divider near Bidadi early on 27 Dec; two children among the dead."
+          "headline": "Factory output growth slows to 2.8%",
+          "summary": "November IIP growth fell from a revised 14.2% in October."
         },
         {
-          "headline": "Mohammed Shami joins RLD",
-          "summary": "Cricketer joined Jayant Chaudhary's party ahead of 2027 UP polls."
+          "headline": "Bill lets 16-year-olds ride slow EVs",
+          "summary": "Gadkari's bill allows EVs up to 1,500 W and 40 km/h for 16+."
         },
         {
-          "headline": "Rahul alleges 'vote chori' in UP rolls",
-          "summary": "Congress says Bihar voters are being added to UP rolls; BJP and EC accused."
+          "headline": "Gaganyaan G1 module clears key tests",
+          "summary": "ISRO says the orbital module passed environmental tests on 27 Dec."
         },
         {
-          "headline": "India sweep Sri Lanka 3-0 in T20Is",
-          "summary": "Sooryavanshi hit 66 off 25 as India won the last game by 17 runs."
+          "headline": "Parliament passes three GST amendment bills",
+          "summary": "Changes drop arrest powers for some GST offences."
         }
       ]
     },
@@ -176,20 +176,20 @@
       "label": "Berlin",
       "items": [
         {
-          "headline": "Three no-firework zones for Silvester",
-          "summary": "Alexanderplatz, Sonnenallee and Märkisches Viertel; 31 Dec 18:00 to 1 Jan 06:00."
+          "headline": "U-Bahn and trams run all night on Silvester",
+          "summary": "U1, U2, U5, U8 more frequent till 03:00; ~4,000 BVG staff on duty."
         },
         {
-          "headline": "Two explosions in Neukölln under police probe",
-          "summary": "Blasts damaged an office (26 Dec) and a block of flats (27 Dec)."
+          "headline": "Brandenburger Tor station shuts 16:00 on 31 Dec",
+          "summary": "Bundestag and Unter den Linden close 19:00; trams skip Alexanderplatz."
         },
         {
-          "headline": "Hotel Adlon to be sold",
-          "summary": "About 92% of fund investors voted for the sale, above the 75% threshold."
+          "headline": "Only 17% of Berliners value private fireworks",
+          "summary": "Civey poll; Wegner wants a nationwide sales ban instead."
         },
         {
-          "headline": "Robotaxis planned for Berlin by end-2027",
-          "summary": "Verne to test in central Berlin from spring 2027, then expand."
+          "headline": "Berlinale chief criticises AI scenes in films",
+          "summary": "Festival head Tuttle says she has seen some bad examples of AI use."
         }
       ]
     },
@@ -198,24 +198,24 @@
       "label": "Germany",
       "items": [
         {
-          "headline": "Deutschlandticket rises to €66.80 on 1 Jan",
-          "summary": "Berlin ABC single ticket goes from €5 to €5.20."
+          "headline": "Kindergeld rises to €267 per child",
+          "summary": "Up from €259 from January 2027; €272 planned for 2028."
         },
         {
-          "headline": "Minimum wage rises to €14.60 in January",
-          "summary": "Mini-job limit goes up from €603 to €633 a month."
+          "headline": "New state pension account starts 1 Jan",
+          "summary": "Altersvorsorgedepot replaces Riester; new Riester contracts end."
         },
         {
-          "headline": "Fuel discount ends 31 Dec; price cap later",
-          "summary": "16.7-cent cut ends; first official price cap not before 6 Jan."
+          "headline": "Letter postage rises to €1.15",
+          "summary": "Standard letter and postcard cost more from 1 Jan 2027."
         },
         {
-          "headline": "Electricity tax cut from 1 Jan",
-          "summary": "About €58 a year saved for 2,500 kWh; planned for one year only."
+          "headline": "2002–2004 driving licences: swap by 19 Jan",
+          "summary": "Old licences issued in those years must be exchanged."
         },
         {
-          "headline": "Fewer fixed border checks from 1 Jan",
-          "summary": "Mobile patrols in a 30 km zone replace many stationary checkpoints."
+          "headline": "Bahn warns of two more years of repairs",
+          "summary": "DB manager asks travellers for 24 more months of patience."
         }
       ]
     },
@@ -224,24 +224,24 @@
       "label": "World",
       "items": [
         {
-          "headline": "Russian attacks kill at least 13 in Ukraine",
-          "summary": "Strikes on 27 Dec hit several regions; 26+ injured in Kremenchuk."
+          "headline": "US strikes Cuba's drone and missile sites",
+          "summary": "Trump called Cuba a threat; Havana says one person was injured."
         },
         {
-          "headline": "Ukraine hits Russian missile parts plant",
-          "summary": "Zelensky says only Ukrainian-made missiles were used in the strike."
+          "headline": "Hasina turned back; deadly clashes in Bangladesh",
+          "summary": "At least 7 dead and ~50 hurt after her blocked return."
         },
         {
-          "headline": "Stadium crush kills 9 women in Cameroon",
-          "summary": "Crowd surge at Yaoundé stadium before a French rapper's concert."
+          "headline": "Saičić wins Serbia vote with 84.7%",
+          "summary": "Early results; Vučić's party boycotted the election."
         },
         {
-          "headline": "Israel PM Eisenkot vows action on violent protests",
-          "summary": "Netanyahu supporters clashed again in Tel Aviv."
+          "headline": "Russian strikes kill 4; Kyiv loses power",
+          "summary": "Hits in Zaporizhzhia and Zhytomyr; a holiday truce is due in days."
         },
         {
-          "headline": "Serbia votes for a new president",
-          "summary": "Student-protest figure Radomir Saičić seen as frontrunner."
+          "headline": "Kospi down 40%+ from June high",
+          "summary": "Asian AI-stock sell-off deepens, AP reports."
         }
       ]
     },
@@ -250,64 +250,64 @@
       "label": "Tech",
       "items": [
         {
-          "headline": "AI-assisted hack hits 50+ Chinese payment firms",
-          "summary": "Settlement accounts breached on Christmas Eve, Caixin reports."
+          "headline": "US chip export law to take effect 1 Jan",
+          "summary": "Passed House 331-0; Trump let it pass unsigned, calling it ridiculous."
         },
         {
-          "headline": "DeepSeek, Moonshot turn to Huawei chips",
-          "summary": "Chinese AI labs cut reliance on Nvidia, Nikkei Asia reports."
+          "headline": "China's first draft AI law goes to NPC",
+          "summary": "81-article draft sets liability for AI safety failures."
         },
         {
-          "headline": "SK hynix starts HBM4E mass production early",
-          "summary": "First 8-high 32GB stacks for AI systems, amid Samsung rivalry."
+          "headline": "Nvidia plans to build frontier AI models",
+          "summary": "Jensen Huang said so on the No Priors podcast."
         },
         {
-          "headline": "DeepMind adds code-breaking guardrails to Gemini",
-          "summary": "New safeguards block help with breaking widely used cryptography."
+          "headline": "Singapore charges firm over Nvidia servers",
+          "summary": "Megaspeed accused over 576 servers worth $161.8M; 7th firm charged."
         },
         {
-          "headline": "Meta news licensing tops $100M a year",
-          "summary": "Court filing shows the annual run rate of its publisher deals."
+          "headline": "Nvidia chips used 6–9% of world EUV capacity",
+          "summary": "Epoch AI estimate for 2026, up from about 1% in 2023."
         }
       ]
     }
   ],
   "german_of_the_day": [
     {
-      "word": "das Feuerwerk",
-      "meaning": "fireworks",
-      "example_de": "Das Feuerwerk ist sehr laut.",
-      "example_en": "The fireworks are very loud."
+      "word": "der Regen",
+      "meaning": "rain",
+      "example_de": "Heute gibt es viel Regen.",
+      "example_en": "There is a lot of rain today."
     },
     {
-      "word": "die Fahrkarte",
-      "meaning": "ticket (travel)",
-      "example_de": "Die Fahrkarte kostet fünf Euro.",
-      "example_en": "The ticket costs five euros."
+      "word": "die Briefmarke",
+      "meaning": "stamp (postage)",
+      "example_de": "Die Briefmarke kostet 1,15 Euro.",
+      "example_en": "The stamp costs 1.15 euros."
     },
     {
-      "word": "der Zug",
-      "meaning": "train",
-      "example_de": "Der Zug kommt um acht Uhr.",
-      "example_en": "The train comes at eight o'clock."
+      "word": "das Jahr",
+      "meaning": "year",
+      "example_de": "Das neue Jahr beginnt am Freitag.",
+      "example_en": "The new year begins on Friday."
     }
   ],
   "tech_jargon": [
     {
-      "term": "Guardrails",
-      "full_form": "AI safety guardrails",
-      "meaning": "Rules that stop an AI from helping with harmful tasks, e.g. Gemini refusing to break encryption."
+      "term": "Frontier model",
+      "full_form": "Frontier AI model",
+      "meaning": "The most capable, newest AI models, e.g. top chatbots trained on huge compute budgets."
     },
     {
-      "term": "Lazy loading",
-      "full_form": "Lazy loading",
-      "meaning": "Load images or code only when needed, e.g. <img loading=\"lazy\"> loads when scrolled into view."
+      "term": "Debounce",
+      "full_form": "Debouncing",
+      "meaning": "Wait until input stops before running code, e.g. search only 300 ms after the user stops typing."
     }
   ],
   "kids_corner": {
-    "type": "Joke",
-    "text": "Why don't eggs tell jokes?",
-    "answer": "They would crack each other up!"
+    "type": "Riddle",
+    "text": "What has hands and a face, but can't clap or smile?",
+    "answer": "A clock!"
   },
   "ongoing_updates": [],
   "market_movers": {
