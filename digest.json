@@ -2,123 +2,123 @@
   "meta": {
     "schema_version": "1.5",
     "type": "daily_news_digest",
-    "generated_at": "2026-12-30T06:17:00+01:00",
-    "date": "2026-12-30",
-    "date_label": "Wed, 30 Dec 2026",
-    "updated_label": "06:17",
-    "updated_full": "Wednesday, 30 December 2026, 06:17",
+    "generated_at": "2026-12-31T06:18:00+01:00",
+    "date": "2026-12-31",
+    "date_label": "Thu, 31 Dec 2026",
+    "updated_label": "06:18",
+    "updated_full": "Thursday, 31 December 2026, 06:18",
     "timezone": "Europe/Berlin",
     "reading_time_min": 6,
     "language": "en",
     "tamil_date": {
-      "label": "மார்கழி 15",
+      "label": "மார்கழி 16",
       "month_en": "Margazhi",
-      "day": 15
+      "day": 16
     }
   },
   "markets": [
     {
       "id": "dax",
       "name": "DAX",
-      "value": 26518,
-      "change_pct": 0.24,
-      "status": "closed",
-      "as_of": "2026-12-29"
+      "value": 26585.06,
+      "change_pct": 0.35,
+      "status": "holiday",
+      "as_of": "2026-12-30"
     },
     {
       "id": "nifty",
       "name": "Nifty 50",
-      "value": 25274.85,
-      "change_pct": -0.46,
+      "value": 25078.65,
+      "change_pct": -0.78,
       "status": "closed",
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     },
     {
       "id": "sensex",
       "name": "Sensex",
-      "value": 82181.98,
-      "change_pct": -0.41,
+      "value": 81546.42,
+      "change_pct": -0.77,
       "status": "closed",
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     },
     {
       "id": "spx",
       "name": "S&P 500",
-      "value": 7393.4,
-      "change_pct": -0.34,
+      "value": 7331.44,
+      "change_pct": -0.84,
       "status": "closed",
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     },
     {
       "id": "ndx",
       "name": "Nasdaq Comp.",
-      "value": 24936.33,
-      "change_pct": -0.61,
+      "value": 24729.82,
+      "change_pct": -0.83,
       "status": "closed",
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     },
     {
       "id": "eurinr",
       "name": "EUR/INR",
-      "value": 99.8255,
-      "change_pct": 0.48,
+      "value": 99.767,
+      "change_pct": -0.06,
       "status": "closed",
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "source": "ECB reference rate"
     },
     {
       "id": "usdinr",
       "name": "USD/INR",
-      "value": 93.63,
-      "change_pct": 0.05,
+      "value": 93.6,
+      "change_pct": 0.03,
       "status": "closed",
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     },
     {
       "id": "eurusd",
       "name": "EUR/USD",
-      "value": 1.0677,
-      "change_pct": -0.17,
+      "value": 1.0662,
+      "change_pct": -0.14,
       "status": "closed",
-      "as_of": "2026-12-28"
+      "as_of": "2026-12-29"
     },
     {
       "id": "gold",
       "name": "Gold",
-      "value": 3601.0,
-      "change_pct": -0.01,
+      "value": 3522.0,
+      "change_pct": -0.57,
       "status": "closed",
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     },
     {
       "id": "brent",
       "name": "Brent",
-      "value": 89.37,
-      "change_pct": -0.9,
+      "value": 87.03,
+      "change_pct": -2.62,
       "status": "closed",
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     }
   ],
   "top3": [
     {
       "rank": 1,
       "category": "World",
-      "headline": "Cuba cuts ties with US; TN seafarer killed",
-      "what_happened": "After the US strike on Havana, Cuba broke off diplomatic ties; a Thoothukudi seafarer died in a US strike near Cuba.",
+      "headline": "Trump claims 'good talks' with Cuba after strikes",
+      "what_happened": "UN chief called the Havana strikes illegal; Trump says Rubio talks with Havana hourly; Cuba says no negotiation.",
       "image": null
     },
     {
       "rank": 2,
       "category": "Tamil Nadu",
-      "headline": "All 38 TN districts declared drought-hit",
-      "what_happened": "14 more districts added after a weak northeast monsoon; CM Vijay set aside ₹6,000 crore for relief.",
+      "headline": "Pongal gift: ₹1,000 plus hamper for 2.27 crore families",
+      "what_happened": "CM Vijay announced cash, 1 kg rice, 1 kg sugar and a sugarcane; cost about ₹2,598 crore.",
       "image": null
     },
     {
       "rank": 3,
-      "category": "Germany",
-      "headline": "Minimum wage, Deutschlandticket rise on 1 Jan",
-      "what_happened": "Minimum wage goes to €14.60/hour; Deutschlandticket to €66.80/month; mini-job cap to €633.",
+      "category": "Berlin",
+      "headline": "Police seize 5 tonnes of fireworks in Lichtenberg",
+      "what_happened": "Hall near Dong Xuan Center cleared overnight; 1.65 t explosive mass taken to Grunewald to be destroyed.",
       "image": null
     }
   ],
@@ -128,24 +128,16 @@
       "label": "Tamil Nadu",
       "items": [
         {
-          "headline": "All 38 TN districts declared drought-hit",
-          "summary": "State allocates ₹6,000 crore for relief after a northeast monsoon shortfall."
+          "headline": "Pongal gift: ₹1,000 plus hamper for 2.27 crore families",
+          "summary": "Includes rice, sugar and sugarcane; also covers 19,748 Sri Lankan Tamil camp families."
         },
         {
-          "headline": "Eighth farmer death linked to crop loss",
-          "summary": "Nagapattinam farmer collapsed in scorched samba field; PMK's Anbumani seeks relief."
+          "headline": "Govt releases GOs on CM's special advisers",
+          "summary": "Released after 7 months via RTI; two advisers appointed on 21 May; LoP Udhayanidhi slams secrecy."
         },
         {
-          "headline": "Thoothukudi seafarer killed in US strike",
-          "summary": "Minister Srinath said the seafarer died in a US drone strike near Cuba."
-        },
-        {
-          "headline": "CM Vijay opens ₹418 crore works in Tirunelveli",
-          "summary": "Also laid stones for 44 projects and gave aid to 55,109 beneficiaries."
-        },
-        {
-          "headline": "Chennai gold falls ₹1,360 per sovereign",
-          "summary": "Gold prices dropped again on 30 Dec."
+          "headline": "Theni neutrino observatory project effectively ended",
+          "summary": "Indian Express reports the long-stalled India-based Neutrino Observatory has been wound up."
         }
       ]
     },
@@ -154,20 +146,20 @@
       "label": "India",
       "items": [
         {
-          "headline": "Lok Sabha passes anti-doping amendment bill",
-          "summary": "Supplying banned drugs: up to 5 years' jail and ₹2 lakh fine; more for aggravated cases."
+          "headline": "Banks lost ₹419 crore to 384 cyber incidents",
+          "summary": "Highest incident count since 2023, MoS Finance told Rajya Sabha."
         },
         {
-          "headline": "Kashmir avalanche toll rises to 19",
-          "summary": "Avalanches hit Sonamarg and Gurez; four missing, about 500 evacuated."
+          "headline": "Red avalanche alert in Lahaul-Spiti",
+          "summary": "Schools shut in three sub-divisions; 326 roads blocked across Himachal."
         },
         {
-          "headline": "Panel: India not ready for full crypto rules",
-          "summary": "Finance panel wants safeguards under existing laws instead."
+          "headline": "Tech workforce grows 4.3% to 63 lakh",
+          "summary": "Quess report: net additions fell 13.5% in 2026; GCCs added 87,000 jobs."
         },
         {
-          "headline": "India's fertility rate at 2.0, below replacement",
-          "summary": "Health Minister Nadda told Rajya Sabha; ~200 MBBS seats remain vacant."
+          "headline": "Meghalaya mine blast: three arrested",
+          "summary": "At least 10 Assam miners died in an illegal rat-hole mine in East Jaintia Hills."
         }
       ]
     },
@@ -176,20 +168,20 @@
       "label": "Berlin",
       "items": [
         {
-          "headline": "Firework sales open, only until 31 Dec",
-          "summary": "Only fireworks with German test seals allowed; sales on 29, 30 and 31 Dec."
+          "headline": "Police seize 5 tonnes of fireworks in Lichtenberg",
+          "summary": "Found near Dong Xuan Center; explosives probe opened."
         },
         {
-          "headline": "Three firework ban zones on Silvester",
-          "summary": "Alexanderplatz, part of Sonnenallee, Märkisches Viertel (new); 31 Dec 18:00–1 Jan 06:00."
+          "headline": "BVG and S-Bahn run all night on Silvester",
+          "summary": "U-Bahn and Metro lines nonstop; S41/S42 every 10 min, most S-lines every 20 min."
         },
         {
-          "headline": "Großer Stern closes from 18:00 today",
-          "summary": "Straße des 17. Juni shut to 2 Jan 18:00 for the Brandenburger Tor party."
+          "headline": "Brandenburger Tor station shuts from ~16:00",
+          "summary": "U Bundestag, Unter den Linden close at 19:00; trams skip Alexanderplatz from 18:00."
         },
         {
-          "headline": "Police: 4,000 officers for New Year's Eve",
-          "summary": "Over 100 illegal ball bombs seized this year; 43 found in a Wedding flat."
+          "headline": "BSR sends 400 staff for New Year clean-up",
+          "summary": "180 vehicles on 1 Jan; normal street cleaning resumes 2 Jan."
         }
       ]
     },
@@ -198,24 +190,20 @@
       "label": "Germany",
       "items": [
         {
-          "headline": "Minimum wage rises to €14.60 on 1 Jan",
-          "summary": "Up from €13.90; mini-job cap rises from €603 to €633 a month."
+          "headline": "DAX ends 2026 up 8.6% at 26,585",
+          "summary": "Eighth straight gain in a short final session; Frankfurt closed today."
         },
         {
-          "headline": "Deutschlandticket goes up to €66.80",
-          "summary": "Monthly price rises from €63 from 1 January 2027."
+          "headline": "1 Jan is a public holiday: shops closed",
+          "summary": "Plan shopping today; most shops close early on 31 Dec."
         },
         {
-          "headline": "Electricity tax cut to EU minimum",
-          "summary": "Falls to 0.1 ct/kWh for 2027; a 4,000 kWh family saves about €90."
+          "headline": "Merz: 'Germany sticks together' in New Year speech",
+          "summary": "Chancellor hails economic revival and asks for patience on reforms."
         },
         {
-          "headline": "Leverkusen house collapse: up to 10 missing",
-          "summary": "4-storey building fell after a blast; at least 2 dead, 300 rescuers on site."
-        },
-        {
-          "headline": "EU Blue Card salary floor up to €53,100",
-          "summary": "Shortage jobs: €48,108.60 a year from 1 January."
+          "headline": "Arms exports hit record €20.7 billion",
+          "summary": "Germany's approved weapons exports reached a new high in 2026."
         }
       ]
     },
@@ -224,24 +212,20 @@
       "label": "World",
       "items": [
         {
-          "headline": "Cuba cuts diplomatic ties with US",
-          "summary": "Follows the US strike on Havana; UN Security Council meets at Russia and China's request."
+          "headline": "Trump claims 'good talks' with Cuba after strikes",
+          "summary": "UN's Guterres called the strikes a breach of international law; Pope urges dialogue."
         },
         {
-          "headline": "Sudan calls Ethiopia an 'aggressor state'",
-          "summary": "Accuses it of backing RSF attacks in Gedaref; recalls its envoy."
+          "headline": "Fed minutes signal more rate hikes",
+          "summary": "Almost all officials see further hikes likely; markets price 85% odds for January."
         },
         {
-          "headline": "Concert crush in Cameroon kills 21",
-          "summary": "At least 31 hurt at a rap concert in Yaoundé; organisers detained."
+          "headline": "Russia, Ukraine swap 700 POWs each",
+          "summary": "Swap in Belarus came as Russian strikes hit energy sites; 6 killed in Ukraine."
         },
         {
-          "headline": "Putin: missile entered Finland by mistake",
-          "summary": "Told President Stubb a Russian cruise missile malfunctioned last week."
-        },
-        {
-          "headline": "Gaza death toll reaches 75,000",
-          "summary": "Health ministry says 1,849 killed since the US-brokered truce began."
+          "headline": "US chip-export law to take effect 1 Jan",
+          "summary": "Trump won't sign the China chip bill, but it becomes law without his signature."
         }
       ]
     },
@@ -250,64 +234,60 @@
       "label": "Tech",
       "items": [
         {
-          "headline": "Google says intruder copied Gemini model code",
-          "summary": "Code from two Gemini models was taken; Alphabet shares fell 1.6%."
+          "headline": "Google aims to match Nvidia chip output in 2027",
+          "summary": "Reuters: Google expects AI chip volumes at TSMC and others to equal Nvidia's."
         },
         {
-          "headline": "Citrix: hackers stole customer credentials",
-          "summary": "Christmas Eve breach of Endpoint Management cloud; customers told to rotate API keys."
+          "headline": "NSA flags encryption weak to AI attacks",
+          "summary": "Names P-256 and Ed25519; urges faster move to post-quantum crypto."
         },
         {
-          "headline": "Ant's Robbyant raises ~$840M for humanoids",
-          "summary": "Series A values the robotics startup at about $3B, Reuters reports."
+          "headline": "Snap settles teen-safety cases for up to $500M",
+          "summary": "Deal with 39 state and local AGs adds teen protections."
         },
         {
-          "headline": "Moore Threads unveils 96 GB AI GPU",
-          "summary": "Chinese MTT S180 claims 7x RTX 5090 speed for local AI."
-        },
-        {
-          "headline": "Anthropic drops device-profiling test",
-          "summary": "Removed a fraud-prevention test in Claude apps on under 10% of personal accounts."
+          "headline": "Hong Kong chip IPOs more than double on debut",
+          "summary": "XTX up 114%, CVA 110%; city's best IPO year since 2010."
         }
       ]
     }
   ],
   "german_of_the_day": [
     {
-      "word": "das Feuerwerk",
-      "meaning": "fireworks",
-      "example_de": "Das Feuerwerk ist sehr laut.",
-      "example_en": "The fireworks are very loud."
+      "word": "das Neujahr",
+      "meaning": "New Year's Day",
+      "example_de": "Neujahr ist ein Feiertag.",
+      "example_en": "New Year's Day is a public holiday."
     },
     {
-      "word": "der Mindestlohn",
-      "meaning": "minimum wage",
-      "example_de": "Der Mindestlohn steigt im Januar.",
-      "example_en": "The minimum wage rises in January."
+      "word": "der Vorsatz",
+      "meaning": "resolution, plan",
+      "example_de": "Mein Vorsatz: mehr Deutsch lernen.",
+      "example_en": "My resolution: learn more German."
     },
     {
-      "word": "die Straße",
-      "meaning": "street, road",
-      "example_de": "Die Straße ist heute gesperrt.",
-      "example_en": "The street is closed today."
+      "word": "die Rakete",
+      "meaning": "rocket (firework)",
+      "example_de": "Die Rakete fliegt sehr hoch.",
+      "example_en": "The rocket flies very high."
     }
   ],
   "tech_jargon": [
     {
-      "term": "Diffusion model",
-      "full_form": "Diffusion model",
-      "meaning": "AI that makes images by removing noise step by step, e.g. text-to-image tools."
+      "term": "PQC",
+      "full_form": "Post-quantum cryptography",
+      "meaning": "Encryption built to resist quantum computers, e.g. ML-KEM replacing older key exchange."
     },
     {
-      "term": "Lazy loading",
-      "full_form": "Lazy loading",
-      "meaning": "Load images or code only when needed, e.g. <img loading=\"lazy\"> loads on scroll."
+      "term": "Debounce",
+      "full_form": "Debounce",
+      "meaning": "Wait until input stops before acting, e.g. search runs 300 ms after the last keypress."
     }
   ],
   "kids_corner": {
-    "type": "Fun fact",
-    "text": "An octopus has three hearts and blue blood!",
-    "answer": null
+    "type": "Riddle",
+    "text": "What has hands and a face but can never clap or smile?",
+    "answer": "A clock!"
   },
   "ongoing_updates": [],
   "market_movers": {
