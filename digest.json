@@ -2,18 +2,18 @@
   "meta": {
     "schema_version": "1.5",
     "type": "daily_news_digest",
-    "generated_at": "2026-12-31T06:18:00+01:00",
-    "date": "2026-12-31",
-    "date_label": "Thu, 31 Dec 2026",
-    "updated_label": "06:18",
-    "updated_full": "Thursday, 31 December 2026, 06:18",
+    "generated_at": "2027-01-01T06:16:00+01:00",
+    "date": "2027-01-01",
+    "date_label": "Fri, 1 Jan 2027",
+    "updated_label": "06:16",
+    "updated_full": "Friday, 1 January 2027, 06:16",
     "timezone": "Europe/Berlin",
     "reading_time_min": 6,
     "language": "en",
     "tamil_date": {
-      "label": "மார்கழி 16",
+      "label": "மார்கழி 17",
       "month_en": "Margazhi",
-      "day": 16
+      "day": 17
     }
   },
   "markets": [
@@ -28,97 +28,97 @@
     {
       "id": "nifty",
       "name": "Nifty 50",
-      "value": 25078.65,
-      "change_pct": -0.78,
-      "status": "closed",
-      "as_of": "2026-12-30"
+      "value": 25309.9,
+      "change_pct": 0.92,
+      "status": "holiday",
+      "as_of": "2026-12-31"
     },
     {
       "id": "sensex",
       "name": "Sensex",
-      "value": 81546.42,
-      "change_pct": -0.77,
-      "status": "closed",
-      "as_of": "2026-12-30"
+      "value": 82249.19,
+      "change_pct": 0.86,
+      "status": "holiday",
+      "as_of": "2026-12-31"
     },
     {
       "id": "spx",
       "name": "S&P 500",
-      "value": 7331.44,
-      "change_pct": -0.84,
-      "status": "closed",
-      "as_of": "2026-12-30"
+      "value": 7265.61,
+      "change_pct": -0.9,
+      "status": "holiday",
+      "as_of": "2026-12-31"
     },
     {
       "id": "ndx",
       "name": "Nasdaq Comp.",
-      "value": 24729.82,
-      "change_pct": -0.83,
-      "status": "closed",
-      "as_of": "2026-12-30"
+      "value": 24493.17,
+      "change_pct": -0.96,
+      "status": "holiday",
+      "as_of": "2026-12-31"
     },
     {
       "id": "eurinr",
       "name": "EUR/INR",
-      "value": 99.767,
-      "change_pct": -0.06,
-      "status": "closed",
-      "as_of": "2026-12-29",
+      "value": 99.0043,
+      "change_pct": -0.77,
+      "status": "holiday",
+      "as_of": "2026-12-31",
       "source": "ECB reference rate"
     },
     {
       "id": "usdinr",
       "name": "USD/INR",
-      "value": 93.6,
-      "change_pct": 0.03,
-      "status": "closed",
-      "as_of": "2026-12-30"
+      "value": 93.46,
+      "change_pct": -0.15,
+      "status": "holiday",
+      "as_of": "2026-12-31"
     },
     {
       "id": "eurusd",
       "name": "EUR/USD",
-      "value": 1.0662,
-      "change_pct": -0.14,
-      "status": "closed",
-      "as_of": "2026-12-29"
+      "value": 1.0585,
+      "change_pct": -0.72,
+      "status": "holiday",
+      "as_of": "2026-12-31"
     },
     {
       "id": "gold",
       "name": "Gold",
-      "value": 3522.0,
-      "change_pct": -0.57,
-      "status": "closed",
-      "as_of": "2026-12-30"
+      "value": 3596.7,
+      "change_pct": 1.78,
+      "status": "holiday",
+      "as_of": "2026-12-31"
     },
     {
       "id": "brent",
       "name": "Brent",
-      "value": 87.03,
-      "change_pct": -2.62,
-      "status": "closed",
-      "as_of": "2026-12-30"
+      "value": 90.09,
+      "change_pct": null,
+      "status": "holiday",
+      "as_of": "2026-12-31"
     }
   ],
   "top3": [
     {
       "rank": 1,
       "category": "World",
-      "headline": "Trump claims 'good talks' with Cuba after strikes",
-      "what_happened": "UN chief called the Havana strikes illegal; Trump says Rubio talks with Havana hourly; Cuba says no negotiation.",
+      "headline": "Iran 'ready for war' as Trump weighs new strikes",
+      "what_happened": "FM Araghchi says Iran is more ready than ever; Trump aides met at Mar-a-Lago; oil jumped over 5% on Thursday.",
       "image": null
     },
     {
       "rank": 2,
-      "category": "Tamil Nadu",
-      "headline": "Pongal gift: ₹1,000 plus hamper for 2.27 crore families",
-      "what_happened": "CM Vijay announced cash, 1 kg rice, 1 kg sugar and a sugarcane; cost about ₹2,598 crore.",
+      "category": "India",
+      "headline": "Gurez avalanche: 31 dead, over 65 feared killed",
+      "what_happened": "Snow buried a hamlet near the LoC in Bandipora; one boy rescued alive; PM announced ₹2 lakh per victim's family.",
       "image": null
     },
     {
       "rank": 3,
-      "category": "Berlin",
-      "headline": "Police seize 5 tonnes of fireworks in Lichtenberg",
-      "what_happened": "Hall near Dong Xuan Center cleared overnight; 1.65 t explosive mass taken to Grunewald to be destroyed.",
+      "category": "Germany",
+      "headline": "Minimum wage €14.60, D-Ticket €66.80 from today",
+      "what_happened": "New year rules: Kindergeld €267, letter stamp €1.15, Berlin ABC single ticket €5.20.",
       "image": null
     }
   ],
@@ -128,16 +128,20 @@
       "label": "Tamil Nadu",
       "items": [
         {
-          "headline": "Pongal gift: ₹1,000 plus hamper for 2.27 crore families",
-          "summary": "Includes rice, sugar and sugarcane; also covers 19,748 Sri Lankan Tamil camp families."
+          "headline": "TN police reshuffle: Chennai commissioner made DGP",
+          "summary": "Major reshuffle of senior IPS officers announced on 31 Dec."
         },
         {
-          "headline": "Govt releases GOs on CM's special advisers",
-          "summary": "Released after 7 months via RTI; two advisers appointed on 21 May; LoP Udhayanidhi slams secrecy."
+          "headline": "Four beheadings in eight days alarm Tamil Nadu",
+          "summary": "Pattern of killings puts state law and order under scrutiny."
         },
         {
-          "headline": "Theni neutrino observatory project effectively ended",
-          "summary": "Indian Express reports the long-stalled India-based Neutrino Observatory has been wound up."
+          "headline": "IIT-Madras grows diamond crystals for quantum tech",
+          "summary": "Lab-made crystals could be used in quantum sensors and devices."
+        },
+        {
+          "headline": "Chennai fuel prices unchanged on 31 Dec",
+          "summary": "Petrol ₹107.77, diesel ₹99.55 per litre; steady since 26 Dec."
         }
       ]
     },
@@ -146,20 +150,20 @@
       "label": "India",
       "items": [
         {
-          "headline": "Banks lost ₹419 crore to 384 cyber incidents",
-          "summary": "Highest incident count since 2023, MoS Finance told Rajya Sabha."
+          "headline": "Gurez avalanche: 31 dead, over 65 feared killed",
+          "summary": "Gund Gul Sheikh hamlet buried; IAF evacuated 36 people to Sonarwein."
         },
         {
-          "headline": "Red avalanche alert in Lahaul-Spiti",
-          "summary": "Schools shut in three sub-divisions; 326 roads blocked across Himachal."
+          "headline": "Delimitation Commission set up before 2029 polls",
+          "summary": "Chaired by Justice Satish Chandra Sharma; exercise expected to take two years."
         },
         {
-          "headline": "Tech workforce grows 4.3% to 63 lakh",
-          "summary": "Quess report: net additions fell 13.5% in 2026; GCCs added 87,000 jobs."
+          "headline": "Sensex, Nifty end 2026 down over 3%",
+          "summary": "First yearly fall in over a decade despite a 0.9% rise on the last day."
         },
         {
-          "headline": "Meghalaya mine blast: three arrested",
-          "summary": "At least 10 Assam miners died in an illegal rat-hole mine in East Jaintia Hills."
+          "headline": "Rupee ends 2026 at 93.46 per dollar",
+          "summary": "Down about 4% for the year, its ninth straight annual fall."
         }
       ]
     },
@@ -168,20 +172,20 @@
       "label": "Berlin",
       "items": [
         {
-          "headline": "Police seize 5 tonnes of fireworks in Lichtenberg",
-          "summary": "Found near Dong Xuan Center; explosives probe opened."
+          "headline": "Over 200 arrests in Berlin on New Year's Eve",
+          "summary": "For firecracker attacks, attacks on rescuers and explosives offences."
         },
         {
-          "headline": "BVG and S-Bahn run all night on Silvester",
-          "summary": "U-Bahn and Metro lines nonstop; S41/S42 every 10 min, most S-lines every 20 min."
+          "headline": "8 men held after firework attacks on Sonnenallee",
+          "summary": "Partygoers in Neukölln targeted; police say the scene calmed quickly."
         },
         {
-          "headline": "Brandenburger Tor station shuts from ~16:00",
-          "summary": "U Bundestag, Unter den Linden close at 19:00; trams skip Alexanderplatz from 18:00."
+          "headline": "Up to 22,000 celebrate at Brandenburger Tor",
+          "summary": "Organisers counted about 20,000; Gen Z protest of ~350 at Frankfurter Tor."
         },
         {
-          "headline": "BSR sends 400 staff for New Year clean-up",
-          "summary": "180 vehicles on 1 Jan; normal street cleaning resumes 2 Jan."
+          "headline": "BVG fares rise: ABC single ticket now €5.20",
+          "summary": "Up from €5.00; short-distance ticket now €2.90."
         }
       ]
     },
@@ -190,20 +194,24 @@
       "label": "Germany",
       "items": [
         {
-          "headline": "DAX ends 2026 up 8.6% at 26,585",
-          "summary": "Eighth straight gain in a short final session; Frankfurt closed today."
+          "headline": "Minimum wage rises to €14.60 an hour",
+          "summary": "Up €0.70; Minijob limit rises to €633 a month."
         },
         {
-          "headline": "1 Jan is a public holiday: shops closed",
-          "summary": "Plan shopping today; most shops close early on 31 Dec."
+          "headline": "Deutschlandticket now costs €66.80 a month",
+          "summary": "Up from €63, about €45.60 more a year."
         },
         {
-          "headline": "Merz: 'Germany sticks together' in New Year speech",
-          "summary": "Chancellor hails economic revival and asks for patience on reforms."
+          "headline": "Kindergeld up to €267 per child",
+          "summary": "Tax-free allowance rises to €12,564, pending final approval."
         },
         {
-          "headline": "Arms exports hit record €20.7 billion",
-          "summary": "Germany's approved weapons exports reached a new high in 2026."
+          "headline": "Letter stamp now €1.15; fuel discount ends",
+          "summary": "Fuel price cap starts 6 Jan; old 2002–04 licences must be swapped by 19 Jan."
+        },
+        {
+          "headline": "Man, 39, killed by fireworks in Lower Saxony",
+          "summary": "Fatal accident in Saterland; Hamburg fire service logged 866 call-outs."
         }
       ]
     },
@@ -212,20 +220,20 @@
       "label": "World",
       "items": [
         {
-          "headline": "Trump claims 'good talks' with Cuba after strikes",
-          "summary": "UN's Guterres called the strikes a breach of international law; Pope urges dialogue."
+          "headline": "Iran 'ready for war' as Trump weighs new strikes",
+          "summary": "Hormuz still disrupted; Qatar and Oman hold new mediation talks."
         },
         {
-          "headline": "Fed minutes signal more rate hikes",
-          "summary": "Almost all officials see further hikes likely; markets price 85% odds for January."
+          "headline": "Ukraine, Russia keep New Year truce; 3,400 freed",
+          "summary": "Two-day US-mediated ceasefire; a 500-for-500 swap is agreed for about 7 Jan."
         },
         {
-          "headline": "Russia, Ukraine swap 700 POWs each",
-          "summary": "Swap in Belarus came as Russian strikes hit energy sites; 6 killed in Ukraine."
+          "headline": "One dead as Dutch defy first fireworks ban",
+          "summary": "Man, 40, killed in Oldenzaal; emergency declared in parts of Culemborg."
         },
         {
-          "headline": "US chip-export law to take effect 1 Jan",
-          "summary": "Trump won't sign the China chip bill, but it becomes law without his signature."
+          "headline": "Kiribati first to welcome 2027",
+          "summary": "Sydney held its largest-ever show; Abu Dhabi flew 7,000 drones."
         }
       ]
     },
@@ -234,60 +242,60 @@
       "label": "Tech",
       "items": [
         {
-          "headline": "Google aims to match Nvidia chip output in 2027",
-          "summary": "Reuters: Google expects AI chip volumes at TSMC and others to equal Nvidia's."
+          "headline": "Google: hacker stole Gemini 4 model code",
+          "summary": "Theft over 24–25 Dec via an employee credential flaw; police involved."
         },
         {
-          "headline": "NSA flags encryption weak to AI attacks",
-          "summary": "Names P-256 and Ed25519; urges faster move to post-quantum crypto."
+          "headline": "Anthropic says it blocked similar intrusion attempts",
+          "summary": "No sign source code, customer data or model weights were affected."
         },
         {
-          "headline": "Snap settles teen-safety cases for up to $500M",
-          "summary": "Deal with 39 state and local AGs adds teen protections."
+          "headline": "Oracle to borrow ~$15.7B from Broadcom for AI chips",
+          "summary": "To buy OpenAI-designed chips and rent them to OpenAI, per Bloomberg."
         },
         {
-          "headline": "Hong Kong chip IPOs more than double on debut",
-          "summary": "XTX up 114%, CVA 110%; city's best IPO year since 2010."
+          "headline": "1X starts first NEO home-robot deliveries",
+          "summary": "Limited rollout to friends and family of the company."
         }
       ]
     }
   ],
   "german_of_the_day": [
     {
-      "word": "das Neujahr",
-      "meaning": "New Year's Day",
-      "example_de": "Neujahr ist ein Feiertag.",
-      "example_en": "New Year's Day is a public holiday."
+      "word": "der Lohn",
+      "meaning": "wage, pay",
+      "example_de": "Der Lohn steigt im Januar.",
+      "example_en": "The wage goes up in January."
     },
     {
-      "word": "der Vorsatz",
-      "meaning": "resolution, plan",
-      "example_de": "Mein Vorsatz: mehr Deutsch lernen.",
-      "example_en": "My resolution: learn more German."
+      "word": "die Fahrkarte",
+      "meaning": "ticket (transport)",
+      "example_de": "Die Fahrkarte kostet 5,20 Euro.",
+      "example_en": "The ticket costs 5.20 euros."
     },
     {
-      "word": "die Rakete",
-      "meaning": "rocket (firework)",
-      "example_de": "Die Rakete fliegt sehr hoch.",
-      "example_en": "The rocket flies very high."
+      "word": "die Briefmarke",
+      "meaning": "postage stamp",
+      "example_de": "Ich brauche eine Briefmarke.",
+      "example_en": "I need a stamp."
     }
   ],
   "tech_jargon": [
     {
-      "term": "PQC",
-      "full_form": "Post-quantum cryptography",
-      "meaning": "Encryption built to resist quantum computers, e.g. ML-KEM replacing older key exchange."
+      "term": "Model weights",
+      "full_form": "Model weights (parameters)",
+      "meaning": "The learned numbers inside an AI model; with them anyone can run it, e.g. open-weight models."
     },
     {
-      "term": "Debounce",
-      "full_form": "Debounce",
-      "meaning": "Wait until input stops before acting, e.g. search runs 300 ms after the last keypress."
+      "term": "Code splitting",
+      "full_form": "Code splitting",
+      "meaning": "Load JS in chunks only when needed, e.g. import('./Chart') when the user opens the chart tab."
     }
   ],
   "kids_corner": {
-    "type": "Riddle",
-    "text": "What has hands and a face but can never clap or smile?",
-    "answer": "A clock!"
+    "type": "Fun fact",
+    "text": "An octopus has three hearts and blue blood!",
+    "answer": null
   },
   "ongoing_updates": [],
   "market_movers": {
