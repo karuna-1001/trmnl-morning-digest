@@ -2,18 +2,18 @@
   "meta": {
     "schema_version": "1.5",
     "type": "daily_news_digest",
-    "generated_at": "2027-01-01T06:16:00+01:00",
-    "date": "2027-01-01",
-    "date_label": "Fri, 1 Jan 2027",
-    "updated_label": "06:16",
-    "updated_full": "Friday, 1 January 2027, 06:16",
+    "generated_at": "2027-01-02T06:15:00+01:00",
+    "date": "2027-01-02",
+    "date_label": "Sat, 2 Jan 2027",
+    "updated_label": "06:15",
+    "updated_full": "Saturday, 2 January 2027, 06:15",
     "timezone": "Europe/Berlin",
     "reading_time_min": 6,
     "language": "en",
     "tamil_date": {
-      "label": "மார்கழி 17",
+      "label": "மார்கழி 18",
       "month_en": "Margazhi",
-      "day": 17
+      "day": 18
     }
   },
   "markets": [
@@ -22,7 +22,7 @@
       "name": "DAX",
       "value": 26585.06,
       "change_pct": 0.35,
-      "status": "holiday",
+      "status": "closed",
       "as_of": "2026-12-30"
     },
     {
@@ -30,7 +30,7 @@
       "name": "Nifty 50",
       "value": 25309.9,
       "change_pct": 0.92,
-      "status": "holiday",
+      "status": "closed",
       "as_of": "2026-12-31"
     },
     {
@@ -38,7 +38,7 @@
       "name": "Sensex",
       "value": 82249.19,
       "change_pct": 0.86,
-      "status": "holiday",
+      "status": "closed",
       "as_of": "2026-12-31"
     },
     {
@@ -46,7 +46,7 @@
       "name": "S&P 500",
       "value": 7265.61,
       "change_pct": -0.9,
-      "status": "holiday",
+      "status": "closed",
       "as_of": "2026-12-31"
     },
     {
@@ -54,7 +54,7 @@
       "name": "Nasdaq Comp.",
       "value": 24493.17,
       "change_pct": -0.96,
-      "status": "holiday",
+      "status": "closed",
       "as_of": "2026-12-31"
     },
     {
@@ -62,7 +62,7 @@
       "name": "EUR/INR",
       "value": 99.0043,
       "change_pct": -0.77,
-      "status": "holiday",
+      "status": "closed",
       "as_of": "2026-12-31",
       "source": "ECB reference rate"
     },
@@ -71,7 +71,7 @@
       "name": "USD/INR",
       "value": 93.46,
       "change_pct": -0.15,
-      "status": "holiday",
+      "status": "closed",
       "as_of": "2026-12-31"
     },
     {
@@ -79,7 +79,7 @@
       "name": "EUR/USD",
       "value": 1.0585,
       "change_pct": -0.72,
-      "status": "holiday",
+      "status": "closed",
       "as_of": "2026-12-31"
     },
     {
@@ -87,7 +87,7 @@
       "name": "Gold",
       "value": 3596.7,
       "change_pct": 1.78,
-      "status": "holiday",
+      "status": "closed",
       "as_of": "2026-12-31"
     },
     {
@@ -95,7 +95,7 @@
       "name": "Brent",
       "value": 90.09,
       "change_pct": null,
-      "status": "holiday",
+      "status": "closed",
       "as_of": "2026-12-31"
     }
   ],
@@ -103,22 +103,22 @@
     {
       "rank": 1,
       "category": "World",
-      "headline": "Iran 'ready for war' as Trump weighs new strikes",
-      "what_happened": "FM Araghchi says Iran is more ready than ever; Trump aides met at Mar-a-Lago; oil jumped over 5% on Thursday.",
+      "headline": "US and Israel launch major new strikes on Iran",
+      "what_happened": "Trump announced joint missile, air and drone strikes; blasts reported in Tehran; Iran fired missiles at Israel.",
       "image": null
     },
     {
       "rank": 2,
-      "category": "India",
-      "headline": "Gurez avalanche: 31 dead, over 65 feared killed",
-      "what_happened": "Snow buried a hamlet near the LoC in Bandipora; one boy rescued alive; PM announced ₹2 lakh per victim's family.",
+      "category": "Tamil Nadu",
+      "headline": "TN seeks ₹8,000 crore Central aid for drought",
+      "what_happened": "CM Vijay wrote to PM Modi after all 38 districts were declared drought-hit; half for drinking water, half for crops.",
       "image": null
     },
     {
       "rank": 3,
-      "category": "Germany",
-      "headline": "Minimum wage €14.60, D-Ticket €66.80 from today",
-      "what_happened": "New year rules: Kindergeld €267, letter stamp €1.15, Berlin ABC single ticket €5.20.",
+      "category": "Berlin",
+      "headline": "Berlin New Year tally rises to 409 arrests",
+      "what_happened": "Police also filed 294 criminal complaints; fire brigade logged over 1,600 call-outs by the morning.",
       "image": null
     }
   ],
@@ -128,20 +128,24 @@
       "label": "Tamil Nadu",
       "items": [
         {
-          "headline": "TN police reshuffle: Chennai commissioner made DGP",
-          "summary": "Major reshuffle of senior IPS officers announced on 31 Dec."
+          "headline": "TN seeks ₹8,000 crore Central aid for drought",
+          "summary": "About ₹4,000 cr for drinking water and ₹4,000 cr for crop losses, in letter to PM."
         },
         {
-          "headline": "Four beheadings in eight days alarm Tamil Nadu",
-          "summary": "Pattern of killings puts state law and order under scrutiny."
+          "headline": "Water supply portfolio moved to Aadhav Arjuna",
+          "summary": "Shift came a day after the drought declaration; DMK, AIADMK and BJP criticised it."
         },
         {
-          "headline": "IIT-Madras grows diamond crystals for quantum tech",
-          "summary": "Lab-made crystals could be used in quantum sensors and devices."
+          "headline": "₹182 crore sanctioned for Pongal bonus and gifts",
+          "summary": "For government staff, teachers and pensioners; Pongal holiday is on 15 Jan."
         },
         {
-          "headline": "Chennai fuel prices unchanged on 31 Dec",
-          "summary": "Petrol ₹107.77, diesel ₹99.55 per litre; steady since 26 Dec."
+          "headline": "26 inmates shifted after Madurai jail violence",
+          "summary": "Prisoners moved to other jails following clashes at Madurai Central Prison."
+        },
+        {
+          "headline": "TN schools reopen on Monday, 4 January",
+          "summary": "Half-yearly holidays for Classes 1–12 end on 3 January."
         }
       ]
     },
@@ -150,20 +154,20 @@
       "label": "India",
       "items": [
         {
-          "headline": "Gurez avalanche: 31 dead, over 65 feared killed",
-          "summary": "Gund Gul Sheikh hamlet buried; IAF evacuated 36 people to Sonarwein."
+          "headline": "Second avalanche hits Gurez; 13 more bodies found",
+          "summary": "Bodies recovered from Abdulahan village in Bandipora; one woman still missing."
         },
         {
-          "headline": "Delimitation Commission set up before 2029 polls",
-          "summary": "Chaired by Justice Satish Chandra Sharma; exercise expected to take two years."
+          "headline": "Centre revokes licence of Malayalam channel Reporter",
+          "summary": "Action follows denial of security clearance to the news channel."
         },
         {
-          "headline": "Sensex, Nifty end 2026 down over 3%",
-          "summary": "First yearly fall in over a decade despite a 0.9% rise on the last day."
+          "headline": "Boxing Federation and Golf Union suspended",
+          "summary": "Sports Ministry cites governance failures at both national bodies."
         },
         {
-          "headline": "Rupee ends 2026 at 93.46 per dollar",
-          "summary": "Down about 4% for the year, its ninth straight annual fall."
+          "headline": "Magnitude 3.7 quake shakes Bihar",
+          "summary": "No casualties or damage reported."
         }
       ]
     },
@@ -172,20 +176,20 @@
       "label": "Berlin",
       "items": [
         {
-          "headline": "Over 200 arrests in Berlin on New Year's Eve",
-          "summary": "For firecracker attacks, attacks on rescuers and explosives offences."
+          "headline": "Berlin New Year tally rises to 409 arrests",
+          "summary": "Interior Senator Spranger's first count; about 4,000 officers were on duty."
         },
         {
-          "headline": "8 men held after firework attacks on Sonnenallee",
-          "summary": "Partygoers in Neukölln targeted; police say the scene calmed quickly."
+          "headline": "Fire brigade: 600 fires in first two hours of 2027",
+          "summary": "Over 1,600 call-outs by New Year's morning across the city."
         },
         {
-          "headline": "Up to 22,000 celebrate at Brandenburger Tor",
-          "summary": "Organisers counted about 20,000; Gen Z protest of ~350 at Frankfurter Tor."
+          "headline": "About 20 fireworks patients at Unfallkrankenhaus",
+          "summary": "Half of them were admitted to the Marzahn trauma hospital."
         },
         {
-          "headline": "BVG fares rise: ABC single ticket now €5.20",
-          "summary": "Up from €5.00; short-distance ticket now €2.90."
+          "headline": "Berlin plans higher second-home tax from July",
+          "summary": "Likely coalition wants 25% of net rent instead of 20%; not yet law."
         }
       ]
     },
@@ -194,24 +198,20 @@
       "label": "Germany",
       "items": [
         {
-          "headline": "Minimum wage rises to €14.60 an hour",
-          "summary": "Up €0.70; Minijob limit rises to €633 a month."
+          "headline": "Fireworks ban debate returns after two deaths",
+          "summary": "Men died in Lower Saxony and Brandenburg; calls for a private-use ban grow."
         },
         {
-          "headline": "Deutschlandticket now costs €66.80 a month",
-          "summary": "Up from €63, about €45.60 more a year."
+          "headline": "Anmeldung: when you can register address online",
+          "summary": "The Local explains where online address registration already works."
         },
         {
-          "headline": "Kindergeld up to €267 per child",
-          "summary": "Tax-free allowance rises to €12,564, pending final approval."
+          "headline": "New president to be elected on 30 January",
+          "summary": "Federal Assembly picks Steinmeier's successor; Ilse Aigner is the favourite."
         },
         {
-          "headline": "Letter stamp now €1.15; fuel discount ends",
-          "summary": "Fuel price cap starts 6 Jan; old 2002–04 licences must be swapped by 19 Jan."
-        },
-        {
-          "headline": "Man, 39, killed by fireworks in Lower Saxony",
-          "summary": "Fatal accident in Saterland; Hamburg fire service logged 866 call-outs."
+          "headline": "Musterung for men born in 2008 starts 1 July",
+          "summary": "Mandatory medical screening expands; military service itself stays voluntary."
         }
       ]
     },
@@ -220,20 +220,20 @@
       "label": "World",
       "items": [
         {
-          "headline": "Iran 'ready for war' as Trump weighs new strikes",
-          "summary": "Hormuz still disrupted; Qatar and Oman hold new mediation talks."
+          "headline": "US and Israel launch major new strikes on Iran",
+          "summary": "Trump cites Hormuz shipping attacks; UK PM Burnham urged restraint."
         },
         {
-          "headline": "Ukraine, Russia keep New Year truce; 3,400 freed",
-          "summary": "Two-day US-mediated ceasefire; a 500-for-500 swap is agreed for about 7 Jan."
+          "headline": "Israeli strikes kill at least 14 across Gaza",
+          "summary": "Attacks came early on New Year's Day, local officials said."
         },
         {
-          "headline": "One dead as Dutch defy first fireworks ban",
-          "summary": "Man, 40, killed in Oldenzaal; emergency declared in parts of Culemborg."
+          "headline": "Six killed in Yemen strikes blamed on Saudi Arabia",
+          "summary": "Figures from the Houthi-run health ministry."
         },
         {
-          "headline": "Kiribati first to welcome 2027",
-          "summary": "Sydney held its largest-ever show; Abu Dhabi flew 7,000 drones."
+          "headline": "EU ban on Russian LNG imports takes effect",
+          "summary": "The import ban came into force on 1 January."
         }
       ]
     },
@@ -242,60 +242,60 @@
       "label": "Tech",
       "items": [
         {
-          "headline": "Google: hacker stole Gemini 4 model code",
-          "summary": "Theft over 24–25 Dec via an employee credential flaw; police involved."
+          "headline": "Nvidia eyes free open models to boost chip demand",
+          "summary": "Nemotron 4 Super expected early 2027; could pressure OpenAI and Anthropic."
         },
         {
-          "headline": "Anthropic says it blocked similar intrusion attempts",
-          "summary": "No sign source code, customer data or model weights were affected."
+          "headline": "Zapier says customer data and API keys exposed",
+          "summary": "Intruder used a Looker account; access window ran March–July 2026."
         },
         {
-          "headline": "Oracle to borrow ~$15.7B from Broadcom for AI chips",
-          "summary": "To buy OpenAI-designed chips and rent them to OpenAI, per Bloomberg."
+          "headline": "Illinois frontier AI safety law now in force",
+          "summary": "Big AI developers must report safety incidents within 72 hours."
         },
         {
-          "headline": "1X starts first NEO home-robot deliveries",
-          "summary": "Limited rollout to friends and family of the company."
+          "headline": "OpenAI posts AI-made proofs on Riemann problems",
+          "summary": "Some proofs checked in Lean; independent peer review still pending."
         }
       ]
     }
   ],
   "german_of_the_day": [
     {
-      "word": "der Lohn",
-      "meaning": "wage, pay",
-      "example_de": "Der Lohn steigt im Januar.",
-      "example_en": "The wage goes up in January."
+      "word": "der Regen",
+      "meaning": "rain",
+      "example_de": "Heute gibt es viel Regen.",
+      "example_en": "There is a lot of rain today."
     },
     {
-      "word": "die Fahrkarte",
-      "meaning": "ticket (transport)",
-      "example_de": "Die Fahrkarte kostet 5,20 Euro.",
-      "example_en": "The ticket costs 5.20 euros."
+      "word": "die Feuerwehr",
+      "meaning": "fire brigade",
+      "example_de": "Die Feuerwehr kommt schnell.",
+      "example_en": "The fire brigade comes quickly."
     },
     {
-      "word": "die Briefmarke",
-      "meaning": "postage stamp",
-      "example_de": "Ich brauche eine Briefmarke.",
-      "example_en": "I need a stamp."
+      "word": "das Schuljahr",
+      "meaning": "school year",
+      "example_de": "Das Schuljahr geht weiter.",
+      "example_en": "The school year continues."
     }
   ],
   "tech_jargon": [
     {
-      "term": "Model weights",
-      "full_form": "Model weights (parameters)",
-      "meaning": "The learned numbers inside an AI model; with them anyone can run it, e.g. open-weight models."
+      "term": "Formal verification",
+      "full_form": "Formal verification (e.g. Lean)",
+      "meaning": "A computer checks every step of a proof or program, e.g. Lean confirms a math proof has no gaps."
     },
     {
-      "term": "Code splitting",
-      "full_form": "Code splitting",
-      "meaning": "Load JS in chunks only when needed, e.g. import('./Chart') when the user opens the chart tab."
+      "term": "Debounce",
+      "full_form": "Debouncing",
+      "meaning": "Wait until the user stops typing before acting, e.g. run search 300 ms after the last keystroke."
     }
   ],
   "kids_corner": {
-    "type": "Fun fact",
-    "text": "An octopus has three hearts and blue blood!",
-    "answer": null
+    "type": "Riddle",
+    "text": "What has hands and a face, but can't hold anything or smile?",
+    "answer": "A clock!"
   },
   "ongoing_updates": [],
   "market_movers": {
